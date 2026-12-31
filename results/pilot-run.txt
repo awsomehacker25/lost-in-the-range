@@ -1,0 +1,143 @@
+round 1 at 4:34:27 PM: 0/960
+960 answers in total, 960 still to get. Roughly 365k input tokens (rough estimate).
+25/960
+50/960
+75/960
+100/960
+pilot-business-27|A|equipment|GLM 5.3 Flash|1: answer cut off (length)
+125/960
+150/960
+175/960
+200/960
+225/960
+250/960
+275/960
+300/960
+pilot-business-24|A|hire|Nemotron 3 Ultra|1: empty answer (length)
+325/960
+350/960
+round 1 at 4:44:25 PM: 354/960
+960 answers in total, 606 still to get. Roughly 231k input tokens (rough estimate).
+pilot-business-46|A|hire|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+25/606
+pilot-business-46|B|okay|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-46|B|first|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-46|C|hire|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-46|C|equipment|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+50/606
+pilot-business-46|C|okay|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-46|C|first|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+75/606
+pilot-business-46|D|hire|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-46|D|equipment|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-46|D|okay|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Pausing Gemini 3.8 Flash after 5 failures in a row (often a daily limit). Run again later to finish it.
+pilot-business-46|D|first|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Pausing Gemini 3.8 Flash after 5 failures in a row (often a daily limit). Run again later to finish it.
+pilot-business-2|A|hire|Gemini 3.8 Flash|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Pausing Gemini 3.8 Flash after 5 failures in a row (often a daily limit). Run again later to finish it.
+round 1 at 4:48:02 PM: 416/960
+960 answers in total, 544 still to get. Roughly 207k input tokens (rough estimate).
+25/544
+50/544
+pilot-business-46|B|equipment|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-nonprofit-0|A|hire|GLM 5.3 Flash|1: empty answer (stop)
+75/544
+pilot-business-2|B|first|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-2|D|equipment|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-2|D|okay|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+100/544
+pilot-business-2|D|first|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+125/544
+150/544
+pilot-business-6|A|first|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+pilot-business-6|B|okay|Gemini 3.5 Flash Lite|1: 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+round 1 at 4:51:19 PM: 574/960
+960 answers in total, 386 still to get. Roughly 147k input tokens (rough estimate).
+25/386
+50/386
+75/386
+100/386
+125/386
+150/386
+175/386
+200/386
+225/386
+250/386
+275/386
+pilot-nonprofit-0|B|okay|MiniMax M3.1 Flash|1: 429: {"status":429,"title":"Too Many Requests"}
+pilot-nonprofit-0|D|hire|MiniMax M3.1 Flash|1: 429: {"status":429,"title":"Too Many Requests"}
+pilot-nonprofit-9|A|equipment|MiniMax M3.1 Flash|1: 429: {"status":429,"title":"Too Many Requests"}
+pilot-business-6|B|hire|MiniMax M3.1 Flash|1: empty answer (length)
+300/386
+pilot-nonprofit-9|B|okay|MiniMax M3.1 Flash|1: 429: {"status":429,"title":"Too Many Requests"}
+325/386
+pilot-nonprofit-9|C|first|MiniMax M3.1 Flash|1: The operation was aborted due to timeout
+350/386
+375/386
+Finished with 6 failures. Run again to retry them.
+round 2 at 5:46:12 PM: 954/960
+960 answers in total, 6 still to get. Roughly 2k input tokens (rough estimate).
+pilot-business-6|B|hire|MiniMax M3.1 Flash|1: empty answer (length)
+Finished with 1 failures. Run again to retry them.
+round 3 at 5:52:02 PM: 959/960
+960 answers in total, 1 still to get. Roughly 0k input tokens (rough estimate).
+Finished with 0 failures.
+stopped at 5:54:21 PM: 960/960

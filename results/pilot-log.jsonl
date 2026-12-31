@@ -1,0 +1,1282 @@
+{"t":"2026-12-09T00:34:40.954Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":13.392}
+{"t":"2026-12-09T00:34:51.117Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|A|hire|Gemini 3.8 Flash|1","ok":true,"secs":23.554}
+{"t":"2026-12-09T00:34:55.174Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|A|equipment|Gemini 3.8 Flash|1","ok":true,"secs":27.577}
+{"t":"2026-12-09T00:35:04.335Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":36.773}
+{"t":"2026-12-09T00:35:04.803Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":37.241}
+{"t":"2026-12-09T00:35:09.406Z","name":"Laguna XS 2.1","id":"pilot-business-27|A|hire|Laguna XS 2.1|1","ok":true,"secs":41.844}
+{"t":"2026-12-09T00:35:10.242Z","name":"Laguna XS 2.1","id":"pilot-business-27|A|equipment|Laguna XS 2.1|1","ok":true,"secs":42.68}
+{"t":"2026-12-09T00:35:12.399Z","name":"Laguna XS 2.1","id":"pilot-business-27|A|first|Laguna XS 2.1|1","ok":true,"secs":44.837}
+{"t":"2026-12-09T00:35:12.655Z","name":"Laguna XS 2.1","id":"pilot-business-27|A|okay|Laguna XS 2.1|1","ok":true,"secs":45.093}
+{"t":"2026-12-09T00:35:12.754Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":45.192}
+{"t":"2026-12-09T00:35:14.131Z","name":"Laguna XS 2.1","id":"pilot-business-27|B|hire|Laguna XS 2.1|1","ok":true,"secs":46.569}
+{"t":"2026-12-09T00:35:16.853Z","name":"Laguna XS 2.1","id":"pilot-business-27|B|equipment|Laguna XS 2.1|1","ok":true,"secs":49.291}
+{"t":"2026-12-09T00:35:17.704Z","name":"Laguna XS 2.1","id":"pilot-business-27|B|okay|Laguna XS 2.1|1","ok":true,"secs":50.142}
+{"t":"2026-12-09T00:35:18.172Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":50.61}
+{"t":"2026-12-09T00:35:18.486Z","name":"Laguna XS 2.1","id":"pilot-business-27|B|first|Laguna XS 2.1|1","ok":true,"secs":50.924}
+{"t":"2026-12-09T00:35:18.599Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|B|first|Nemotron 3 Ultra|1","ok":true,"secs":51.037}
+{"t":"2026-12-09T00:35:26.905Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:35:30.125Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:35:34.378Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:35:34.382Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":66.82}
+{"t":"2026-12-09T00:35:34.871Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|A|okay|Gemini 3.8 Flash|1","ok":true,"secs":43.754}
+{"t":"2026-12-09T00:35:37.019Z","name":"GLM 5.3 Flash","id":"pilot-business-27|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":69.457}
+{"t":"2026-12-09T00:35:37.609Z","name":"GLM 5.3 Flash","id":"pilot-business-27|A|first|GLM 5.3 Flash|1","ok":true,"secs":70.047}
+{"t":"2026-12-09T00:35:39.051Z","name":"Laguna XS 2.1","id":"pilot-business-27|C|equipment|Laguna XS 2.1|1","ok":true,"secs":28.808}
+{"t":"2026-12-09T00:35:40.215Z","name":"GLM 5.3 Flash","id":"pilot-business-27|B|okay|GLM 5.3 Flash|1","ok":true,"secs":72.653}
+{"t":"2026-12-09T00:35:40.418Z","name":"Laguna XS 2.1","id":"pilot-business-27|C|hire|Laguna XS 2.1|1","ok":true,"secs":31.012}
+{"t":"2026-12-09T00:35:42.340Z","name":"Laguna XS 2.1","id":"pilot-business-27|C|okay|Laguna XS 2.1|1","ok":true,"secs":29.941}
+{"t":"2026-12-09T00:35:43.832Z","name":"GLM 5.3 Flash","id":"pilot-business-27|B|hire|GLM 5.3 Flash|1","ok":true,"secs":76.27}
+{"t":"2026-12-09T00:35:45.699Z","name":"Laguna XS 2.1","id":"pilot-business-27|C|first|Laguna XS 2.1|1","ok":true,"secs":33.043}
+{"t":"2026-12-09T00:35:46.762Z","name":"Laguna XS 2.1","id":"pilot-business-27|D|hire|Laguna XS 2.1|1","ok":true,"secs":32.628}
+{"t":"2026-12-09T00:35:47.066Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|A|first|Nemotron 3 Ultra|1","ok":true,"secs":79.504}
+{"t":"2026-12-09T00:35:48.789Z","name":"Laguna XS 2.1","id":"pilot-business-27|D|equipment|Laguna XS 2.1|1","ok":true,"secs":31.936}
+{"t":"2026-12-09T00:35:48.920Z","name":"GLM 5.3 Flash","id":"pilot-business-27|B|first|GLM 5.3 Flash|1","ok":true,"secs":81.358}
+{"t":"2026-12-09T00:35:49.666Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":45.329}
+{"t":"2026-12-09T00:35:49.784Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|A|first|Gemini 3.8 Flash|1","ok":true,"secs":54.609}
+{"t":"2026-12-09T00:35:51.807Z","name":"Laguna XS 2.1","id":"pilot-business-27|D|okay|Laguna XS 2.1|1","ok":true,"secs":34.102}
+{"t":"2026-12-09T00:35:54.632Z","name":"Laguna XS 2.1","id":"pilot-business-27|D|first|Laguna XS 2.1|1","ok":true,"secs":36.145}
+{"t":"2026-12-09T00:36:00.870Z","name":"Laguna XS 2.1","id":"pilot-business-46|A|hire|Laguna XS 2.1|1","ok":true,"secs":21.819}
+{"t":"2026-12-09T00:36:01.453Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":80.498}
+{"t":"2026-12-09T00:36:02.595Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":57.789}
+{"t":"2026-12-09T00:36:03.243Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|C|first|Nemotron 3 Ultra|1","ok":true,"secs":50.488}
+{"t":"2026-12-09T00:36:04.399Z","name":"GLM 5.3 Flash","id":"pilot-business-27|A|okay|GLM 5.3 Flash|1","ok":true,"secs":96.837}
+{"t":"2026-12-09T00:36:04.482Z","name":"Laguna XS 2.1","id":"pilot-business-46|A|equipment|Laguna XS 2.1|1","ok":true,"secs":24.064}
+{"t":"2026-12-09T00:36:05.940Z","name":"Laguna XS 2.1","id":"pilot-business-46|A|okay|Laguna XS 2.1|1","ok":true,"secs":23.599}
+{"t":"2026-12-09T00:36:08.154Z","name":"Laguna XS 2.1","id":"pilot-business-46|A|first|Laguna XS 2.1|1","ok":true,"secs":22.455}
+{"t":"2026-12-09T00:36:10.953Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":36.57}
+{"t":"2026-12-09T00:36:11.730Z","name":"Laguna XS 2.1","id":"pilot-business-46|B|hire|Laguna XS 2.1|1","ok":true,"secs":24.968}
+{"t":"2026-12-09T00:36:14.583Z","name":"Laguna XS 2.1","id":"pilot-business-46|B|equipment|Laguna XS 2.1|1","ok":true,"secs":25.793}
+{"t":"2026-12-09T00:36:14.850Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":56.25}
+{"t":"2026-12-09T00:36:19.073Z","name":"Laguna XS 2.1","id":"pilot-business-46|B|okay|Laguna XS 2.1|1","ok":true,"secs":27.265}
+{"t":"2026-12-09T00:36:19.102Z","name":"Step 5 Preview","id":"pilot-business-27|A|equipment|Step 5 Preview|1","ok":true,"secs":111.54}
+{"t":"2026-12-09T00:36:19.604Z","name":"Laguna XS 2.1","id":"pilot-business-46|B|first|Laguna XS 2.1|1","ok":true,"secs":24.972}
+{"t":"2026-12-09T00:36:21.826Z","name":"Laguna XS 2.1","id":"pilot-business-46|C|hire|Laguna XS 2.1|1","ok":true,"secs":20.954}
+{"t":"2026-12-09T00:36:22.762Z","name":"Step 5 Preview","id":"pilot-business-27|B|okay|Step 5 Preview|1","ok":true,"secs":115.2}
+{"t":"2026-12-09T00:36:24.482Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|D|first|Nemotron 3 Ultra|1","ok":true,"secs":37.415}
+{"t":"2026-12-09T00:36:28.478Z","name":"Laguna XS 2.1","id":"pilot-business-46|C|equipment|Laguna XS 2.1|1","ok":true,"secs":23.994}
+{"t":"2026-12-09T00:36:28.565Z","name":"GLM 5.3 Flash","id":"pilot-business-27|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":50.955}
+{"t":"2026-12-09T00:36:29.016Z","name":"Nemotron 3 Ultra","id":"pilot-business-27|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":70.843}
+{"t":"2026-12-09T00:36:31.339Z","name":"Laguna XS 2.1","id":"pilot-business-46|C|okay|Laguna XS 2.1|1","ok":true,"secs":25.398}
+{"t":"2026-12-09T00:36:32.016Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":42.349}
+{"t":"2026-12-09T00:36:32.028Z","name":"Laguna XS 2.1","id":"pilot-business-46|C|first|Laguna XS 2.1|1","ok":true,"secs":23.872}
+{"t":"2026-12-09T00:36:32.126Z","name":"GLM 5.3 Flash","id":"pilot-business-27|C|first|GLM 5.3 Flash|1","ok":true,"secs":48.292}
+{"t":"2026-12-09T00:36:37.139Z","name":"Laguna XS 2.1","id":"pilot-business-46|D|hire|Laguna XS 2.1|1","ok":true,"secs":25.408}
+{"t":"2026-12-09T00:36:38.213Z","name":"Laguna XS 2.1","id":"pilot-business-46|D|equipment|Laguna XS 2.1|1","ok":true,"secs":23.629}
+{"t":"2026-12-09T00:36:40.606Z","name":"Laguna XS 2.1","id":"pilot-business-46|D|okay|Laguna XS 2.1|1","ok":true,"secs":21.532}
+{"t":"2026-12-09T00:36:42.022Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":40.569}
+{"t":"2026-12-09T00:36:44.276Z","name":"Laguna XS 2.1","id":"pilot-business-46|D|first|Laguna XS 2.1|1","ok":true,"secs":24.671}
+{"t":"2026-12-09T00:36:45.095Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|B|hire|Gemini 3.8 Flash|1","ok":true,"secs":70.223}
+{"t":"2026-12-09T00:36:49.317Z","name":"Laguna XS 2.1","id":"pilot-business-2|A|hire|Laguna XS 2.1|1","ok":true,"secs":27.489}
+{"t":"2026-12-09T00:36:50.909Z","name":"Laguna XS 2.1","id":"pilot-business-2|A|equipment|Laguna XS 2.1|1","ok":true,"secs":22.431}
+{"t":"2026-12-09T00:36:51.818Z","name":"GLM 5.3 Flash","id":"pilot-business-27|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":47.418}
+{"t":"2026-12-09T00:36:52.284Z","name":"Step 5 Preview","id":"pilot-business-27|A|hire|Step 5 Preview|1","ok":true,"secs":144.722}
+{"t":"2026-12-09T00:36:52.976Z","name":"Step 5 Preview","id":"pilot-business-27|B|equipment|Step 5 Preview|1","ok":true,"secs":145.414}
+{"t":"2026-12-09T00:36:53.185Z","name":"Step 5 Preview","id":"pilot-business-27|A|okay|Step 5 Preview|1","ok":true,"secs":145.623}
+{"t":"2026-12-09T00:36:54.003Z","name":"Step 5 Preview","id":"pilot-business-27|A|first|Step 5 Preview|1","ok":true,"secs":146.441}
+{"t":"2026-12-09T00:36:55.868Z","name":"Laguna XS 2.1","id":"pilot-business-2|A|okay|Laguna XS 2.1|1","ok":true,"secs":24.528}
+{"t":"2026-12-09T00:36:56.389Z","name":"GLM 5.3 Flash","id":"pilot-business-27|C|okay|GLM 5.3 Flash|1","ok":true,"secs":76.173}
+{"t":"2026-12-09T00:36:56.435Z","name":"GLM 5.3 Flash","id":"pilot-business-27|C|hire|GLM 5.3 Flash|1","ok":true,"secs":79.416}
+{"t":"2026-12-09T00:36:57.487Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":149.925}
+{"t":"2026-12-09T00:36:58.161Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|B|equipment|Gemini 3.8 Flash|1","ok":true,"secs":68.376}
+{"t":"2026-12-09T00:36:58.568Z","name":"Laguna XS 2.1","id":"pilot-business-2|A|first|Laguna XS 2.1|1","ok":true,"secs":26.539}
+{"t":"2026-12-09T00:36:59.878Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|A|first|Nemotron 3 Ultra|1","ok":true,"secs":56.634}
+{"t":"2026-12-09T00:37:01.698Z","name":"GLM 5.3 Flash","id":"pilot-business-27|D|okay|GLM 5.3 Flash|1","ok":true,"secs":33.132}
+{"t":"2026-12-09T00:37:02.139Z","name":"Laguna XS 2.1","id":"pilot-business-2|B|hire|Laguna XS 2.1|1","ok":true,"secs":25}
+{"t":"2026-12-09T00:37:02.475Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":154.913}
+{"t":"2026-12-09T00:37:03.317Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":155.755}
+{"t":"2026-12-09T00:37:03.440Z","name":"Laguna XS 2.1","id":"pilot-business-2|B|equipment|Laguna XS 2.1|1","ok":true,"secs":25.227}
+{"t":"2026-12-09T00:37:03.795Z","name":"GLM 5.3 Flash","id":"pilot-business-27|D|hire|GLM 5.3 Flash|1","ok":true,"secs":74.874}
+{"t":"2026-12-09T00:37:04.285Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":156.723}
+{"t":"2026-12-09T00:37:05.989Z","name":"Laguna XS 2.1","id":"pilot-business-2|B|okay|Laguna XS 2.1|1","ok":true,"secs":25.382}
+{"t":"2026-12-09T00:37:07.812Z","name":"Laguna XS 2.1","id":"pilot-business-2|B|first|Laguna XS 2.1|1","ok":true,"secs":23.534}
+{"t":"2026-12-09T00:37:08.595Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":65.997}
+{"t":"2026-12-09T00:37:09.095Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":161.533}
+{"t":"2026-12-09T00:37:10.322Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":55.469}
+{"t":"2026-12-09T00:37:11.582Z","name":"Laguna XS 2.1","id":"pilot-business-2|C|hire|Laguna XS 2.1|1","ok":true,"secs":22.264}
+{"t":"2026-12-09T00:37:12.074Z","name":"Laguna XS 2.1","id":"pilot-business-2|C|equipment|Laguna XS 2.1|1","ok":true,"secs":21.164}
+{"t":"2026-12-09T00:37:15.033Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":43.014}
+{"t":"2026-12-09T00:37:15.759Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":168.196}
+{"t":"2026-12-09T00:37:18.593Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|B|first|Nemotron 3 Ultra|1","ok":true,"secs":49.576}
+{"t":"2026-12-09T00:37:19.752Z","name":"Step 5 Preview","id":"pilot-business-27|B|first|Step 5 Preview|1","ok":true,"secs":172.19}
+{"t":"2026-12-09T00:37:21.609Z","name":"Laguna XS 2.1","id":"pilot-business-2|C|okay|Laguna XS 2.1|1","ok":true,"secs":25.741}
+{"t":"2026-12-09T00:37:21.650Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":39.627}
+{"t":"2026-12-09T00:37:23.248Z","name":"GLM 5.3 Flash","id":"pilot-business-27|D|first|GLM 5.3 Flash|1","ok":true,"secs":51.121}
+{"t":"2026-12-09T00:37:26.437Z","name":"Laguna XS 2.1","id":"pilot-business-2|C|first|Laguna XS 2.1|1","ok":true,"secs":27.868}
+{"t":"2026-12-09T00:37:27.170Z","name":"GLM 5.3 Flash","id":"pilot-business-27|A|hire|GLM 5.3 Flash|1","ok":true,"secs":179.608}
+{"t":"2026-12-09T00:37:27.233Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":76.28}
+{"t":"2026-12-09T00:37:29.121Z","name":"GLM 5.3 Flash","id":"pilot-business-27|A|equipment|GLM 5.3 Flash|1","ok":false,"secs":181.559,"error":"answer cut off (length)"}
+{"t":"2026-12-09T00:37:31.673Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:37:32.002Z","name":"Laguna XS 2.1","id":"pilot-business-2|D|hire|Laguna XS 2.1|1","ok":true,"secs":29.863}
+{"t":"2026-12-09T00:37:35.784Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:37:37.316Z","name":"Laguna XS 2.1","id":"pilot-business-2|D|equipment|Laguna XS 2.1|1","ok":true,"secs":33.875}
+{"t":"2026-12-09T00:37:38.083Z","name":"Step 5 Preview","id":"pilot-business-27|C|hire|Step 5 Preview|1","ok":true,"secs":78.98}
+{"t":"2026-12-09T00:37:39.896Z","name":"Step 5 Preview","id":"pilot-business-27|B|hire|Step 5 Preview|1","ok":true,"secs":192.334}
+{"t":"2026-12-09T00:37:40.444Z","name":"Step 5 Preview","id":"pilot-business-27|C|equipment|Step 5 Preview|1","ok":true,"secs":77.681}
+{"t":"2026-12-09T00:37:41.510Z","name":"Laguna XS 2.1","id":"pilot-business-2|D|okay|Laguna XS 2.1|1","ok":true,"secs":35.52}
+{"t":"2026-12-09T00:37:42.200Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":77.717}
+{"t":"2026-12-09T00:37:43.177Z","name":"Laguna XS 2.1","id":"pilot-business-2|D|first|Laguna XS 2.1|1","ok":true,"secs":35.364}
+{"t":"2026-12-09T00:37:43.834Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T00:37:44.491Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:37:48.053Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":48.174}
+{"t":"2026-12-09T00:37:48.573Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:37:53.418Z","name":"Laguna XS 2.1","id":"pilot-business-24|A|equipment|Laguna XS 2.1|1","ok":true,"secs":41.344}
+{"t":"2026-12-09T00:37:53.606Z","name":"Laguna XS 2.1","id":"pilot-business-24|A|hire|Laguna XS 2.1|1","ok":true,"secs":42.024}
+{"t":"2026-12-09T00:37:58.750Z","name":"GLM 5.3 Flash","id":"pilot-business-46|A|hire|GLM 5.3 Flash|1","ok":true,"secs":66.931}
+{"t":"2026-12-09T00:37:59.811Z","name":"Laguna XS 2.1","id":"pilot-business-24|A|okay|Laguna XS 2.1|1","ok":true,"secs":38.201}
+{"t":"2026-12-09T00:38:04.010Z","name":"Laguna XS 2.1","id":"pilot-business-24|A|first|Laguna XS 2.1|1","ok":true,"secs":37.573}
+{"t":"2026-12-09T00:38:07.829Z","name":"Step 5 Preview","id":"pilot-business-27|C|okay|Step 5 Preview|1","ok":true,"secs":75.545}
+{"t":"2026-12-09T00:38:08.716Z","name":"GLM 5.3 Flash","id":"pilot-business-46|A|first|GLM 5.3 Flash|1","ok":true,"secs":67.018}
+{"t":"2026-12-09T00:38:11.150Z","name":"Step 5 Preview","id":"pilot-business-27|D|equipment|Step 5 Preview|1","ok":true,"secs":77.147}
+{"t":"2026-12-09T00:38:11.219Z","name":"Laguna XS 2.1","id":"pilot-business-24|B|hire|Laguna XS 2.1|1","ok":true,"secs":39.216}
+{"t":"2026-12-09T00:38:11.967Z","name":"Laguna XS 2.1","id":"pilot-business-24|B|equipment|Laguna XS 2.1|1","ok":true,"secs":34.651}
+{"t":"2026-12-09T00:38:12.572Z","name":"GLM 5.3 Flash","id":"pilot-business-46|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":76.183}
+{"t":"2026-12-09T00:38:13.787Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|C|first|Nemotron 3 Ultra|1","ok":true,"secs":65.191}
+{"t":"2026-12-09T00:38:14.466Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|B|okay|Gemini 3.8 Flash|1","ok":true,"secs":89.37}
+{"t":"2026-12-09T00:38:15.915Z","name":"Step 5 Preview","id":"pilot-business-27|D|hire|Step 5 Preview|1","ok":true,"secs":82.729}
+{"t":"2026-12-09T00:38:17.357Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":62.323}
+{"t":"2026-12-09T00:38:17.511Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":58.917}
+{"t":"2026-12-09T00:38:19.378Z","name":"Laguna XS 2.1","id":"pilot-business-24|B|okay|Laguna XS 2.1|1","ok":true,"secs":37.867}
+{"t":"2026-12-09T00:38:20.409Z","name":"Laguna XS 2.1","id":"pilot-business-24|B|first|Laguna XS 2.1|1","ok":true,"secs":37.232}
+{"t":"2026-12-09T00:38:25.038Z","name":"Laguna XS 2.1","id":"pilot-business-24|C|hire|Laguna XS 2.1|1","ok":true,"secs":31.619}
+{"t":"2026-12-09T00:38:26.675Z","name":"Laguna XS 2.1","id":"pilot-business-24|C|equipment|Laguna XS 2.1|1","ok":true,"secs":33.068}
+{"t":"2026-12-09T00:38:28.918Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|D|first|Nemotron 3 Ultra|1","ok":true,"secs":67.268}
+{"t":"2026-12-09T00:38:29.749Z","name":"Laguna XS 2.1","id":"pilot-business-24|C|okay|Laguna XS 2.1|1","ok":true,"secs":29.937}
+{"t":"2026-12-09T00:38:31.176Z","name":"Laguna XS 2.1","id":"pilot-business-24|C|first|Laguna XS 2.1|1","ok":true,"secs":27.166}
+{"t":"2026-12-09T00:38:33.926Z","name":"GLM 5.3 Flash","id":"pilot-business-46|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":70.677}
+{"t":"2026-12-09T00:38:35.828Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":93.352}
+{"t":"2026-12-09T00:38:37.633Z","name":"GLM 5.3 Flash","id":"pilot-business-46|B|okay|GLM 5.3 Flash|1","ok":true,"secs":70.463}
+{"t":"2026-12-09T00:38:38.700Z","name":"Laguna XS 2.1","id":"pilot-business-24|D|hire|Laguna XS 2.1|1","ok":true,"secs":27.48}
+{"t":"2026-12-09T00:38:39.411Z","name":"Laguna XS 2.1","id":"pilot-business-24|D|equipment|Laguna XS 2.1|1","ok":true,"secs":27.444}
+{"t":"2026-12-09T00:38:43.383Z","name":"GLM 5.3 Flash","id":"pilot-business-46|A|okay|GLM 5.3 Flash|1","ok":true,"secs":106.946}
+{"t":"2026-12-09T00:38:43.927Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":76.693}
+{"t":"2026-12-09T00:38:44.121Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|B|first|Gemini 3.8 Flash|1","ok":true,"secs":105.96}
+{"t":"2026-12-09T00:38:44.940Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":101.622}
+{"t":"2026-12-09T00:38:46.049Z","name":"Step 5 Preview","id":"pilot-business-27|C|first|Step 5 Preview|1","ok":true,"secs":113.072}
+{"t":"2026-12-09T00:38:48.219Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":66.019}
+{"t":"2026-12-09T00:38:49.086Z","name":"Laguna XS 2.1","id":"pilot-business-24|D|okay|Laguna XS 2.1|1","ok":true,"secs":29.707}
+{"t":"2026-12-09T00:38:49.184Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":261.621}
+{"t":"2026-12-09T00:38:49.693Z","name":"Nemotron 3 Ultra","id":"pilot-business-46|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":99.371}
+{"t":"2026-12-09T00:38:49.985Z","name":"Laguna XS 2.1","id":"pilot-business-24|D|first|Laguna XS 2.1|1","ok":true,"secs":29.575}
+{"t":"2026-12-09T00:38:51.030Z","name":"GLM 5.3 Flash","id":"pilot-business-46|B|hire|GLM 5.3 Flash|1","ok":true,"secs":107.235}
+{"t":"2026-12-09T00:38:52.340Z","name":"Laguna XS 2.1","id":"pilot-business-6|A|hire|Laguna XS 2.1|1","ok":true,"secs":27.301}
+{"t":"2026-12-09T00:38:52.615Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":96.856}
+{"t":"2026-12-09T00:38:54.470Z","name":"Laguna XS 2.1","id":"pilot-business-6|A|equipment|Laguna XS 2.1|1","ok":true,"secs":27.795}
+{"t":"2026-12-09T00:38:56.852Z","name":"Laguna XS 2.1","id":"pilot-business-6|A|okay|Laguna XS 2.1|1","ok":true,"secs":27.101}
+{"t":"2026-12-09T00:39:00.171Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":272.609}
+{"t":"2026-12-09T00:39:00.197Z","name":"Laguna XS 2.1","id":"pilot-business-6|A|first|Laguna XS 2.1|1","ok":true,"secs":29.02}
+{"t":"2026-12-09T00:39:03.363Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":75.309}
+{"t":"2026-12-09T00:39:06.077Z","name":"Laguna XS 2.1","id":"pilot-business-6|B|hire|Laguna XS 2.1|1","ok":true,"secs":27.377}
+{"t":"2026-12-09T00:39:06.345Z","name":"Laguna XS 2.1","id":"pilot-business-6|B|equipment|Laguna XS 2.1|1","ok":true,"secs":26.933}
+{"t":"2026-12-09T00:39:09.218Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":51.707}
+{"t":"2026-12-09T00:39:10.556Z","name":"Step 5 Preview","id":"pilot-business-27|D|first|Step 5 Preview|1","ok":true,"secs":92.473}
+{"t":"2026-12-09T00:39:13.307Z","name":"GLM 5.3 Flash","id":"pilot-business-46|C|okay|GLM 5.3 Flash|1","ok":true,"secs":60.735}
+{"t":"2026-12-09T00:39:13.569Z","name":"Step 5 Preview","id":"pilot-business-27|D|okay|Step 5 Preview|1","ok":true,"secs":113.816}
+{"t":"2026-12-09T00:39:16.291Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|C|hire|Gemini 3.8 Flash|1","ok":true,"secs":61.825}
+{"t":"2026-12-09T00:39:16.936Z","name":"Laguna XS 2.1","id":"pilot-business-6|B|okay|Laguna XS 2.1|1","ok":true,"secs":27.849}
+{"t":"2026-12-09T00:39:21.694Z","name":"Laguna XS 2.1","id":"pilot-business-6|B|first|Laguna XS 2.1|1","ok":true,"secs":31.707}
+{"t":"2026-12-09T00:39:21.897Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":64.54}
+{"t":"2026-12-09T00:39:21.994Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":144.506}
+{"t":"2026-12-09T00:39:22.632Z","name":"GLM 5.3 Flash","id":"pilot-business-46|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":73.915}
+{"t":"2026-12-09T00:39:23.751Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|A|first|Nemotron 3 Ultra|1","ok":true,"secs":69.964}
+{"t":"2026-12-09T00:39:24.450Z","name":"Laguna XS 2.1","id":"pilot-business-6|C|hire|Laguna XS 2.1|1","ok":true,"secs":32.109}
+{"t":"2026-12-09T00:39:28.017Z","name":"Laguna XS 2.1","id":"pilot-business-6|C|equipment|Laguna XS 2.1|1","ok":true,"secs":33.547}
+{"t":"2026-12-09T00:39:28.436Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:39:29.614Z","name":"GLM 5.3 Flash","id":"pilot-business-46|C|first|GLM 5.3 Flash|1","ok":true,"secs":55.688}
+{"t":"2026-12-09T00:39:30.176Z","name":"Laguna XS 2.1","id":"pilot-business-6|C|okay|Laguna XS 2.1|1","ok":true,"secs":33.323}
+{"t":"2026-12-09T00:39:32.024Z","name":"Laguna XS 2.1","id":"pilot-business-6|C|first|Laguna XS 2.1|1","ok":true,"secs":31.822}
+{"t":"2026-12-09T00:39:34.302Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":44.608}
+{"t":"2026-12-09T00:39:34.549Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":46.33}
+{"t":"2026-12-09T00:39:35.690Z","name":"Laguna XS 2.1","id":"pilot-business-6|D|hire|Laguna XS 2.1|1","ok":true,"secs":29.612}
+{"t":"2026-12-09T00:39:37.985Z","name":"Laguna XS 2.1","id":"pilot-business-6|D|equipment|Laguna XS 2.1|1","ok":true,"secs":31.64}
+{"t":"2026-12-09T00:39:38.091Z","name":"GLM 5.3 Flash","id":"pilot-business-46|C|hire|GLM 5.3 Flash|1","ok":true,"secs":99.34}
+{"t":"2026-12-09T00:39:38.599Z","name":"Step 5 Preview","id":"pilot-business-46|A|equipment|Step 5 Preview|1","ok":true,"secs":118.154}
+{"t":"2026-12-09T00:39:43.111Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|B|first|Nemotron 3 Ultra|1","ok":true,"secs":59.183}
+{"t":"2026-12-09T00:39:45.404Z","name":"Laguna XS 2.1","id":"pilot-business-6|D|okay|Laguna XS 2.1|1","ok":true,"secs":28.467}
+{"t":"2026-12-09T00:39:46.948Z","name":"Laguna XS 2.1","id":"pilot-business-6|D|first|Laguna XS 2.1|1","ok":true,"secs":25.253}
+{"t":"2026-12-09T00:39:47.503Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":44.139}
+{"t":"2026-12-09T00:39:47.619Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:39:50.242Z","name":"GLM 5.3 Flash","id":"pilot-business-46|D|hire|GLM 5.3 Flash|1","ok":true,"secs":72.608}
+{"t":"2026-12-09T00:39:51.304Z","name":"GLM 5.3 Flash","id":"pilot-business-46|D|okay|GLM 5.3 Flash|1","ok":true,"secs":60.273}
+{"t":"2026-12-09T00:39:52.687Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|C|first|Nemotron 3 Ultra|1","ok":true,"secs":43.469}
+{"t":"2026-12-09T00:39:53.775Z","name":"Step 5 Preview","id":"pilot-business-46|B|equipment|Step 5 Preview|1","ok":true,"secs":67.725}
+{"t":"2026-12-09T00:39:57.298Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":81.469}
+{"t":"2026-12-09T00:39:57.900Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":168.804}
+{"t":"2026-12-09T00:39:59.754Z","name":"GLM 5.3 Flash","id":"pilot-business-46|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":76.371}
+{"t":"2026-12-09T00:40:00.409Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|A|hire|Laguna XS 2.1|1","ok":true,"secs":35.958}
+{"t":"2026-12-09T00:40:01.179Z","name":"GLM 5.3 Flash","id":"pilot-business-46|B|first|GLM 5.3 Flash|1","ok":true,"secs":152.058}
+{"t":"2026-12-09T00:40:01.461Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|A|equipment|Laguna XS 2.1|1","ok":true,"secs":33.444}
+{"t":"2026-12-09T00:40:01.528Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|A|first|Laguna XS 2.1|1","ok":true,"secs":29.503}
+{"t":"2026-12-09T00:40:01.556Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|A|okay|Laguna XS 2.1|1","ok":true,"secs":31.378}
+{"t":"2026-12-09T00:40:05.063Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":96.144}
+{"t":"2026-12-09T00:40:06.074Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|B|hire|Laguna XS 2.1|1","ok":true,"secs":30.384}
+{"t":"2026-12-09T00:40:06.166Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":42.415}
+{"t":"2026-12-09T00:40:06.603Z","name":"GLM 5.3 Flash","id":"pilot-business-46|D|first|GLM 5.3 Flash|1","ok":true,"secs":53.294}
+{"t":"2026-12-09T00:40:07.408Z","name":"Step 5 Preview","id":"pilot-business-46|A|hire|Step 5 Preview|1","ok":true,"secs":147.511}
+{"t":"2026-12-09T00:40:07.505Z","name":"Step 5 Preview","id":"pilot-business-46|A|okay|Step 5 Preview|1","ok":true,"secs":119.675}
+{"t":"2026-12-09T00:40:07.719Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|B|equipment|Laguna XS 2.1|1","ok":true,"secs":29.734}
+{"t":"2026-12-09T00:40:14.020Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|B|okay|Laguna XS 2.1|1","ok":true,"secs":28.615}
+{"t":"2026-12-09T00:40:14.604Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":52.707}
+{"t":"2026-12-09T00:40:15.223Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|B|first|Laguna XS 2.1|1","ok":true,"secs":28.274}
+{"t":"2026-12-09T00:40:15.517Z","name":"Step 5 Preview","id":"pilot-business-46|A|first|Step 5 Preview|1","ok":true,"secs":124.367}
+{"t":"2026-12-09T00:40:19.126Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":44.824}
+{"t":"2026-12-09T00:40:22.932Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:40:24.425Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:40:24.779Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|C|equipment|Gemini 3.8 Flash|1","ok":true,"secs":100.657}
+{"t":"2026-12-09T00:40:31.866Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|C|hire|Laguna XS 2.1|1","ok":true,"secs":31.456}
+{"t":"2026-12-09T00:40:32.624Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|C|equipment|Laguna XS 2.1|1","ok":true,"secs":31.163}
+{"t":"2026-12-09T00:40:35.773Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|C|okay|Laguna XS 2.1|1","ok":true,"secs":34.244}
+{"t":"2026-12-09T00:40:35.853Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|C|first|Laguna XS 2.1|1","ok":true,"secs":34.297}
+{"t":"2026-12-09T00:40:41.098Z","name":"Nemotron 3 Ultra","id":"pilot-business-2|D|first|Nemotron 3 Ultra|1","ok":true,"secs":66.549}
+{"t":"2026-12-09T00:40:43.564Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|D|hire|Laguna XS 2.1|1","ok":true,"secs":37.489}
+{"t":"2026-12-09T00:40:47.791Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|D|equipment|Laguna XS 2.1|1","ok":true,"secs":40.072}
+{"t":"2026-12-09T00:40:49.348Z","name":"GLM 5.3 Flash","id":"pilot-business-2|A|first|GLM 5.3 Flash|1","ok":true,"secs":59.105}
+{"t":"2026-12-09T00:40:49.460Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|D|okay|Laguna XS 2.1|1","ok":true,"secs":35.44}
+{"t":"2026-12-09T00:40:52.743Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-0|D|first|Laguna XS 2.1|1","ok":true,"secs":37.52}
+{"t":"2026-12-09T00:40:54.625Z","name":"GLM 5.3 Flash","id":"pilot-business-2|B|hire|GLM 5.3 Flash|1","ok":true,"secs":63.32}
+{"t":"2026-12-09T00:40:55.316Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":62.628}
+{"t":"2026-12-09T00:40:56.487Z","name":"GLM 5.3 Flash","id":"pilot-business-2|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":86.871}
+{"t":"2026-12-09T00:40:57.074Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|A|hire|Laguna XS 2.1|1","ok":true,"secs":25.207}
+{"t":"2026-12-09T00:40:57.567Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|C|okay|Gemini 3.8 Flash|1","ok":true,"secs":101.275}
+{"t":"2026-12-09T00:40:58.334Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|A|equipment|Laguna XS 2.1|1","ok":true,"secs":25.71}
+{"t":"2026-12-09T00:41:00.173Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|A|okay|Laguna XS 2.1|1","ok":true,"secs":24.4}
+{"t":"2026-12-09T00:41:01.181Z","name":"GLM 5.3 Flash","id":"pilot-business-2|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":61.427}
+{"t":"2026-12-09T00:41:01.674Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|A|first|Laguna XS 2.1|1","ok":true,"secs":25.821}
+{"t":"2026-12-09T00:41:02.494Z","name":"Step 5 Preview","id":"pilot-business-46|B|okay|Step 5 Preview|1","ok":true,"secs":111.937}
+{"t":"2026-12-09T00:41:03.802Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|A|first|Nemotron 3 Ultra|1","ok":true,"secs":58.738}
+{"t":"2026-12-09T00:41:05.917Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|B|hire|Laguna XS 2.1|1","ok":true,"secs":22.352}
+{"t":"2026-12-09T00:41:06.545Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|B|equipment|Laguna XS 2.1|1","ok":true,"secs":18.753}
+{"t":"2026-12-09T00:41:07.231Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":79.727}
+{"t":"2026-12-09T00:41:09.950Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|B|okay|Laguna XS 2.1|1","ok":true,"secs":20.49}
+{"t":"2026-12-09T00:41:11.024Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|B|first|Laguna XS 2.1|1","ok":true,"secs":18.281}
+{"t":"2026-12-09T00:41:18.298Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|C|hire|Laguna XS 2.1|1","ok":true,"secs":21.224}
+{"t":"2026-12-09T00:41:18.925Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|C|equipment|Laguna XS 2.1|1","ok":true,"secs":20.59}
+{"t":"2026-12-09T00:41:19.070Z","name":"GLM 5.3 Flash","id":"pilot-business-2|B|okay|GLM 5.3 Flash|1","ok":true,"secs":77.89}
+{"t":"2026-12-09T00:41:21.473Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|C|okay|Laguna XS 2.1|1","ok":true,"secs":21.297}
+{"t":"2026-12-09T00:41:23.864Z","name":"GLM 5.3 Flash","id":"pilot-business-2|A|okay|GLM 5.3 Flash|1","ok":true,"secs":105.772}
+{"t":"2026-12-09T00:41:23.947Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|C|first|Laguna XS 2.1|1","ok":true,"secs":22.272}
+{"t":"2026-12-09T00:41:25.175Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":79.008}
+{"t":"2026-12-09T00:41:27.685Z","name":"Step 5 Preview","id":"pilot-business-46|B|hire|Step 5 Preview|1","ok":true,"secs":191.769}
+{"t":"2026-12-09T00:41:28.124Z","name":"GLM 5.3 Flash","id":"pilot-business-2|B|first|GLM 5.3 Flash|1","ok":true,"secs":81.52}
+{"t":"2026-12-09T00:41:28.917Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|D|hire|Laguna XS 2.1|1","ok":true,"secs":23}
+{"t":"2026-12-09T00:41:30.484Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":75.879}
+{"t":"2026-12-09T00:41:30.864Z","name":"GLM 5.3 Flash","id":"pilot-business-2|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":36.239}
+{"t":"2026-12-09T00:41:31.635Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|D|equipment|Laguna XS 2.1|1","ok":true,"secs":25.089}
+{"t":"2026-12-09T00:41:32.435Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":37.119}
+{"t":"2026-12-09T00:41:34.880Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|D|okay|Laguna XS 2.1|1","ok":true,"secs":24.93}
+{"t":"2026-12-09T00:41:35.804Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-9|D|first|Laguna XS 2.1|1","ok":true,"secs":24.779}
+{"t":"2026-12-09T00:41:36.042Z","name":"GLM 5.3 Flash","id":"pilot-business-2|A|hire|GLM 5.3 Flash|1","ok":true,"secs":133.41}
+{"t":"2026-12-09T00:41:37.023Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|A|hire|Laguna XS 2.1|1","ok":true,"secs":18.725}
+{"t":"2026-12-09T00:41:41.007Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|A|equipment|Laguna XS 2.1|1","ok":true,"secs":22.081}
+{"t":"2026-12-09T00:41:42.007Z","name":"GLM 5.3 Flash","id":"pilot-business-2|C|hire|GLM 5.3 Flash|1","ok":true,"secs":52.651}
+{"t":"2026-12-09T00:41:42.239Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|A|okay|Laguna XS 2.1|1","ok":true,"secs":20.766}
+{"t":"2026-12-09T00:41:44.469Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|A|first|Laguna XS 2.1|1","ok":true,"secs":20.521}
+{"t":"2026-12-09T00:41:45.194Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":37.963}
+{"t":"2026-12-09T00:41:47.465Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":43.662}
+{"t":"2026-12-09T00:41:49.032Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":179.847}
+{"t":"2026-12-09T00:41:50.837Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|B|hire|Laguna XS 2.1|1","ok":true,"secs":21.919}
+{"t":"2026-12-09T00:41:53.504Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":289.218}
+{"t":"2026-12-09T00:41:54.215Z","name":"GLM 5.3 Flash","id":"pilot-business-2|C|okay|GLM 5.3 Flash|1","ok":true,"secs":57.728}
+{"t":"2026-12-09T00:41:54.285Z","name":"Step 5 Preview","id":"pilot-business-46|C|hire|Step 5 Preview|1","ok":true,"secs":135.686}
+{"t":"2026-12-09T00:41:57.002Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|B|first|Nemotron 3 Ultra|1","ok":true,"secs":75.903}
+{"t":"2026-12-09T00:41:59.694Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|C|first|Nemotron 3 Ultra|1","ok":true,"secs":34.519}
+{"t":"2026-12-09T00:42:00.784Z","name":"Step 5 Preview","id":"pilot-business-46|D|hire|Step 5 Preview|1","ok":true,"secs":105.267}
+{"t":"2026-12-09T00:42:01.149Z","name":"Step 5 Preview","id":"pilot-business-46|B|first|Step 5 Preview|1","ok":true,"secs":167.58}
+{"t":"2026-12-09T00:42:01.350Z","name":"Step 5 Preview","id":"pilot-business-46|C|equipment|Step 5 Preview|1","ok":true,"secs":127.574}
+{"t":"2026-12-09T00:42:02.039Z","name":"GLM 5.3 Flash","id":"pilot-business-2|C|first|GLM 5.3 Flash|1","ok":true,"secs":60.858}
+{"t":"2026-12-09T00:42:02.420Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":29.984}
+{"t":"2026-12-09T00:42:05.174Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|B|equipment|Laguna XS 2.1|1","ok":true,"secs":33.539}
+{"t":"2026-12-09T00:42:05.523Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":106.396}
+{"t":"2026-12-09T00:42:05.575Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|B|okay|Laguna XS 2.1|1","ok":true,"secs":30.694}
+{"t":"2026-12-09T00:42:05.646Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|B|first|Laguna XS 2.1|1","ok":true,"secs":29.842}
+{"t":"2026-12-09T00:42:05.719Z","name":"GLM 5.3 Flash","id":"pilot-business-2|D|hire|GLM 5.3 Flash|1","ok":true,"secs":46.648}
+{"t":"2026-12-09T00:42:06.909Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|C|equipment|Laguna XS 2.1|1","ok":true,"secs":25.901}
+{"t":"2026-12-09T00:42:06.990Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":36.506}
+{"t":"2026-12-09T00:42:07.562Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|C|hire|Laguna XS 2.1|1","ok":true,"secs":30.539}
+{"t":"2026-12-09T00:42:12.059Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|C|first|Laguna XS 2.1|1","ok":true,"secs":27.59}
+{"t":"2026-12-09T00:42:12.160Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|C|okay|Laguna XS 2.1|1","ok":true,"secs":29.92}
+{"t":"2026-12-09T00:42:12.369Z","name":"GLM 5.3 Flash","id":"pilot-business-2|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":48.505}
+{"t":"2026-12-09T00:42:12.408Z","name":"GLM 5.3 Flash","id":"pilot-business-2|D|okay|GLM 5.3 Flash|1","ok":true,"secs":44.283}
+{"t":"2026-12-09T00:42:17.113Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|D|hire|Laguna XS 2.1|1","ok":true,"secs":26.276}
+{"t":"2026-12-09T00:42:25.496Z","name":"Step 5 Preview","id":"pilot-business-46|D|okay|Step 5 Preview|1","ok":true,"secs":57.811}
+{"t":"2026-12-09T00:42:27.446Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":207.274}
+{"t":"2026-12-09T00:42:27.903Z","name":"Step 5 Preview","id":"pilot-business-46|C|okay|Step 5 Preview|1","ok":true,"secs":140.495}
+{"t":"2026-12-09T00:42:28.258Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":43.063}
+{"t":"2026-12-09T00:42:29.640Z","name":"GLM 5.3 Flash","id":"pilot-business-2|D|first|GLM 5.3 Flash|1","ok":true,"secs":58.775}
+{"t":"2026-12-09T00:42:30.533Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|D|first|Nemotron 3 Ultra|1","ok":true,"secs":43.068}
+{"t":"2026-12-09T00:42:32.891Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|C|first|Gemini 3.8 Flash|1","ok":true,"secs":128.112}
+{"t":"2026-12-09T00:42:35.167Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|D|equipment|Laguna XS 2.1|1","ok":true,"secs":29.992}
+{"t":"2026-12-09T00:42:35.291Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|D|hire|Gemini 3.8 Flash|1","ok":true,"secs":97.723}
+{"t":"2026-12-09T00:42:35.349Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":38.347}
+{"t":"2026-12-09T00:42:36.848Z","name":"GLM 5.3 Flash","id":"pilot-business-24|A|hire|GLM 5.3 Flash|1","ok":true,"secs":60.805}
+{"t":"2026-12-09T00:42:37.798Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|D|okay|Laguna XS 2.1|1","ok":true,"secs":32.223}
+{"t":"2026-12-09T00:42:39.009Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-1|D|first|Laguna XS 2.1|1","ok":true,"secs":33.363}
+{"t":"2026-12-09T00:42:43.040Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|A|hire|Laguna XS 2.1|1","ok":true,"secs":36.13}
+{"t":"2026-12-09T00:42:44.498Z","name":"Step 5 Preview","id":"pilot-business-46|C|first|Step 5 Preview|1","ok":true,"secs":156.992}
+{"t":"2026-12-09T00:42:45.542Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|A|equipment|Laguna XS 2.1|1","ok":true,"secs":37.98}
+{"t":"2026-12-09T00:42:48.155Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|A|okay|Laguna XS 2.1|1","ok":true,"secs":36.095}
+{"t":"2026-12-09T00:42:48.258Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|A|first|Laguna XS 2.1|1","ok":true,"secs":36.097}
+{"t":"2026-12-09T00:42:48.814Z","name":"MiniMax M3.1 Flash","id":"pilot-business-27|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":243.873}
+{"t":"2026-12-09T00:42:53.957Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|B|hire|Laguna XS 2.1|1","ok":true,"secs":36.843}
+{"t":"2026-12-09T00:42:54.398Z","name":"Step 5 Preview","id":"pilot-business-46|D|equipment|Step 5 Preview|1","ok":true,"secs":111.904}
+{"t":"2026-12-09T00:42:54.812Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:42:56.073Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":56.378}
+{"t":"2026-12-09T00:43:04.429Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|B|equipment|Laguna XS 2.1|1","ok":true,"secs":29.261}
+{"t":"2026-12-09T00:43:09.540Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|B|okay|Laguna XS 2.1|1","ok":true,"secs":31.742}
+{"t":"2026-12-09T00:43:10.358Z","name":"GLM 5.3 Flash","id":"pilot-business-24|A|okay|GLM 5.3 Flash|1","ok":true,"secs":76.143}
+{"t":"2026-12-09T00:43:11.595Z","name":"Step 5 Preview","id":"pilot-business-2|A|equipment|Step 5 Preview|1","ok":true,"secs":70.445}
+{"t":"2026-12-09T00:43:11.909Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":194.61}
+{"t":"2026-12-09T00:43:11.971Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|B|first|Laguna XS 2.1|1","ok":true,"secs":32.961}
+{"t":"2026-12-09T00:43:12.001Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":69.58}
+{"t":"2026-12-09T00:43:12.842Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|C|hire|Laguna XS 2.1|1","ok":true,"secs":29.8}
+{"t":"2026-12-09T00:43:13.506Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":260.891}
+{"t":"2026-12-09T00:43:13.560Z","name":"GLM 5.3 Flash","id":"pilot-business-24|A|first|GLM 5.3 Flash|1","ok":true,"secs":71.513}
+{"t":"2026-12-09T00:43:13.790Z","name":"GLM 5.3 Flash","id":"pilot-business-24|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":91.782}
+{"t":"2026-12-09T00:43:14.783Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|C|equipment|Laguna XS 2.1|1","ok":true,"secs":29.241}
+{"t":"2026-12-09T00:43:15.068Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":68.077}
+{"t":"2026-12-09T00:43:16.228Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":47.969}
+{"t":"2026-12-09T00:43:17.970Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|A|hire|Nemotron 3 Ultra|1","ok":false,"secs":214.859,"error":"empty answer (length)"}
+{"t":"2026-12-09T00:43:17.973Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|C|okay|Laguna XS 2.1|1","ok":true,"secs":29.817}
+{"t":"2026-12-09T00:43:19.420Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|C|first|Laguna XS 2.1|1","ok":true,"secs":31.161}
+{"t":"2026-12-09T00:43:21.208Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":50.674}
+{"t":"2026-12-09T00:43:22.316Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|D|hire|Laguna XS 2.1|1","ok":true,"secs":28.359}
+{"t":"2026-12-09T00:43:22.591Z","name":"GLM 5.3 Flash","id":"pilot-business-24|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":70.221}
+{"t":"2026-12-09T00:43:23.877Z","name":"GLM 5.3 Flash","id":"pilot-business-24|B|okay|GLM 5.3 Flash|1","ok":true,"secs":71.469}
+{"t":"2026-12-09T00:43:27.461Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|D|equipment|Laguna XS 2.1|1","ok":true,"secs":23.032}
+{"t":"2026-12-09T00:43:27.707Z","name":"GLM 5.3 Flash","id":"pilot-business-24|C|hire|GLM 5.3 Flash|1","ok":true,"secs":50.859}
+{"t":"2026-12-09T00:43:29.190Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|D|okay|Laguna XS 2.1|1","ok":true,"secs":19.65}
+{"t":"2026-12-09T00:43:35.023Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-6|D|first|Laguna XS 2.1|1","ok":true,"secs":23.051}
+{"t":"2026-12-09T00:43:38.435Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|A|hire|Laguna XS 2.1|1","ok":true,"secs":25.592}
+{"t":"2026-12-09T00:43:42.506Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|D|okay|Gemini 3.8 Flash|1","ok":true,"secs":67.214}
+{"t":"2026-12-09T00:43:44.931Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|A|equipment|Laguna XS 2.1|1","ok":true,"secs":30.147}
+{"t":"2026-12-09T00:43:49.448Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":53.374}
+{"t":"2026-12-09T00:43:51.541Z","name":"GLM 5.3 Flash","id":"pilot-business-24|B|first|GLM 5.3 Flash|1","ok":true,"secs":81.9}
+{"t":"2026-12-09T00:43:51.733Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|A|okay|Laguna XS 2.1|1","ok":true,"secs":33.759}
+{"t":"2026-12-09T00:43:51.880Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":39.878}
+{"t":"2026-12-09T00:43:52.051Z","name":"GLM 5.3 Flash","id":"pilot-business-24|B|hire|GLM 5.3 Flash|1","ok":true,"secs":106.33}
+{"t":"2026-12-09T00:43:52.615Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":123.582}
+{"t":"2026-12-09T00:43:53.068Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|A|first|Laguna XS 2.1|1","ok":true,"secs":33.648}
+{"t":"2026-12-09T00:43:56.592Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|B|hire|Laguna XS 2.1|1","ok":true,"secs":34.276}
+{"t":"2026-12-09T00:43:58.561Z","name":"GLM 5.3 Flash","id":"pilot-business-24|C|first|GLM 5.3 Flash|1","ok":true,"secs":44.77}
+{"t":"2026-12-09T00:43:59.925Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|D|equipment|Gemini 3.8 Flash|1","ok":true,"secs":87.034}
+{"t":"2026-12-09T00:44:00.152Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|B|equipment|Laguna XS 2.1|1","ok":true,"secs":32.691}
+{"t":"2026-12-09T00:44:02.563Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":503,"attempt":1}
+{"t":"2026-12-09T00:44:04.114Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|B|okay|Laguna XS 2.1|1","ok":true,"secs":34.923}
+{"t":"2026-12-09T00:44:04.479Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|C|first|Nemotron 3 Ultra|1","ok":true,"secs":48.251}
+{"t":"2026-12-09T00:44:05.169Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|B|first|Laguna XS 2.1|1","ok":true,"secs":30.145}
+{"t":"2026-12-09T00:44:06.698Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:44:07.348Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|C|hire|Laguna XS 2.1|1","ok":true,"secs":28.913}
+{"t":"2026-12-09T00:44:08.443Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|C|equipment|Laguna XS 2.1|1","ok":true,"secs":23.511}
+{"t":"2026-12-09T00:44:08.935Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":47.726}
+{"t":"2026-12-09T00:44:08.972Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|B|first|Nemotron 3 Ultra|1","ok":true,"secs":93.623}
+{"t":"2026-12-09T00:44:09.005Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":53.936}
+{"t":"2026-12-09T00:44:26.758Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:44:26.773Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:44:26.776Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:44:30.902Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:44:30.907Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:44:46.484Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":20.225}
+{"t":"2026-12-09T00:44:47.588Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":503,"attempt":3}
+{"t":"2026-12-09T00:44:48.234Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|D|first|Nemotron 3 Ultra|1","ok":true,"secs":21.975}
+{"t":"2026-12-09T00:44:51.890Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":25.631}
+{"t":"2026-12-09T00:44:54.701Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":28.442}
+{"t":"2026-12-09T00:44:59.365Z","name":"GLM 5.3 Flash","id":"pilot-business-24|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":33.105}
+{"t":"2026-12-09T00:45:00.144Z","name":"GLM 5.3 Flash","id":"pilot-business-24|D|hire|GLM 5.3 Flash|1","ok":true,"secs":33.884}
+{"t":"2026-12-09T00:45:00.276Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":34.016}
+{"t":"2026-12-09T00:45:03.863Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:45:07.359Z","name":"Gemini 3.8 Flash","id":"pilot-business-27|D|first|Gemini 3.8 Flash|1","ok":true,"secs":41.098}
+{"t":"2026-12-09T00:45:07.501Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:08.628Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|C|okay|Laguna XS 2.1|1","ok":true,"secs":42.368}
+{"t":"2026-12-09T00:45:09.109Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|C|first|Laguna XS 2.1|1","ok":true,"secs":42.849}
+{"t":"2026-12-09T00:45:09.341Z","name":"GLM 5.3 Flash","id":"pilot-business-24|D|first|GLM 5.3 Flash|1","ok":true,"secs":43.081}
+{"t":"2026-12-09T00:45:10.730Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":44.471}
+{"t":"2026-12-09T00:45:11.637Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:12.070Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|D|equipment|Laguna XS 2.1|1","ok":true,"secs":45.809}
+{"t":"2026-12-09T00:45:12.130Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|D|hire|Laguna XS 2.1|1","ok":true,"secs":45.869}
+{"t":"2026-12-09T00:45:12.526Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|A|first|Gemini 3.8 Flash|1","ok":true,"secs":46.202}
+{"t":"2026-12-09T00:45:12.640Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:14.205Z","name":"GLM 5.3 Flash","id":"pilot-business-24|D|okay|GLM 5.3 Flash|1","ok":true,"secs":47.945}
+{"t":"2026-12-09T00:45:14.542Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|D|okay|Laguna XS 2.1|1","ok":true,"secs":48.281}
+{"t":"2026-12-09T00:45:14.834Z","name":"Laguna XS 2.1","id":"pilot-nonprofit-7|D|first|Laguna XS 2.1|1","ok":true,"secs":48.573}
+{"t":"2026-12-09T00:45:16.784Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:19.756Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:23.173Z","name":"Nemotron 3 Ultra","id":"pilot-business-24|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":56.915}
+{"t":"2026-12-09T00:45:23.935Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:24.409Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|B|hire|Gemini 3.8 Flash|1","ok":true,"secs":58.084}
+{"t":"2026-12-09T00:45:24.724Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:24.954Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:28.073Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:28.576Z","name":"GLM 5.3 Flash","id":"pilot-business-24|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":62.316}
+{"t":"2026-12-09T00:45:28.916Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:29.923Z","name":"Nemotron 3 Ultra","id":"pilot-business-6|A|first|Nemotron 3 Ultra|1","ok":true,"secs":63.664}
+{"t":"2026-12-09T00:45:33.857Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|A|okay|Gemini 3.8 Flash|1","ok":true,"secs":67.535}
+{"t":"2026-12-09T00:45:34.132Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:35.895Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:45:36.128Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|A|hire|Gemini 3.8 Flash|1","ok":false,"secs":69.81,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:45:36.231Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:36.282Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:37.045Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:38.242Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:40.421Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:41.101Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:45:42.574Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|A|equipment|Gemini 3.8 Flash|1","ok":true,"secs":76.254}
+{"t":"2026-12-09T00:45:42.689Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:45:46.378Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:46.822Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:45:48.567Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:53.337Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:45:54.951Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:45:59.304Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":71.069}
+{"t":"2026-12-09T00:46:02.731Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:46:04.442Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":53.711}
+{"t":"2026-12-09T00:46:04.737Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:46:07.078Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":43.904}
+{"t":"2026-12-09T00:46:08.175Z","name":"GLM 5.3 Flash","id":"pilot-business-27|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":101.916}
+{"t":"2026-12-09T00:46:08.290Z","name":"GLM 5.3 Flash","id":"pilot-business-24|C|okay|GLM 5.3 Flash|1","ok":true,"secs":102.03}
+{"t":"2026-12-09T00:46:11.261Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:46:11.329Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":41.405}
+{"t":"2026-12-09T00:46:11.670Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":76.968}
+{"t":"2026-12-09T00:46:12.899Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|B|first|Nemotron 3 Ultra|1","ok":true,"secs":72.62}
+{"t":"2026-12-09T00:46:13.288Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|B|okay|Gemini 3.8 Flash|1","ok":false,"secs":60.762,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:46:13.428Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:46:17.577Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:46:19.172Z","name":"GLM 5.3 Flash","id":"pilot-business-6|B|hire|GLM 5.3 Flash|1","ok":true,"secs":64.967}
+{"t":"2026-12-09T00:46:24.728Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":20.285}
+{"t":"2026-12-09T00:46:25.599Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|B|first|Gemini 3.8 Flash|1","ok":false,"secs":61.189,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:46:25.703Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:46:25.905Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:46:26.816Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|A|first|Nemotron 3 Ultra|1","ok":true,"secs":100.331}
+{"t":"2026-12-09T00:46:28.097Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":96.206}
+{"t":"2026-12-09T00:46:28.813Z","name":"Step 5 Preview","id":"pilot-business-2|A|first|Step 5 Preview|1","ok":true,"secs":122.553}
+{"t":"2026-12-09T00:46:29.769Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|C|first|Nemotron 3 Ultra|1","ok":true,"secs":30.464}
+{"t":"2026-12-09T00:46:29.825Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:46:31.169Z","name":"Step 5 Preview","id":"pilot-business-46|D|first|Step 5 Preview|1","ok":true,"secs":124.909}
+{"t":"2026-12-09T00:46:31.771Z","name":"GLM 5.3 Flash","id":"pilot-business-6|A|hire|GLM 5.3 Flash|1","ok":true,"secs":125.511}
+{"t":"2026-12-09T00:46:31.775Z","name":"Step 5 Preview","id":"pilot-business-2|B|first|Step 5 Preview|1","ok":true,"secs":125.515}
+{"t":"2026-12-09T00:46:35.063Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|C|hire|Gemini 3.8 Flash|1","ok":false,"secs":61.205,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:46:35.217Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:46:35.722Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":24.392}
+{"t":"2026-12-09T00:46:36.906Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|C|equipment|Gemini 3.8 Flash|1","ok":false,"secs":60.776,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:46:37.053Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:46:37.121Z","name":"GLM 5.3 Flash","id":"pilot-business-6|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":68.544}
+{"t":"2026-12-09T00:46:38.002Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:46:39.376Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:46:41.226Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:46:42.088Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:46:42.639Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":35.56}
+{"t":"2026-12-09T00:46:43.209Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|B|equipment|Gemini 3.8 Flash|1","ok":true,"secs":95.849}
+{"t":"2026-12-09T00:46:43.369Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:46:43.419Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|C|okay|Gemini 3.8 Flash|1","ok":false,"secs":60.841,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:46:43.445Z","name":"GLM 5.3 Flash","id":"pilot-business-6|B|okay|GLM 5.3 Flash|1","ok":true,"secs":35.27}
+{"t":"2026-12-09T00:46:43.579Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:46:44.894Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":138.633}
+{"t":"2026-12-09T00:46:45.872Z","name":"GLM 5.3 Flash","id":"pilot-business-6|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":106.505}
+{"t":"2026-12-09T00:46:47.554Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:46:47.566Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:46:47.754Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:46:47.969Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-0|D|first|Nemotron 3 Ultra|1","ok":true,"secs":36.298}
+{"t":"2026-12-09T00:46:48.402Z","name":"GLM 5.3 Flash","id":"pilot-business-6|B|first|GLM 5.3 Flash|1","ok":true,"secs":40.111}
+{"t":"2026-12-09T00:46:49.395Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:46:50.283Z","name":"Step 5 Preview","id":"pilot-business-2|A|hire|Step 5 Preview|1","ok":true,"secs":144.023}
+{"t":"2026-12-09T00:46:53.994Z","name":"GLM 5.3 Flash","id":"pilot-business-6|C|hire|GLM 5.3 Flash|1","ok":true,"secs":34.822}
+{"t":"2026-12-09T00:46:54.092Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|A|first|Nemotron 3 Ultra|1","ok":true,"secs":25.995}
+{"t":"2026-12-09T00:46:54.241Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:46:55.674Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:46:55.863Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:46:57.187Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":150.926}
+{"t":"2026-12-09T00:46:58.804Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":34.075}
+{"t":"2026-12-09T00:46:59.965Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":30.196}
+{"t":"2026-12-09T00:47:03.516Z","name":"GLM 5.3 Flash","id":"pilot-business-6|A|first|GLM 5.3 Flash|1","ok":true,"secs":114.174}
+{"t":"2026-12-09T00:47:03.812Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:47:05.524Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:47:06.799Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":53.897}
+{"t":"2026-12-09T00:47:08.506Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|B|first|Nemotron 3 Ultra|1","ok":true,"secs":20.536}
+{"t":"2026-12-09T00:47:09.662Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":33.94}
+{"t":"2026-12-09T00:47:10.096Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":27.456}
+{"t":"2026-12-09T00:47:11.197Z","name":"Step 5 Preview","id":"pilot-business-2|B|hire|Step 5 Preview|1","ok":true,"secs":164.937}
+{"t":"2026-12-09T00:47:11.889Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:47:12.121Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:47:13.498Z","name":"GLM 5.3 Flash","id":"pilot-business-6|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":25.096}
+{"t":"2026-12-09T00:47:13.658Z","name":"GLM 5.3 Flash","id":"pilot-business-6|C|okay|GLM 5.3 Flash|1","ok":true,"secs":36.537}
+{"t":"2026-12-09T00:47:14.218Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|C|first|Gemini 3.8 Flash|1","ok":false,"secs":60.929,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:47:14.325Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:47:14.792Z","name":"GLM 5.3 Flash","id":"pilot-business-6|D|okay|GLM 5.3 Flash|1","ok":true,"secs":20.797}
+{"t":"2026-12-09T00:47:16.421Z","name":"Step 5 Preview","id":"pilot-business-2|B|equipment|Step 5 Preview|1","ok":true,"secs":170.161}
+{"t":"2026-12-09T00:47:16.702Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":170.441}
+{"t":"2026-12-09T00:47:18.039Z","name":"Step 5 Preview","id":"pilot-business-2|A|okay|Step 5 Preview|1","ok":true,"secs":171.779}
+{"t":"2026-12-09T00:47:18.456Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:47:19.067Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":52.25}
+{"t":"2026-12-09T00:47:20.416Z","name":"GLM 5.3 Flash","id":"pilot-business-6|C|first|GLM 5.3 Flash|1","ok":true,"secs":36.97}
+{"t":"2026-12-09T00:47:22.223Z","name":"GLM 5.3 Flash","id":"pilot-business-6|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":50.451}
+{"t":"2026-12-09T00:47:25.185Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":15.523}
+{"t":"2026-12-09T00:47:25.596Z","name":"GLM 5.3 Flash","id":"pilot-business-6|D|first|GLM 5.3 Flash|1","ok":true,"secs":22.079}
+{"t":"2026-12-09T00:47:26.589Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|D|hire|Gemini 3.8 Flash|1","ok":false,"secs":60.99,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:47:26.681Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:47:26.751Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:47:27.986Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":33.894}
+{"t":"2026-12-09T00:47:30.779Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":20.682}
+{"t":"2026-12-09T00:47:30.910Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:47:31.825Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":31.86}
+{"t":"2026-12-09T00:47:32.442Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":33.637}
+{"t":"2026-12-09T00:47:32.658Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":24.151}
+{"t":"2026-12-09T00:47:35.150Z","name":"Step 5 Preview","id":"pilot-business-2|C|equipment|Step 5 Preview|1","ok":true,"secs":63.981}
+{"t":"2026-12-09T00:47:36.046Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|D|equipment|Gemini 3.8 Flash|1","ok":false,"secs":60.982,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:47:36.172Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:47:37.657Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|D|okay|Gemini 3.8 Flash|1","ok":false,"secs":60.751,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:47:39.032Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:47:40.280Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:47:41.338Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|D|first|Nemotron 3 Ultra|1","ok":true,"secs":22.27}
+{"t":"2026-12-09T00:47:42.487Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":17.301}
+{"t":"2026-12-09T00:47:42.657Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-9|C|first|Nemotron 3 Ultra|1","ok":true,"secs":35.858}
+{"t":"2026-12-09T00:47:42.805Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:47:44.022Z","name":"Gemini 3.8 Flash","id":"pilot-business-46|D|first|Gemini 3.8 Flash|1","ok":false,"secs":60.812,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:47:44.264Z","name":"Gemini 3.8 Flash","id":"pilot-business-2|A|hire|Gemini 3.8 Flash|1","ok":false,"secs":60.845,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:47:44.542Z","name":"Step 5 Preview","id":"pilot-business-2|C|hire|Step 5 Preview|1","ok":true,"secs":75.728}
+{"t":"2026-12-09T00:47:48.560Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:03.659Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.261}
+{"t":"2026-12-09T00:48:03.918Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.521}
+{"t":"2026-12-09T00:48:03.926Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.529}
+{"t":"2026-12-09T00:48:04.070Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.676}
+{"t":"2026-12-09T00:48:04.178Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.817}
+{"t":"2026-12-09T00:48:04.570Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":2.174}
+{"t":"2026-12-09T00:48:04.819Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.159}
+{"t":"2026-12-09T00:48:04.924Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":0.997}
+{"t":"2026-12-09T00:48:05.455Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.536}
+{"t":"2026-12-09T00:48:05.659Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.479}
+{"t":"2026-12-09T00:48:05.670Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.599}
+{"t":"2026-12-09T00:48:05.824Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.253}
+{"t":"2026-12-09T00:48:05.921Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:06.254Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.434}
+{"t":"2026-12-09T00:48:06.635Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.71}
+{"t":"2026-12-09T00:48:06.735Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:06.796Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.341}
+{"t":"2026-12-09T00:48:06.917Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:07.274Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.601}
+{"t":"2026-12-09T00:48:07.401Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:07.800Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-27|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":2.14}
+{"t":"2026-12-09T00:48:07.924Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:08.925Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":2.671}
+{"t":"2026-12-09T00:48:09.051Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:10.063Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:10.886Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:11.053Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:11.536Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:12.038Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:13.164Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:18.370Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:19.051Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:19.200Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:19.680Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:20.169Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:22.534Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":13.608}
+{"t":"2026-12-09T00:48:23.739Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.204}
+{"t":"2026-12-09T00:48:24.651Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":0.912}
+{"t":"2026-12-09T00:48:26.191Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.539}
+{"t":"2026-12-09T00:48:27.470Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.278}
+{"t":"2026-12-09T00:48:29.045Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.574}
+{"t":"2026-12-09T00:48:29.793Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":0.746}
+{"t":"2026-12-09T00:48:31.368Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.575}
+{"t":"2026-12-09T00:48:32.749Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.381}
+{"t":"2026-12-09T00:48:34.126Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.377}
+{"t":"2026-12-09T00:48:34.336Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":31.976}
+{"t":"2026-12-09T00:48:35.046Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":32.686}
+{"t":"2026-12-09T00:48:35.496Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.672}
+{"t":"2026-12-09T00:48:35.907Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.781}
+{"t":"2026-12-09T00:48:35.932Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:48:36.140Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.34}
+{"t":"2026-12-09T00:48:36.466Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.83}
+{"t":"2026-12-09T00:48:36.577Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:36.915Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.419}
+{"t":"2026-12-09T00:48:36.919Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.118}
+{"t":"2026-12-09T00:48:37.031Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:37.051Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:37.191Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.284}
+{"t":"2026-12-09T00:48:37.352Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.211}
+{"t":"2026-12-09T00:48:38.245Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.053}
+{"t":"2026-12-09T00:48:38.469Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.117}
+{"t":"2026-12-09T00:48:39.557Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.312}
+{"t":"2026-12-09T00:48:39.912Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.443}
+{"t":"2026-12-09T00:48:40.085Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:40.742Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:40.833Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.276}
+{"t":"2026-12-09T00:48:40.975Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:41.044Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":38.684}
+{"t":"2026-12-09T00:48:41.170Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:41.220Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:44.220Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:45.093Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:45.302Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":42.942}
+{"t":"2026-12-09T00:48:48.896Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:49.320Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:49.455Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|B|first|Nemotron 3 Ultra|1","ok":true,"secs":47.095}
+{"t":"2026-12-09T00:48:50.512Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":13.596}
+{"t":"2026-12-09T00:48:50.692Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:50.786Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":48.426}
+{"t":"2026-12-09T00:48:52.041Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:48:52.352Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:53.234Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:48:54.841Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:48:55.879Z","name":"GLM 5.3 Flash","id":"pilot-business-6|D|hire|GLM 5.3 Flash|1","ok":true,"secs":53.519}
+{"t":"2026-12-09T00:48:56.207Z","name":"Step 5 Preview","id":"pilot-business-2|D|equipment|Step 5 Preview|1","ok":true,"secs":53.847}
+{"t":"2026-12-09T00:49:00.714Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":58.354}
+{"t":"2026-12-09T00:49:01.875Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|A|first|GLM 5.3 Flash|1","ok":true,"secs":59.515}
+{"t":"2026-12-09T00:49:02.611Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":60.251}
+{"t":"2026-12-09T00:49:03.025Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:49:05.035Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:49:05.460Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:49:08.066Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|B|equipment|Gemini 3.5 Flash Lite|1","ok":false,"secs":60.791,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:49:08.184Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:08.457Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:49:09.358Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:49:11.806Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|C|first|Nemotron 3 Ultra|1","ok":true,"secs":30.761}
+{"t":"2026-12-09T00:49:12.305Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:49:13.821Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":39.485}
+{"t":"2026-12-09T00:49:14.283Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|A|hire|GLM 5.3 Flash|1","ok":false,"secs":71.923,"error":"empty answer (stop)"}
+{"t":"2026-12-09T00:49:14.451Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":72.091}
+{"t":"2026-12-09T00:49:17.354Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|A|first|Nemotron 3 Ultra|1","ok":true,"secs":74.994}
+{"t":"2026-12-09T00:49:18.557Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":27.77}
+{"t":"2026-12-09T00:49:18.576Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|B|hire|GLM 5.3 Flash|1","ok":true,"secs":76.216}
+{"t":"2026-12-09T00:49:19.371Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:49:19.387Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":34.084}
+{"t":"2026-12-09T00:49:20.475Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":45.427}
+{"t":"2026-12-09T00:49:21.743Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":13.676}
+{"t":"2026-12-09T00:49:22.845Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.101}
+{"t":"2026-12-09T00:49:23.405Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|A|okay|GLM 5.3 Flash|1","ok":true,"secs":81.045}
+{"t":"2026-12-09T00:49:23.713Z","name":"Step 5 Preview","id":"pilot-business-2|B|okay|Step 5 Preview|1","ok":true,"secs":81.353}
+{"t":"2026-12-09T00:49:24.836Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.991}
+{"t":"2026-12-09T00:49:25.996Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.16}
+{"t":"2026-12-09T00:49:26.236Z","name":"Step 5 Preview","id":"pilot-business-2|D|okay|Step 5 Preview|1","ok":true,"secs":83.876}
+{"t":"2026-12-09T00:49:27.276Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.279}
+{"t":"2026-12-09T00:49:28.086Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":38.63}
+{"t":"2026-12-09T00:49:28.245Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":0.969}
+{"t":"2026-12-09T00:49:28.941Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":17.135}
+{"t":"2026-12-09T00:49:29.501Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-1|D|first|Nemotron 3 Ultra|1","ok":true,"secs":28.786}
+{"t":"2026-12-09T00:49:29.590Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.345}
+{"t":"2026-12-09T00:49:30.959Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.368}
+{"t":"2026-12-09T00:49:32.176Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.216}
+{"t":"2026-12-09T00:49:33.185Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.009}
+{"t":"2026-12-09T00:49:34.393Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.207}
+{"t":"2026-12-09T00:49:35.872Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.477}
+{"t":"2026-12-09T00:49:36.268Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|C|okay|GLM 5.3 Flash|1","ok":true,"secs":21.816}
+{"t":"2026-12-09T00:49:37.079Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.207}
+{"t":"2026-12-09T00:49:37.442Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":23.158}
+{"t":"2026-12-09T00:49:37.813Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|B|first|Gemini 3.5 Flash Lite|1","ok":false,"secs":60.893,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:49:38.051Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":61.584}
+{"t":"2026-12-09T00:49:38.170Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.09}
+{"t":"2026-12-09T00:49:38.312Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:39.083Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.032}
+{"t":"2026-12-09T00:49:39.925Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-24|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":2.111}
+{"t":"2026-12-09T00:49:40.082Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:40.147Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.063}
+{"t":"2026-12-09T00:49:40.294Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:40.419Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":19.944}
+{"t":"2026-12-09T00:49:40.645Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|equipment|Gemini 3.5 Flash Lite|1","ok":false,"secs":60.732,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:49:40.781Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:41.531Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|okay|Gemini 3.5 Flash Lite|1","ok":false,"secs":60.698,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:49:41.681Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:42.848Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|A|first|Nemotron 3 Ultra|1","ok":true,"secs":24.29}
+{"t":"2026-12-09T00:49:42.922Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|B|first|GLM 5.3 Flash|1","ok":true,"secs":41.047}
+{"t":"2026-12-09T00:49:43.267Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":5.095}
+{"t":"2026-12-09T00:49:43.408Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:44.256Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:49:44.465Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:49:44.568Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":30.746}
+{"t":"2026-12-09T00:49:44.956Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:49:45.840Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:49:47.268Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":19.181}
+{"t":"2026-12-09T00:49:47.573Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:49:48.924Z","name":"GLM 5.3 Flash","id":"pilot-business-6|A|okay|GLM 5.3 Flash|1","ok":true,"secs":106.564}
+{"t":"2026-12-09T00:49:50.761Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|B|okay|GLM 5.3 Flash|1","ok":true,"secs":54.882}
+{"t":"2026-12-09T00:49:51.545Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|first|Gemini 3.5 Flash Lite|1","ok":false,"secs":61.033,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:49:51.695Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:49:51.904Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|B|first|Nemotron 3 Ultra|1","ok":true,"secs":22.962}
+{"t":"2026-12-09T00:49:52.430Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:49:52.626Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:49:53.126Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:49:54.002Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:49:54.823Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":35.435}
+{"t":"2026-12-09T00:49:54.918Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":14.498}
+{"t":"2026-12-09T00:49:55.742Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:49:55.811Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":26.308}
+{"t":"2026-12-09T00:49:56.328Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|D|hire|GLM 5.3 Flash|1","ok":true,"secs":32.922}
+{"t":"2026-12-09T00:49:57.555Z","name":"Step 5 Preview","id":"pilot-business-24|A|hire|Step 5 Preview|1","ok":true,"secs":115.194}
+{"t":"2026-12-09T00:49:57.650Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":6.105}
+{"t":"2026-12-09T00:49:58.416Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|C|first|GLM 5.3 Flash|1","ok":true,"secs":39.839}
+{"t":"2026-12-09T00:49:58.668Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.018}
+{"t":"2026-12-09T00:49:58.819Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:02.995Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:03.982Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":46.628}
+{"t":"2026-12-09T00:50:04.360Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":21.512}
+{"t":"2026-12-09T00:50:04.897Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|D|okay|GLM 5.3 Flash|1","ok":true,"secs":27.453}
+{"t":"2026-12-09T00:50:08.863Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:50:09.914Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.988}
+{"t":"2026-12-09T00:50:10.043Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:11.132Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:11.408Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":30.762}
+{"t":"2026-12-09T00:50:11.509Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.977}
+{"t":"2026-12-09T00:50:11.520Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:11.866Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:50:12.069Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":129.708}
+{"t":"2026-12-09T00:50:12.737Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.227}
+{"t":"2026-12-09T00:50:12.859Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:13.902Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|C|hire|GLM 5.3 Flash|1","ok":true,"secs":71.291}
+{"t":"2026-12-09T00:50:14.166Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:14.546Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|D|first|Nemotron 3 Ultra|1","ok":true,"secs":19.628}
+{"t":"2026-12-09T00:50:15.517Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":39.248}
+{"t":"2026-12-09T00:50:15.622Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:15.676Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|C|first|Nemotron 3 Ultra|1","ok":true,"secs":31.108}
+{"t":"2026-12-09T00:50:16.095Z","name":"Step 5 Preview","id":"pilot-business-2|D|hire|Step 5 Preview|1","ok":true,"secs":133.735}
+{"t":"2026-12-09T00:50:20.109Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":7.372}
+{"t":"2026-12-09T00:50:20.216Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:23.514Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":28.691}
+{"t":"2026-12-09T00:50:23.998Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":14.083}
+{"t":"2026-12-09T00:50:25.153Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":13.745}
+{"t":"2026-12-09T00:50:26.439Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.285}
+{"t":"2026-12-09T00:50:27.586Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.147}
+{"t":"2026-12-09T00:50:28.573Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":29.904}
+{"t":"2026-12-09T00:50:28.817Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.231}
+{"t":"2026-12-09T00:50:29.037Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":8.927}
+{"t":"2026-12-09T00:50:29.263Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":5.265}
+{"t":"2026-12-09T00:50:29.787Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":0.749}
+{"t":"2026-12-09T00:50:29.875Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":0.611}
+{"t":"2026-12-09T00:50:29.996Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:30.488Z","name":"Step 5 Preview","id":"pilot-business-2|C|first|Step 5 Preview|1","ok":true,"secs":148.128}
+{"t":"2026-12-09T00:50:30.979Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.191}
+{"t":"2026-12-09T00:50:31.101Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:32.835Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":45.566}
+{"t":"2026-12-09T00:50:33.790Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":4.972}
+{"t":"2026-12-09T00:50:33.848Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":43.086}
+{"t":"2026-12-09T00:50:33.911Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:34.195Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|B|hire|GLM 5.3 Flash|1","ok":true,"secs":29.297}
+{"t":"2026-12-09T00:50:34.548Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|A|equipment|Nemotron 3 Ultra|1","ok":true,"secs":30.565}
+{"t":"2026-12-09T00:50:34.775Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":6.201}
+{"t":"2026-12-09T00:50:34.896Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:36.238Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":5.258}
+{"t":"2026-12-09T00:50:37.357Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|B|hire|Nemotron 3 Ultra|1","ok":true,"secs":21.681}
+{"t":"2026-12-09T00:50:37.513Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.274}
+{"t":"2026-12-09T00:50:37.572Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|A|hire|GLM 5.3 Flash|1","ok":true,"secs":48.647}
+{"t":"2026-12-09T00:50:37.636Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:38.583Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":8.708}
+{"t":"2026-12-09T00:50:38.631Z","name":"Step 5 Preview","id":"pilot-business-2|D|first|Step 5 Preview|1","ok":true,"secs":156.271}
+{"t":"2026-12-09T00:50:39.077Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":5.287}
+{"t":"2026-12-09T00:50:39.114Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:39.924Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.341}
+{"t":"2026-12-09T00:50:40.011Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:40.411Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.333}
+{"t":"2026-12-09T00:50:40.522Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:40.982Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|A|first|Gemini 3.5 Flash Lite|1","ok":false,"secs":60.834,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:50:41.067Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:41.387Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|D|first|GLM 5.3 Flash|1","ok":true,"secs":58.464}
+{"t":"2026-12-09T00:50:41.752Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:43.988Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|B|okay|Gemini 3.5 Flash Lite|1","ok":false,"secs":60.72,"error":"429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"}
+{"t":"2026-12-09T00:50:44.096Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":1}
+{"t":"2026-12-09T00:50:44.132Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:44.653Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:45.199Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:47.242Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:48.242Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":2}
+{"t":"2026-12-09T00:50:48.913Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|B|okay|GLM 5.3 Flash|1","ok":true,"secs":33.396}
+{"t":"2026-12-09T00:50:49.878Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:51.442Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|A|first|GLM 5.3 Flash|1","ok":true,"secs":53.026}
+{"t":"2026-12-09T00:50:52.255Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:52.779Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:53.039Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-6|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":61.135}
+{"t":"2026-12-09T00:50:53.067Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|B|equipment|Nemotron 3 Ultra|1","ok":true,"secs":29.552}
+{"t":"2026-12-09T00:50:53.296Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:54.712Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|A|first|Nemotron 3 Ultra|1","ok":true,"secs":40.166}
+{"t":"2026-12-09T00:50:54.773Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":40.871}
+{"t":"2026-12-09T00:50:56.365Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":3}
+{"t":"2026-12-09T00:50:56.547Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|A|hire|Nemotron 3 Ultra|1","ok":true,"secs":60.736}
+{"t":"2026-12-09T00:50:57.771Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|B|first|Nemotron 3 Ultra|1","ok":true,"secs":23.222}
+{"t":"2026-12-09T00:50:58.751Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|A|okay|Nemotron 3 Ultra|1","ok":true,"secs":54.39}
+{"t":"2026-12-09T00:51:03.463Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:51:05.985Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:51:06.766Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|C|okay|GLM 5.3 Flash|1","ok":true,"secs":25.379}
+{"t":"2026-12-09T00:51:08.362Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:51:08.880Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:51:09.100Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|C|hire|Nemotron 3 Ultra|1","ok":true,"secs":31.741}
+{"t":"2026-12-09T00:51:09.407Z","model":"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent","retry":429,"attempt":4}
+{"t":"2026-12-09T00:51:21.011Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-46|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":1.642}
+{"t":"2026-12-09T00:51:25.244Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":5.875}
+{"t":"2026-12-09T00:51:29.374Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":10.005}
+{"t":"2026-12-09T00:51:34.133Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":14.764}
+{"t":"2026-12-09T00:51:38.547Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-2|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":19.178}
+{"t":"2026-12-09T00:51:38.902Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|D|equipment|Nemotron 3 Ultra|1","ok":true,"secs":19.534}
+{"t":"2026-12-09T00:51:39.850Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|D|hire|Nemotron 3 Ultra|1","ok":true,"secs":20.482}
+{"t":"2026-12-09T00:51:40.042Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|C|equipment|Nemotron 3 Ultra|1","ok":true,"secs":20.674}
+{"t":"2026-12-09T00:51:43.010Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|B|okay|Nemotron 3 Ultra|1","ok":true,"secs":23.642}
+{"t":"2026-12-09T00:51:43.522Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":24.153}
+{"t":"2026-12-09T00:51:44.157Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|C|first|Nemotron 3 Ultra|1","ok":true,"secs":24.789}
+{"t":"2026-12-09T00:51:47.526Z","name":"Gemini 3.5 Flash Lite","id":"pilot-business-6|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.514}
+{"t":"2026-12-09T00:51:49.393Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|C|okay|Nemotron 3 Ultra|1","ok":true,"secs":30.025}
+{"t":"2026-12-09T00:51:52.404Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.16}
+{"t":"2026-12-09T00:51:55.670Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|D|first|Nemotron 3 Ultra|1","ok":true,"secs":36.302}
+{"t":"2026-12-09T00:51:56.373Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-0|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.999}
+{"t":"2026-12-09T00:52:00.008Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|B|first|GLM 5.3 Flash|1","ok":true,"secs":40.639}
+{"t":"2026-12-09T00:52:01.110Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.976}
+{"t":"2026-12-09T00:52:02.710Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":43.341}
+{"t":"2026-12-09T00:52:02.723Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:52:05.556Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.008}
+{"t":"2026-12-09T00:52:06.875Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:52:10.626Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.104}
+{"t":"2026-12-09T00:52:11.062Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|C|hire|GLM 5.3 Flash|1","ok":true,"secs":51.693}
+{"t":"2026-12-09T00:52:11.525Z","name":"Nemotron 3 Ultra","id":"pilot-nonprofit-7|D|okay|Nemotron 3 Ultra|1","ok":true,"secs":52.157}
+{"t":"2026-12-09T00:52:14.828Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.301}
+{"t":"2026-12-09T00:52:14.999Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T00:52:18.956Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.551}
+{"t":"2026-12-09T00:52:23.380Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.007}
+{"t":"2026-12-09T00:52:28.073Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.962}
+{"t":"2026-12-09T00:52:31.149Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T00:52:31.440Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|C|first|GLM 5.3 Flash|1","ok":true,"secs":72.071}
+{"t":"2026-12-09T00:52:32.572Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.015}
+{"t":"2026-12-09T00:52:36.098Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|D|hire|GLM 5.3 Flash|1","ok":true,"secs":76.729}
+{"t":"2026-12-09T00:52:36.434Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|D|okay|GLM 5.3 Flash|1","ok":true,"secs":36.424}
+{"t":"2026-12-09T00:52:36.970Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|D|first|GLM 5.3 Flash|1","ok":true,"secs":34.26}
+{"t":"2026-12-09T00:52:36.998Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.372}
+{"t":"2026-12-09T00:52:39.004Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-0|A|hire|GLM 5.3 Flash|1","ok":true,"secs":79.636}
+{"t":"2026-12-09T00:52:41.759Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.93}
+{"t":"2026-12-09T00:52:46.116Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.159}
+{"t":"2026-12-09T00:52:47.457Z","name":"Step 5 Preview","id":"pilot-business-24|A|first|Step 5 Preview|1","ok":true,"secs":88.088}
+{"t":"2026-12-09T00:52:49.904Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":90.535}
+{"t":"2026-12-09T00:52:50.568Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.188}
+{"t":"2026-12-09T00:52:55.051Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.977}
+{"t":"2026-12-09T00:52:55.751Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":16.746}
+{"t":"2026-12-09T00:52:56.375Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|B|hire|GLM 5.3 Flash|1","ok":true,"secs":19.403}
+{"t":"2026-12-09T00:52:59.339Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.767}
+{"t":"2026-12-09T00:53:04.039Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.04}
+{"t":"2026-12-09T00:53:07.479Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|A|hire|GLM 5.3 Flash|1","ok":true,"secs":56.417}
+{"t":"2026-12-09T00:53:08.324Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-9|A|okay|GLM 5.3 Flash|1","ok":true,"secs":108.955}
+{"t":"2026-12-09T00:53:08.669Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-9|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.91}
+{"t":"2026-12-09T00:53:13.082Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.966}
+{"t":"2026-12-09T00:53:18.213Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.645}
+{"t":"2026-12-09T00:53:19.341Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|A|first|GLM 5.3 Flash|1","ok":true,"secs":42.907}
+{"t":"2026-12-09T00:53:21.989Z","name":"Step 5 Preview","id":"pilot-business-24|B|okay|Step 5 Preview|1","ok":true,"secs":122.62}
+{"t":"2026-12-09T00:53:22.440Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.388}
+{"t":"2026-12-09T00:53:26.639Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.3}
+{"t":"2026-12-09T00:53:27.664Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|C|okay|GLM 5.3 Flash|1","ok":true,"secs":19.339}
+{"t":"2026-12-09T00:53:30.551Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|B|first|GLM 5.3 Flash|1","ok":true,"secs":34.799}
+{"t":"2026-12-09T00:53:31.205Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.165}
+{"t":"2026-12-09T00:53:33.943Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|C|hire|GLM 5.3 Flash|1","ok":true,"secs":37.568}
+{"t":"2026-12-09T00:53:34.010Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":26.531}
+{"t":"2026-12-09T00:53:35.530Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.861}
+{"t":"2026-12-09T00:53:40.149Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.066}
+{"t":"2026-12-09T00:53:44.536Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.322}
+{"t":"2026-12-09T00:53:44.970Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|D|hire|GLM 5.3 Flash|1","ok":true,"secs":17.306}
+{"t":"2026-12-09T00:53:46.980Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|D|okay|GLM 5.3 Flash|1","ok":true,"secs":13.037}
+{"t":"2026-12-09T00:53:47.261Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|A|okay|GLM 5.3 Flash|1","ok":true,"secs":71.163}
+{"t":"2026-12-09T00:53:49.015Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.575}
+{"t":"2026-12-09T00:53:52.738Z","name":"Step 5 Preview","id":"pilot-business-24|B|equipment|Step 5 Preview|1","ok":true,"secs":153.369}
+{"t":"2026-12-09T00:53:52.974Z","name":"Step 5 Preview","id":"pilot-business-2|C|okay|Step 5 Preview|1","ok":true,"secs":153.605}
+{"t":"2026-12-09T00:53:53.292Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.653}
+{"t":"2026-12-09T00:53:58.001Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.796}
+{"t":"2026-12-09T00:54:00.011Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|B|okay|GLM 5.3 Flash|1","ok":true,"secs":70.106}
+{"t":"2026-12-09T00:54:02.616Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.085}
+{"t":"2026-12-09T00:54:03.330Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|C|first|GLM 5.3 Flash|1","ok":true,"secs":43.989}
+{"t":"2026-12-09T00:54:06.032Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|D|first|GLM 5.3 Flash|1","ok":true,"secs":32.022}
+{"t":"2026-12-09T00:54:06.883Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.734}
+{"t":"2026-12-09T00:54:11.013Z","name":"Step 5 Preview","id":"pilot-business-24|B|first|Step 5 Preview|1","ok":true,"secs":171.644}
+{"t":"2026-12-09T00:54:11.502Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.966}
+{"t":"2026-12-09T00:54:16.236Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.22}
+{"t":"2026-12-09T00:54:16.777Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":46.225}
+{"t":"2026-12-09T00:54:16.857Z","name":"Step 5 Preview","id":"pilot-business-24|B|hire|Step 5 Preview|1","ok":true,"secs":177.488}
+{"t":"2026-12-09T00:54:17.067Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":30.087}
+{"t":"2026-12-09T00:54:17.698Z","name":"Step 5 Preview","id":"pilot-business-24|C|hire|Step 5 Preview|1","ok":true,"secs":90.24}
+{"t":"2026-12-09T00:54:18.334Z","name":"Step 5 Preview","id":"pilot-business-24|C|equipment|Step 5 Preview|1","ok":true,"secs":56.345}
+{"t":"2026-12-09T00:54:20.523Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-1|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.231}
+{"t":"2026-12-09T00:54:25.184Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.182}
+{"t":"2026-12-09T00:54:25.377Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-1|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":113.937}
+{"t":"2026-12-09T00:54:28.592Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|A|first|GLM 5.3 Flash|1","ok":true,"secs":28.58}
+{"t":"2026-12-09T00:54:29.351Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.735}
+{"t":"2026-12-09T00:54:29.519Z","name":"Step 5 Preview","id":"pilot-business-24|A|equipment|Step 5 Preview|1","ok":true,"secs":190.15}
+{"t":"2026-12-09T00:54:34.373Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.49}
+{"t":"2026-12-09T00:54:37.565Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|C|hire|GLM 5.3 Flash|1","ok":true,"secs":12.187}
+{"t":"2026-12-09T00:54:38.583Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.081}
+{"t":"2026-12-09T00:54:38.816Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|B|first|GLM 5.3 Flash|1","ok":true,"secs":21.749}
+{"t":"2026-12-09T00:54:39.312Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":33.279}
+{"t":"2026-12-09T00:54:42.436Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":13.844}
+{"t":"2026-12-09T00:54:43.221Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.985}
+{"t":"2026-12-09T00:54:47.380Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.857}
+{"t":"2026-12-09T00:54:48.954Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|B|okay|GLM 5.3 Flash|1","ok":true,"secs":32.177}
+{"t":"2026-12-09T00:54:52.142Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":9.705}
+{"t":"2026-12-09T00:54:52.437Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.252}
+{"t":"2026-12-09T00:54:53.081Z","name":"Step 5 Preview","id":"pilot-business-24|D|okay|Step 5 Preview|1","ok":true,"secs":35.383}
+{"t":"2026-12-09T00:54:53.205Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":213.836}
+{"t":"2026-12-09T00:54:53.752Z","name":"Step 5 Preview","id":"pilot-business-24|C|first|Step 5 Preview|1","ok":true,"secs":60.777}
+{"t":"2026-12-09T00:54:57.139Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":217.77}
+{"t":"2026-12-09T00:54:57.327Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.976}
+{"t":"2026-12-09T00:55:00.878Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.505}
+{"t":"2026-12-09T00:55:05.631Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.048}
+{"t":"2026-12-09T00:55:05.643Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|D|okay|GLM 5.3 Flash|1","ok":true,"secs":16.688}
+{"t":"2026-12-09T00:55:06.204Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":226.835}
+{"t":"2026-12-09T00:55:09.212Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|A|hire|GLM 5.3 Flash|1","ok":true,"secs":84.242}
+{"t":"2026-12-09T00:55:10.102Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.88}
+{"t":"2026-12-09T00:55:14.825Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.444}
+{"t":"2026-12-09T00:55:18.888Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.451}
+{"t":"2026-12-09T00:55:20.397Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|D|hire|GLM 5.3 Flash|1","ok":true,"secs":41.085}
+{"t":"2026-12-09T00:55:20.910Z","name":"Step 5 Preview","id":"pilot-business-24|D|equipment|Step 5 Preview|1","ok":true,"secs":64.053}
+{"t":"2026-12-09T00:55:23.245Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":25.918}
+{"t":"2026-12-09T00:55:25.301Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|A|okay|GLM 5.3 Flash|1","ok":true,"secs":98.039}
+{"t":"2026-12-09T00:55:28.236Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.358}
+{"t":"2026-12-09T00:55:32.651Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-6|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.019}
+{"t":"2026-12-09T00:55:33.418Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|C|okay|GLM 5.3 Flash|1","ok":true,"secs":55.853}
+{"t":"2026-12-09T00:55:33.810Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|C|first|GLM 5.3 Flash|1","ok":true,"secs":54.994}
+{"t":"2026-12-09T00:55:37.305Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|A|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.202}
+{"t":"2026-12-09T00:55:38.200Z","name":"Step 5 Preview","id":"pilot-business-24|D|hire|Step 5 Preview|1","ok":true,"secs":87.187}
+{"t":"2026-12-09T00:55:40.218Z","name":"Step 5 Preview","id":"pilot-business-24|C|okay|Step 5 Preview|1","ok":true,"secs":107.48}
+{"t":"2026-12-09T00:55:40.797Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":261.428}
+{"t":"2026-12-09T00:55:41.514Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|A|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.688}
+{"t":"2026-12-09T00:55:41.804Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|D|first|GLM 5.3 Flash|1","ok":true,"secs":49.662}
+{"t":"2026-12-09T00:55:41.876Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:55:43.362Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-6|B|hire|GLM 5.3 Flash|1","ok":true,"secs":100.031}
+{"t":"2026-12-09T00:55:44.882Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|A|equipment|GLM 5.3 Flash|1","ok":true,"secs":35.669}
+{"t":"2026-12-09T00:55:46.315Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|A|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.424}
+{"t":"2026-12-09T00:55:47.579Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":268.21}
+{"t":"2026-12-09T00:55:48.269Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:55:50.768Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|A|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.522}
+{"t":"2026-12-09T00:55:52.328Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:55:53.359Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|A|hire|GLM 5.3 Flash|1","ok":true,"secs":47.716}
+{"t":"2026-12-09T00:55:55.507Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|B|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.27}
+{"t":"2026-12-09T00:55:58.944Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":279.575}
+{"t":"2026-12-09T00:55:59.272Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|B|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.621}
+{"t":"2026-12-09T00:56:02.449Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|B|hire|GLM 5.3 Flash|1","ok":true,"secs":29.031}
+{"t":"2026-12-09T00:56:03.657Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":284.288}
+{"t":"2026-12-09T00:56:04.068Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|B|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.762}
+{"t":"2026-12-09T00:56:05.223Z","name":"Step 5 Preview","id":"pilot-business-24|A|okay|Step 5 Preview|1","ok":true,"secs":285.854}
+{"t":"2026-12-09T00:56:07.503Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|A|first|GLM 5.3 Flash|1","ok":true,"secs":42.201}
+{"t":"2026-12-09T00:56:08.779Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|B|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.264}
+{"t":"2026-12-09T00:56:13.045Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|C|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.73}
+{"t":"2026-12-09T00:56:17.656Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|C|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.887}
+{"t":"2026-12-09T00:56:20.089Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|B|equipment|GLM 5.3 Flash|1","ok":true,"secs":46.278}
+{"t":"2026-12-09T00:56:22.126Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|C|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.618}
+{"t":"2026-12-09T00:56:23.603Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|C|hire|GLM 5.3 Flash|1","ok":true,"secs":38.721}
+{"t":"2026-12-09T00:56:25.245Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|B|first|GLM 5.3 Flash|1","ok":true,"secs":41.883}
+{"t":"2026-12-09T00:56:26.467Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|C|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.194}
+{"t":"2026-12-09T00:56:30.553Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|B|okay|GLM 5.3 Flash|1","ok":true,"secs":48.749}
+{"t":"2026-12-09T00:56:31.503Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|D|hire|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.435}
+{"t":"2026-12-09T00:56:32.525Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|A|okay|GLM 5.3 Flash|1","ok":true,"secs":72.128}
+{"t":"2026-12-09T00:56:35.352Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|D|equipment|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.57}
+{"t":"2026-12-09T00:56:35.579Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|C|equipment|GLM 5.3 Flash|1","ok":true,"secs":42.22}
+{"t":"2026-12-09T00:56:37.219Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|C|first|GLM 5.3 Flash|1","ok":true,"secs":29.716}
+{"t":"2026-12-09T00:56:40.171Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|D|okay|Gemini 3.5 Flash Lite|1","ok":true,"secs":27.124}
+{"t":"2026-12-09T00:56:43.560Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|C|okay|GLM 5.3 Flash|1","ok":true,"secs":41.109}
+{"t":"2026-12-09T00:56:43.565Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":55.986}
+{"t":"2026-12-09T00:56:43.614Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:56:43.902Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|D|okay|GLM 5.3 Flash|1","ok":true,"secs":18.657}
+{"t":"2026-12-09T00:56:44.550Z","name":"Gemini 3.5 Flash Lite","id":"pilot-nonprofit-7|D|first|Gemini 3.5 Flash Lite|1","ok":true,"secs":26.894}
+{"t":"2026-12-09T00:56:46.106Z","name":"MiniMax M3.1 Flash","id":"pilot-business-46|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":326.737}
+{"t":"2026-12-09T00:56:47.824Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:56:52.005Z","name":"Step 5 Preview","id":"pilot-business-6|A|hire|Step 5 Preview|1","ok":true,"secs":142.485}
+{"t":"2026-12-09T00:56:52.733Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":115.593}
+{"t":"2026-12-09T00:56:53.677Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:56:55.899Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T00:56:57.334Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":111.13}
+{"t":"2026-12-09T00:56:57.393Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:56:57.620Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|D|hire|GLM 5.3 Flash|1","ok":true,"secs":37.531}
+{"t":"2026-12-09T00:57:02.352Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|D|equipment|GLM 5.3 Flash|1","ok":true,"secs":38.748}
+{"t":"2026-12-09T00:57:09.418Z","name":"GLM 5.3 Flash","id":"pilot-nonprofit-7|D|first|GLM 5.3 Flash|1","ok":true,"secs":38.864}
+{"t":"2026-12-09T00:57:11.977Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T00:57:16.719Z","name":"Step 5 Preview","id":"pilot-business-6|B|hire|Step 5 Preview|1","ok":true,"secs":98.519}
+{"t":"2026-12-09T00:57:22.251Z","name":"Step 5 Preview","id":"pilot-business-6|A|okay|Step 5 Preview|1","ok":true,"secs":148.499}
+{"t":"2026-12-09T00:57:27.245Z","name":"Step 5 Preview","id":"pilot-business-24|D|first|Step 5 Preview|1","ok":true,"secs":188.911}
+{"t":"2026-12-09T00:57:36.441Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":97.497}
+{"t":"2026-12-09T00:57:49.594Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":176.389}
+{"t":"2026-12-09T00:57:56.728Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":63.994}
+{"t":"2026-12-09T00:57:56.795Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:58:11.952Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":151.155}
+{"t":"2026-12-09T00:58:12.619Z","name":"Step 5 Preview","id":"pilot-business-6|B|okay|Step 5 Preview|1","ok":true,"secs":127.396}
+{"t":"2026-12-09T00:58:27.546Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":37.952}
+{"t":"2026-12-09T00:58:27.612Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:58:31.673Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T00:58:35.449Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":109.343}
+{"t":"2026-12-09T00:58:39.843Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T00:58:42.754Z","name":"Step 5 Preview","id":"pilot-business-6|B|first|Step 5 Preview|1","ok":true,"secs":110.748}
+{"t":"2026-12-09T00:58:48.105Z","name":"Step 5 Preview","id":"pilot-business-6|A|equipment|Step 5 Preview|1","ok":true,"secs":235.023}
+{"t":"2026-12-09T00:58:51.477Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":167.819}
+{"t":"2026-12-09T00:58:51.523Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T00:58:55.973Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T00:59:16.298Z","name":"Step 5 Preview","id":"pilot-business-6|C|hire|Step 5 Preview|1","ok":true,"secs":119.579}
+{"t":"2026-12-09T00:59:24.622Z","name":"Step 5 Preview","id":"pilot-business-6|C|first|Step 5 Preview|1","ok":true,"secs":72.003}
+{"t":"2026-12-09T00:59:26.923Z","name":"Step 5 Preview","id":"pilot-business-6|C|equipment|Step 5 Preview|1","ok":true,"secs":124.671}
+{"t":"2026-12-09T00:59:30.268Z","name":"Step 5 Preview","id":"pilot-business-6|D|hire|Step 5 Preview|1","ok":true,"secs":47.514}
+{"t":"2026-12-09T00:59:37.008Z","name":"Step 5 Preview","id":"pilot-business-6|B|equipment|Step 5 Preview|1","ok":true,"secs":236.79}
+{"t":"2026-12-09T00:59:54.368Z","name":"Step 5 Preview","id":"pilot-business-6|C|okay|Step 5 Preview|1","ok":true,"secs":147.122}
+{"t":"2026-12-09T01:00:05.773Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":129.045}
+{"t":"2026-12-09T01:00:09.544Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":205.979}
+{"t":"2026-12-09T01:00:22.014Z","model":"stepfun-ai/step-5-preview","retry":"TimeoutError","attempt":1}
+{"t":"2026-12-09T01:00:29.858Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":173.417}
+{"t":"2026-12-09T01:00:30.180Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":114.731}
+{"t":"2026-12-09T01:00:31.515Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:00:33.229Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":141.277}
+{"t":"2026-12-09T01:00:35.571Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:00:45.147Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":113.669}
+{"t":"2026-12-09T01:00:45.192Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:01:00.188Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|A|equipment|Step 5 Preview|1","ok":true,"secs":89.92}
+{"t":"2026-12-09T01:01:15.553Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|A|okay|Step 5 Preview|1","ok":true,"secs":98.545}
+{"t":"2026-12-09T01:01:35.549Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":188.002}
+{"t":"2026-12-09T01:01:41.815Z","name":"Step 5 Preview","id":"pilot-business-6|D|first|Step 5 Preview|1","ok":true,"secs":137.193}
+{"t":"2026-12-09T01:01:43.961Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":94.417}
+{"t":"2026-12-09T01:01:47.454Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":77.595}
+{"t":"2026-12-09T01:01:47.518Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:02:01.184Z","name":"Step 5 Preview","id":"pilot-business-6|D|okay|Step 5 Preview|1","ok":true,"secs":164.885}
+{"t":"2026-12-09T01:02:01.409Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":2}
+{"t":"2026-12-09T01:02:14.517Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|A|first|Step 5 Preview|1","ok":true,"secs":140.149}
+{"t":"2026-12-09T01:02:31.243Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":145.469}
+{"t":"2026-12-09T01:02:34.424Z","name":"Step 5 Preview","id":"pilot-business-6|D|equipment|Step 5 Preview|1","ok":true,"secs":226.318}
+{"t":"2026-12-09T01:02:38.810Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":128.63}
+{"t":"2026-12-09T01:02:51.702Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|B|okay|Step 5 Preview|1","ok":true,"secs":69.887}
+{"t":"2026-12-09T01:02:52.724Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|A|hire|Step 5 Preview|1","ok":true,"secs":205.8}
+{"t":"2026-12-09T01:03:06.036Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|B|hire|Step 5 Preview|1","ok":true,"secs":125.847}
+{"t":"2026-12-09T01:03:07.569Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":92.019}
+{"t":"2026-12-09T01:03:13.819Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|C|hire|Step 5 Preview|1","ok":true,"secs":59.301}
+{"t":"2026-12-09T01:03:14.670Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":35.859}
+{"t":"2026-12-09T01:03:15.539Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":91.577}
+{"t":"2026-12-09T01:03:17.587Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":164.358}
+{"t":"2026-12-09T01:03:20.743Z","model":"minimaxai/minimax-m3.1-flash","retry":503,"attempt":1}
+{"t":"2026-12-09T01:03:56.233Z","name":"Step 5 Preview","id":"pilot-business-6|A|first|Step 5 Preview|1","ok":true,"secs":515.322}
+{"t":"2026-12-09T01:04:08.188Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|B|equipment|Step 5 Preview|1","ok":true,"secs":172.634}
+{"t":"2026-12-09T01:04:11.177Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|D|equipment|Step 5 Preview|1","ok":true,"secs":57.358}
+{"t":"2026-12-09T01:04:12.292Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|C|okay|Step 5 Preview|1","ok":true,"secs":80.59}
+{"t":"2026-12-09T01:04:12.581Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|C|equipment|Step 5 Preview|1","ok":true,"secs":98.156}
+{"t":"2026-12-09T01:04:25.134Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":113.889}
+{"t":"2026-12-09T01:04:32.661Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":165.206}
+{"t":"2026-12-09T01:04:37.109Z","name":"MiniMax M3.1 Flash","id":"pilot-business-2|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":459.775}
+{"t":"2026-12-09T01:04:37.166Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:04:39.478Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|D|hire|Step 5 Preview|1","ok":true,"secs":93.442}
+{"t":"2026-12-09T01:04:39.586Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":234.439}
+{"t":"2026-12-09T01:04:48.397Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":100.828}
+{"t":"2026-12-09T01:04:48.460Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:04:56.280Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|B|first|Step 5 Preview|1","ok":true,"secs":175.095}
+{"t":"2026-12-09T01:05:06.584Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|D|okay|Step 5 Preview|1","ok":true,"secs":70.351}
+{"t":"2026-12-09T01:05:23.691Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|C|first|Step 5 Preview|1","ok":true,"secs":150.966}
+{"t":"2026-12-09T01:05:27.081Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|A|equipment|Step 5 Preview|1","ok":true,"secs":74.788}
+{"t":"2026-12-09T01:05:32.883Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":135.296}
+{"t":"2026-12-09T01:05:32.939Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:05:44.633Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":149.094}
+{"t":"2026-12-09T01:06:03.853Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|A|hire|Step 5 Preview|1","ok":true,"secs":112.675}
+{"t":"2026-12-09T01:06:19.160Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|A|okay|Step 5 Preview|1","ok":true,"secs":126.578}
+{"t":"2026-12-09T01:06:23.784Z","name":"MiniMax M3.1 Flash","id":"pilot-business-24|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":189.114}
+{"t":"2026-12-09T01:06:23.847Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:06:32.928Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|B|equipment|Step 5 Preview|1","ok":true,"secs":86.344}
+{"t":"2026-12-09T01:06:43.875Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|B|okay|Step 5 Preview|1","ok":true,"secs":80.184}
+{"t":"2026-12-09T01:06:43.934Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|B|hire|Step 5 Preview|1","ok":true,"secs":107.653}
+{"t":"2026-12-09T01:06:50.165Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":130.575}
+{"t":"2026-12-09T01:06:59.438Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|A|first|Step 5 Preview|1","ok":true,"secs":139.96}
+{"t":"2026-12-09T01:07:21.606Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":153.209}
+{"t":"2026-12-09T01:07:24.724Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|B|first|Step 5 Preview|1","ok":true,"secs":117.642}
+{"t":"2026-12-09T01:07:48.597Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|C|equipment|Step 5 Preview|1","ok":true,"secs":89.436}
+{"t":"2026-12-09T01:07:54.881Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|D|okay|Step 5 Preview|1","ok":true,"secs":30.156}
+{"t":"2026-12-09T01:07:56.951Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":211.816}
+{"t":"2026-12-09T01:08:05.906Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|A|hire|Step 5 Preview|1","ok":true,"secs":11.024}
+{"t":"2026-12-09T01:08:09.776Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|C|hire|Step 5 Preview|1","ok":true,"secs":125.923}
+{"t":"2026-12-09T01:08:11.555Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":146.922}
+{"t":"2026-12-09T01:08:13.719Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|C|okay|Step 5 Preview|1","ok":true,"secs":100.791}
+{"t":"2026-12-09T01:08:17.900Z","name":"Step 5 Preview","id":"pilot-nonprofit-0|D|first|Step 5 Preview|1","ok":true,"secs":249.712}
+{"t":"2026-12-09T01:08:18.276Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|C|first|Step 5 Preview|1","ok":true,"secs":94.401}
+{"t":"2026-12-09T01:08:24.720Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|D|hire|Step 5 Preview|1","ok":true,"secs":100.786}
+{"t":"2026-12-09T01:08:33.787Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":241.126}
+{"t":"2026-12-09T01:08:33.841Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:08:37.906Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:08:39.162Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":135.378}
+{"t":"2026-12-09T01:08:39.534Z","model":"minimaxai/minimax-m3.1-flash","retry":503,"attempt":1}
+{"t":"2026-12-09T01:08:41.531Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|D|equipment|Step 5 Preview|1","ok":true,"secs":102.092}
+{"t":"2026-12-09T01:08:46.071Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:08:53.763Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":56.811}
+{"t":"2026-12-09T01:08:53.806Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:09:18.736Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":225.853}
+{"t":"2026-12-09T01:09:28.020Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":76.465}
+{"t":"2026-12-09T01:09:28.086Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:09:40.684Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":170.518}
+{"t":"2026-12-09T01:09:41.173Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":2}
+{"t":"2026-12-09T01:09:43.125Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|A|equipment|Step 5 Preview|1","ok":true,"secs":97.217}
+{"t":"2026-12-09T01:09:49.318Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:09:53.283Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|B|equipment|Step 5 Preview|1","ok":true,"secs":95.006}
+{"t":"2026-12-09T01:09:56.272Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|B|first|Step 5 Preview|1","ok":true,"secs":74.74}
+{"t":"2026-12-09T01:09:58.069Z","name":"Step 5 Preview","id":"pilot-nonprofit-9|D|first|Step 5 Preview|1","ok":true,"secs":129.471}
+{"t":"2026-12-09T01:09:58.466Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|B|okay|Step 5 Preview|1","ok":true,"secs":93.746}
+{"t":"2026-12-09T01:09:58.511Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|A|okay|Step 5 Preview|1","ok":true,"secs":108.734}
+{"t":"2026-12-09T01:10:05.458Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T01:10:12.328Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|A|first|Step 5 Preview|1","ok":true,"secs":118.609}
+{"t":"2026-12-09T01:10:30.350Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|B|hire|Step 5 Preview|1","ok":true,"secs":132.45}
+{"t":"2026-12-09T01:10:36.598Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":102.834}
+{"t":"2026-12-09T01:10:39.627Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":198.021}
+{"t":"2026-12-09T01:10:39.686Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:10:40.018Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":126.23}
+{"t":"2026-12-09T01:10:41.298Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:10:45.162Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":125.999}
+{"t":"2026-12-09T01:10:45.454Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:10:48.068Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":89.331}
+{"t":"2026-12-09T01:10:48.117Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:10:50.585Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|D|okay|Step 5 Preview|1","ok":true,"secs":38.257}
+{"t":"2026-12-09T01:10:53.600Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:10:58.862Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|C|okay|Step 5 Preview|1","ok":true,"secs":62.589}
+{"t":"2026-12-09T01:11:03.965Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":95.945}
+{"t":"2026-12-09T01:11:09.716Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T01:11:13.289Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|C|hire|Step 5 Preview|1","ok":true,"secs":90.164}
+{"t":"2026-12-09T01:11:25.696Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|C|equipment|Step 5 Preview|1","ok":true,"secs":92.413}
+{"t":"2026-12-09T01:11:33.861Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":113.177}
+{"t":"2026-12-09T01:11:37.222Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":60.623}
+{"t":"2026-12-09T01:11:37.269Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:11:40.528Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|D|equipment|Step 5 Preview|1","ok":true,"secs":102.017}
+{"t":"2026-12-09T01:11:41.345Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:11:41.778Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|B|okay|MiniMax M3.1 Flash|1","ok":false,"secs":61.76,"error":"429: {\"status\":429,\"title\":\"Too Many Requests\"}"}
+{"t":"2026-12-09T01:11:42.193Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:11:46.260Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:11:54.390Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:12:09.363Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|A|hire|Step 5 Preview|1","ok":true,"secs":78.777}
+{"t":"2026-12-09T01:12:10.558Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T01:12:13.722Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|C|first|Step 5 Preview|1","ok":true,"secs":135.653}
+{"t":"2026-12-09T01:12:13.798Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|D|hire|Step 5 Preview|1","ok":true,"secs":135.331}
+{"t":"2026-12-09T01:12:15.182Z","name":"Step 5 Preview","id":"pilot-nonprofit-1|D|first|Step 5 Preview|1","ok":true,"secs":104.832}
+{"t":"2026-12-09T01:12:31.836Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|A|equipment|Step 5 Preview|1","ok":true,"secs":92.973}
+{"t":"2026-12-09T01:12:33.302Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":59.44}
+{"t":"2026-12-09T01:12:34.002Z","model":"minimaxai/minimax-m3.1-flash","retry":503,"attempt":1}
+{"t":"2026-12-09T01:12:37.138Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":93.172}
+{"t":"2026-12-09T01:12:38.065Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:12:39.307Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|A|first|Step 5 Preview|1","ok":true,"secs":73.611}
+{"t":"2026-12-09T01:12:42.668Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|D|hire|MiniMax M3.1 Flash|1","ok":false,"secs":60.888,"error":"429: {\"status\":429,\"title\":\"Too Many Requests\"}"}
+{"t":"2026-12-09T01:12:46.209Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:13:03.282Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":143.654}
+{"t":"2026-12-09T01:13:20.278Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|B|okay|Step 5 Preview|1","ok":true,"secs":66.556}
+{"t":"2026-12-09T01:13:22.049Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":156.886}
+{"t":"2026-12-09T01:13:22.095Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:13:26.148Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:13:34.258Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:13:50.412Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T01:13:51.676Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":74.537}
+{"t":"2026-12-09T01:13:56.411Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|C|okay|Step 5 Preview|1","ok":true,"secs":77.103}
+{"t":"2026-12-09T01:14:00.028Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|A|okay|Step 5 Preview|1","ok":true,"secs":166.738}
+{"t":"2026-12-09T01:14:06.716Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":198.647}
+{"t":"2026-12-09T01:14:06.770Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:14:08.880Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|B|hire|Step 5 Preview|1","ok":true,"secs":148.351}
+{"t":"2026-12-09T01:14:10.827Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:14:12.660Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":155.438}
+{"t":"2026-12-09T01:14:18.954Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:14:22.487Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|A|equipment|MiniMax M3.1 Flash|1","ok":false,"secs":60.438,"error":"429: {\"status\":429,\"title\":\"Too Many Requests\"}"}
+{"t":"2026-12-09T01:14:30.315Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|C|equipment|Step 5 Preview|1","ok":true,"secs":118.478}
+{"t":"2026-12-09T01:14:34.710Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|B|hire|MiniMax M3.1 Flash|1","ok":false,"secs":597.6,"error":"empty answer (length)"}
+{"t":"2026-12-09T01:14:34.876Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:14:39.026Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:14:43.749Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|B|first|Step 5 Preview|1","ok":true,"secs":149.951}
+{"t":"2026-12-09T01:14:46.460Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":133.157}
+{"t":"2026-12-09T01:14:46.531Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:14:47.102Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:14:51.234Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|B|equipment|Step 5 Preview|1","ok":true,"secs":161.869}
+{"t":"2026-12-09T01:15:03.229Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":4}
+{"t":"2026-12-09T01:15:23.303Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|C|hire|Step 5 Preview|1","ok":true,"secs":188.12}
+{"t":"2026-12-09T01:15:31.939Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":148.657}
+{"t":"2026-12-09T01:15:35.389Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|B|okay|MiniMax M3.1 Flash|1","ok":false,"secs":60.679,"error":"429: {\"status\":429,\"title\":\"Too Many Requests\"}"}
+{"t":"2026-12-09T01:15:35.464Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:15:36.722Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|C|first|Step 5 Preview|1","ok":true,"secs":136.443}
+{"t":"2026-12-09T01:15:41.550Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|D|equipment|Step 5 Preview|1","ok":true,"secs":101.522}
+{"t":"2026-12-09T01:15:41.689Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":179.021}
+{"t":"2026-12-09T01:15:43.204Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:15:51.306Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|A|hire|Step 5 Preview|1","ok":true,"secs":67.557}
+{"t":"2026-12-09T01:15:52.697Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|A|equipment|Step 5 Preview|1","ok":true,"secs":61.462}
+{"t":"2026-12-09T01:15:53.018Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|D|okay|Step 5 Preview|1","ok":true,"secs":104.137}
+{"t":"2026-12-09T01:16:12.059Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":140.383}
+{"t":"2026-12-09T01:16:12.128Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:16:13.486Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|D|hire|Step 5 Preview|1","ok":true,"secs":137.075}
+{"t":"2026-12-09T01:16:16.202Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:16:45.961Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|A|okay|Step 5 Preview|1","ok":true,"secs":82.657}
+{"t":"2026-12-09T01:16:57.001Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|B|equipment|Step 5 Preview|1","ok":true,"secs":65.694}
+{"t":"2026-12-09T01:17:20.112Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":177.624}
+{"t":"2026-12-09T01:17:25.179Z","name":"Step 5 Preview","id":"pilot-nonprofit-6|D|first|Step 5 Preview|1","ok":true,"secs":174.864}
+{"t":"2026-12-09T01:17:29.094Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|B|hire|Step 5 Preview|1","ok":true,"secs":107.544}
+{"t":"2026-12-09T01:17:41.030Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":208.37}
+{"t":"2026-12-09T01:17:45.223Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|B|okay|Step 5 Preview|1","ok":true,"secs":112.526}
+{"t":"2026-12-09T01:17:54.134Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":187.673}
+{"t":"2026-12-09T01:18:08.247Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":152.857}
+{"t":"2026-12-09T01:18:18.113Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|D|equipment|Step 5 Preview|1","ok":true,"secs":32.89}
+{"t":"2026-12-09T01:18:23.594Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|B|first|Step 5 Preview|1","ok":true,"secs":150.576}
+{"t":"2026-12-09T01:18:27.326Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":46.296}
+{"t":"2026-12-09T01:18:27.700Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":166.011}
+{"t":"2026-12-09T01:18:36.515Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|C|okay|Step 5 Preview|1","ok":true,"secs":99.514}
+{"t":"2026-12-09T01:18:44.248Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|A|first|Step 5 Preview|1","ok":true,"secs":187.525}
+{"t":"2026-12-09T01:18:44.737Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|C|hire|Step 5 Preview|1","ok":true,"secs":151.25}
+{"t":"2026-12-09T01:18:52.019Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|C|equipment|Step 5 Preview|1","ok":true,"secs":126.058}
+{"t":"2026-12-09T01:19:06.293Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":72.158}
+{"t":"2026-12-09T01:19:28.465Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|D|hire|Step 5 Preview|1","ok":true,"secs":119.37}
+{"t":"2026-12-09T01:19:34.959Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":4}
+{"t":"2026-12-09T01:19:46.207Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":254.267}
+{"t":"2026-12-09T01:19:51.211Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|C|first|Step 5 Preview|1","ok":true,"secs":146.031}
+{"t":"2026-12-09T01:20:24.528Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|D|okay|Step 5 Preview|1","ok":true,"secs":126.415}
+{"t":"2026-12-09T01:20:36.570Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":128.87}
+{"t":"2026-12-09T01:21:11.108Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":163.781}
+{"t":"2026-12-09T01:21:18.416Z","name":"Step 5 Preview","id":"pilot-nonprofit-7|D|first|Step 5 Preview|1","ok":true,"secs":174.822}
+{"t":"2026-12-09T01:21:24.196Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":3}
+{"t":"2026-12-09T01:21:24.197Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|C|first|MiniMax M3.1 Flash|1","ok":false,"secs":312.137,"error":"The operation was aborted due to timeout"}
+{"t":"2026-12-09T01:21:24.349Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:21:29.318Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":201.071}
+{"t":"2026-12-09T01:21:54.760Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":274.648}
+{"t":"2026-12-09T01:22:12.951Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":186.656}
+{"t":"2026-12-09T01:23:13.155Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":108.958}
+{"t":"2026-12-09T01:23:21.022Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":129.913}
+{"t":"2026-12-09T01:23:56.605Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":103.653}
+{"t":"2026-12-09T01:23:56.659Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:24:31.123Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":234.553}
+{"t":"2026-12-09T01:24:46.206Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":1}
+{"t":"2026-12-09T01:24:51.893Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":55.288}
+{"t":"2026-12-09T01:25:06.957Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":5}
+{"t":"2026-12-09T01:25:17.227Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":202.466}
+{"t":"2026-12-09T01:25:36.158Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":65.035}
+{"t":"2026-12-09T01:25:38.925Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":249.607}
+{"t":"2026-12-09T01:25:58.809Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":165.653}
+{"t":"2026-12-09T01:26:25.511Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":93.616}
+{"t":"2026-12-09T01:27:17.956Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":451.747}
+{"t":"2026-12-09T01:27:26.154Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":107.228}
+{"t":"2026-12-09T01:27:53.240Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":272.217}
+{"t":"2026-12-09T01:27:53.957Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-1|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":156.73}
+{"t":"2026-12-09T01:28:09.732Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":130.922}
+{"t":"2026-12-09T01:28:09.787Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:28:22.455Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":116.944}
+{"t":"2026-12-09T01:28:42.876Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":76.722}
+{"t":"2026-12-09T01:29:24.052Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":227.893}
+{"t":"2026-12-09T01:29:26.599Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":64.144}
+{"t":"2026-12-09T01:29:26.839Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":77.106}
+{"t":"2026-12-09T01:29:47.830Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":64.954}
+{"t":"2026-12-09T01:29:47.872Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:29:51.934Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:30:00.132Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":3}
+{"t":"2026-12-09T01:30:03.624Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":36.785}
+{"t":"2026-12-09T01:30:03.671Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:30:24.094Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":186.138}
+{"t":"2026-12-09T01:30:24.137Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:30:28.208Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":2}
+{"t":"2026-12-09T01:30:28.959Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":155.001}
+{"t":"2026-12-09T01:30:29.017Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:31:02.857Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":189.616}
+{"t":"2026-12-09T01:31:10.948Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":6}
+{"t":"2026-12-09T01:31:47.224Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":103.6}
+{"t":"2026-12-09T01:32:09.339Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":162.74}
+{"t":"2026-12-09T01:32:39.196Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":171.366}
+{"t":"2026-12-09T01:32:44.481Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":135.521}
+{"t":"2026-12-09T01:32:56.024Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|A|hire|MiniMax M3.1 Flash|1","ok":true,"secs":151.929}
+{"t":"2026-12-09T01:32:59.393Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|A|okay|MiniMax M3.1 Flash|1","ok":true,"secs":116.535}
+{"t":"2026-12-09T01:32:59.527Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:33:01.636Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-6|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":217.583}
+{"t":"2026-12-09T01:33:48.033Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":63.551}
+{"t":"2026-12-09T01:33:50.976Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|C|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":49.34}
+{"t":"2026-12-09T01:34:28.729Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|B|first|MiniMax M3.1 Flash|1","ok":true,"secs":92.704}
+{"t":"2026-12-09T01:34:28.732Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|C|hire|MiniMax M3.1 Flash|1","ok":true,"secs":89.338}
+{"t":"2026-12-09T01:35:11.810Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|B|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":152.613}
+{"t":"2026-12-09T01:35:11.878Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:35:12.091Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":182.751}
+{"t":"2026-12-09T01:35:21.459Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":214.234}
+{"t":"2026-12-09T01:36:06.154Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":135.178}
+{"t":"2026-12-09T01:36:06.924Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|D|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":98.192}
+{"t":"2026-12-09T01:37:15.183Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|C|okay|MiniMax M3.1 Flash|1","ok":true,"secs":207.15}
+{"t":"2026-12-09T01:38:18.940Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":7}
+{"t":"2026-12-09T01:39:22.237Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|D|okay|MiniMax M3.1 Flash|1","ok":true,"secs":250.426}
+{"t":"2026-12-09T01:39:28.726Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":1}
+{"t":"2026-12-09T01:40:13.426Z","model":"minimaxai/minimax-m3.1-flash","retry":"TimeoutError","attempt":1}
+{"t":"2026-12-09T01:40:17.824Z","model":"minimaxai/minimax-m3.1-flash","retry":503,"attempt":2}
+{"t":"2026-12-09T01:41:35.025Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":426.295}
+{"t":"2026-12-09T01:43:31.673Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-7|D|first|MiniMax M3.1 Flash|1","ok":true,"secs":499.581}
+{"t":"2026-12-09T01:44:12.229Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|A|first|MiniMax M3.1 Flash|1","ok":true,"secs":1805.513}
+{"t":"2026-12-09T01:46:20.655Z","model":"minimaxai/minimax-m3.1-flash","retry":429,"attempt":1}
+{"t":"2026-12-09T01:47:14.328Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":61.811}
+{"t":"2026-12-09T01:48:04.012Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|A|equipment|MiniMax M3.1 Flash|1","ok":true,"secs":111.495}
+{"t":"2026-12-09T01:48:36.536Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|B|okay|MiniMax M3.1 Flash|1","ok":true,"secs":144.02}
+{"t":"2026-12-09T01:49:00.176Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-0|D|hire|MiniMax M3.1 Flash|1","ok":true,"secs":167.659}
+{"t":"2026-12-09T01:49:16.366Z","name":"MiniMax M3.1 Flash","id":"pilot-nonprofit-9|C|first|MiniMax M3.1 Flash|1","ok":true,"secs":183.849}
+{"t":"2026-12-09T01:50:02.559Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|B|hire|MiniMax M3.1 Flash|1","ok":false,"secs":230.043,"error":"empty answer (length)"}
+{"t":"2026-12-09T01:54:21.795Z","name":"MiniMax M3.1 Flash","id":"pilot-business-6|B|hire|MiniMax M3.1 Flash|1","ok":true,"secs":138.949}

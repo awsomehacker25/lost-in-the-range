@@ -1,0 +1,3 @@
+1440 answers in total, 40 still to get. Roughly 15k input tokens (rough estimate).
+25/40
+Finished with 0 failures.

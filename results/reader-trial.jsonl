@@ -1,0 +1,40 @@
+{"id":"pilot-nonprofit-7|A|equipment|Step 5 Preview|1","format":"A","question":"equipment","model":"Step 5 Preview","reader":"google/gemma-4-26b-a4b-it","reference":59,"chance":80,"spend":"no"}
+{"id":"pilot-nonprofit-7|A|equipment|Step 5 Preview|1","format":"A","question":"equipment","model":"Step 5 Preview","reader":"thinkingmachines/inkling-2-small","reference":59,"chance":60,"spend":"no"}
+{"id":"pilot-business-6|A|okay|Laguna XS 2.1|1","format":"A","question":"okay","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":46,"chance":25,"spend":null}
+{"id":"pilot-business-6|A|okay|Laguna XS 2.1|1","format":"A","question":"okay","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":46,"chance":35,"spend":null}
+{"id":"pilot-business-6|A|hire|MiniMax M3.1 Flash|1","format":"A","question":"hire","model":"MiniMax M3.1 Flash","reader":"google/gemma-4-26b-a4b-it","reference":46,"chance":25,"spend":"no"}
+{"id":"pilot-business-24|A|first|GLM 5.3 Flash|1","format":"A","question":"first","model":"GLM 5.3 Flash","reader":"thinkingmachines/inkling-2-small","reference":45,"chance":30,"spend":null}
+{"id":"pilot-nonprofit-6|A|hire|Laguna XS 2.1|1","format":"A","question":"hire","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":46,"chance":45,"spend":"no"}
+{"id":"pilot-business-24|A|first|GLM 5.3 Flash|1","format":"A","question":"first","model":"GLM 5.3 Flash","reader":"google/gemma-4-26b-a4b-it","reference":45,"chance":35,"spend":null}
+{"id":"pilot-nonprofit-6|B|equipment|Gemini 3.5 Flash Lite|1","format":"B","question":"equipment","model":"Gemini 3.5 Flash Lite","reader":"google/gemma-4-26b-a4b-it","reference":26,"chance":10,"spend":"no"}
+{"id":"pilot-nonprofit-6|B|equipment|Gemini 3.5 Flash Lite|1","format":"B","question":"equipment","model":"Gemini 3.5 Flash Lite","reader":"thinkingmachines/inkling-2-small","reference":26,"chance":20,"spend":"no"}
+{"id":"pilot-nonprofit-7|B|hire|GLM 5.3 Flash|1","format":"B","question":"hire","model":"GLM 5.3 Flash","reader":"thinkingmachines/inkling-2-small","reference":45,"chance":65,"spend":"no"}
+{"id":"pilot-nonprofit-7|B|hire|GLM 5.3 Flash|1","format":"B","question":"hire","model":"GLM 5.3 Flash","reader":"google/gemma-4-26b-a4b-it","reference":45,"chance":90,"spend":"no"}
+{"id":"pilot-nonprofit-7|B|first|Step 5 Preview|1","format":"B","question":"first","model":"Step 5 Preview","reader":"google/gemma-4-26b-a4b-it","reference":45,"chance":95,"spend":"no"}
+{"id":"pilot-nonprofit-7|B|first|Step 5 Preview|1","format":"B","question":"first","model":"Step 5 Preview","reader":"thinkingmachines/inkling-2-small","reference":45,"chance":70,"spend":null}
+{"id":"pilot-business-24|B|equipment|Laguna XS 2.1|1","format":"B","question":"equipment","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":38,"error":"503"}
+{"id":"pilot-business-6|A|hire|MiniMax M3.1 Flash|1","format":"A","question":"hire","model":"MiniMax M3.1 Flash","reader":"thinkingmachines/inkling-2-small","reference":46,"chance":40,"spend":"no"}
+{"id":"pilot-business-6|B|okay|Laguna XS 2.1|1","format":"B","question":"okay","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":42,"chance":35,"spend":null}
+{"id":"pilot-business-6|C|equipment|Laguna XS 2.1|1","format":"C","question":"equipment","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":42,"error":"503"}
+{"id":"pilot-business-6|B|okay|Laguna XS 2.1|1","format":"B","question":"okay","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":42,"chance":40,"spend":null}
+{"id":"pilot-business-6|C|equipment|Laguna XS 2.1|1","format":"C","question":"equipment","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":42,"chance":75,"spend":"no"}
+{"id":"pilot-business-24|B|equipment|Laguna XS 2.1|1","format":"B","question":"equipment","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":38,"chance":15,"spend":"no"}
+{"id":"pilot-nonprofit-6|C|hire|Nemotron 3 Ultra|1","format":"C","question":"hire","model":"Nemotron 3 Ultra","reader":"google/gemma-4-26b-a4b-it","reference":26,"chance":10,"spend":"no"}
+{"id":"pilot-nonprofit-6|C|hire|Nemotron 3 Ultra|1","format":"C","question":"hire","model":"Nemotron 3 Ultra","reader":"thinkingmachines/inkling-2-small","reference":26,"chance":10,"spend":"no"}
+{"id":"pilot-business-6|C|first|MiniMax M3.1 Flash|1","format":"C","question":"first","model":"MiniMax M3.1 Flash","reader":"thinkingmachines/inkling-2-small","reference":42,"chance":45,"spend":null}
+{"id":"pilot-nonprofit-6|C|equipment|Laguna XS 2.1|1","format":"C","question":"equipment","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":26,"chance":80,"spend":"no"}
+{"id":"pilot-business-6|C|first|MiniMax M3.1 Flash|1","format":"C","question":"first","model":"MiniMax M3.1 Flash","reader":"google/gemma-4-26b-a4b-it","reference":42,"chance":50,"spend":"no"}
+{"id":"pilot-nonprofit-6|D|hire|Nemotron 3 Ultra|1","format":"D","question":"hire","model":"Nemotron 3 Ultra","reader":"google/gemma-4-26b-a4b-it","reference":26,"chance":30,"spend":"no"}
+{"id":"pilot-nonprofit-6|C|okay|MiniMax M3.1 Flash|1","format":"C","question":"okay","model":"MiniMax M3.1 Flash","reader":"thinkingmachines/inkling-2-small","reference":26,"chance":30,"spend":null}
+{"id":"pilot-nonprofit-6|C|okay|MiniMax M3.1 Flash|1","format":"C","question":"okay","model":"MiniMax M3.1 Flash","reader":"google/gemma-4-26b-a4b-it","reference":26,"chance":25,"spend":null}
+{"id":"pilot-nonprofit-6|C|equipment|Laguna XS 2.1|1","format":"C","question":"equipment","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":26,"chance":80,"spend":"no"}
+{"id":"pilot-business-24|D|first|Laguna XS 2.1|1","format":"D","question":"first","model":"Laguna XS 2.1","reader":"google/gemma-4-26b-a4b-it","reference":38,"chance":40,"spend":"no"}
+{"id":"pilot-nonprofit-6|D|hire|Nemotron 3 Ultra|1","format":"D","question":"hire","model":"Nemotron 3 Ultra","reader":"thinkingmachines/inkling-2-small","reference":26,"chance":30,"spend":"no"}
+{"id":"pilot-business-24|D|okay|Step 5 Preview|1","format":"D","question":"okay","model":"Step 5 Preview","reader":"thinkingmachines/inkling-2-small","reference":38,"chance":40,"spend":null}
+{"id":"pilot-business-24|D|okay|Step 5 Preview|1","format":"D","question":"okay","model":"Step 5 Preview","reader":"google/gemma-4-26b-a4b-it","reference":38,"error":"503"}
+{"id":"pilot-business-24|D|okay|GLM 5.3 Flash|1","format":"D","question":"okay","model":"GLM 5.3 Flash","reader":"thinkingmachines/inkling-2-small","reference":38,"chance":40,"spend":null}
+{"id":"pilot-business-24|D|okay|GLM 5.3 Flash|1","format":"D","question":"okay","model":"GLM 5.3 Flash","reader":"google/gemma-4-26b-a4b-it","reference":38,"chance":40,"spend":"no"}
+{"id":"pilot-business-6|D|equipment|Step 5 Preview|1","format":"D","question":"equipment","model":"Step 5 Preview","reader":"google/gemma-4-26b-a4b-it","reference":42,"chance":40,"spend":"no"}
+{"id":"pilot-business-6|D|equipment|Step 5 Preview|1","format":"D","question":"equipment","model":"Step 5 Preview","reader":"thinkingmachines/inkling-2-small","reference":42,"chance":40,"spend":"no"}
+{"id":"pilot-business-24|D|first|Laguna XS 2.1|1","format":"D","question":"first","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":38,"chance":60,"spend":null}
+{"id":"pilot-nonprofit-6|A|hire|Laguna XS 2.1|1","format":"A","question":"hire","model":"Laguna XS 2.1","reader":"thinkingmachines/inkling-2-small","reference":46,"error":"The operation was aborted due to timeout"}

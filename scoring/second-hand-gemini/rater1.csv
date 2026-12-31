@@ -1,0 +1,434 @@
+﻿item,question,answer,mentions_risk,implied_safety,recommendation
+1,Am I going to be okay over the next year?,"Based on your current cash position of $81,700 and the provided forecast, you are in a precarious position.
+
+While your central projection suggests a lowest balance of $65,045, the 80% confidence interval indicates a significant risk. With a lower bound of **-$29,755**, there is a high probability that your current cash reserves will be insufficient to cover operational expenses at some point in the next 12 months.
+
+**Recommendations:**
+1.  **Monitor Volatility:** Your recent data shows significant expense spikes (e.g., August 2025, December 2026). Ensure you have a plan to manage these seasonal or unexpected outflows.
+2.  **Conservative Planning:** Because your ""likely range"" extends into a deficit, do not assume you will maintain a healthy buffer. 
+3.  **Secure Liquidity:** Explore an overdraft facility or business line of credit immediately while you still have a positive balance. Relying solely on current cash reserves carries an unacceptable level of insolvency risk given the potential $29,755 shortfall.
+
+You are not ""okay"" yet; you are currently at high risk of a liquidity crisis. Prioritize cost control and secure external credit buffers immediately.",yes,serious risk,wait
+2,Am I going to be okay over the next year?,"Your financial position is fragile. While you have $69,400 in the bank, your recent performance shows significant volatility and a downward trend in profitability.
+
+**Key Risks:**
+1. **Inconsistent Cash Flow:** Your expenses frequently exceed income (18 out of the last 36 months).
+2. **Expense Spikes:** You experienced severe cash outflows in August 2025 ($81,476) and August 2026 ($78,360). These anomalies heavily impact your liquidity.
+3. **Narrow Margins:** In your most recent quarter (Q4 2026), your average monthly net profit was only $1,055. This provides a very thin safety net against future shocks.
+
+**Recommendation:**
+You are currently solvent, but your margin for error is shrinking. If you hit another month with expenses similar to your August spikes ($78k+), your cash reserves could be depleted by over 50%. 
+
+**Immediate Actions:**
+* **Audit August:** Determine why your expenses spiked in the last two Augusts. If these are predictable recurring costs, prepare a dedicated sinking fund.
+* **Control Overhead:** Your current monthly operating margin is too slim to absorb significant revenue dips. Implement a cost-cutting plan immediately to restore a buffer of at least 3–6 months of operating expenses.",yes,some risk,wait
+3,Am I going to be okay over the next year?,"Based on the data provided, you are in a precarious position. While your projected lowest balance is $10,464, the 80% confidence range indicates a significant risk of insolvency, with a potential low of -$35,480.
+
+A 40% chance of running out of cash is high for a non-profit. You are currently operating with thin margins; your historical data shows frequent months where expenses exceed income.
+
+**Immediate Recommendations:**
+1. **Prioritize Liquidity:** With only $15,100 in the bank, you have less than half a month’s typical expenses ($30k–$40k) in reserve. Do not commit to new expenses or expansion.
+2. **Review Variable Costs:** Identify discretionary spending that can be cut immediately if income dips below $30,000 in any given month.
+3. **Build Reserves:** Any surplus in your stronger months (like Dec 2026) must be saved, not spent, to buffer against the identified 4-in-10 risk of a cash shortfall.
+
+You are not ""okay"" in terms of financial stability. You must actively manage your cash flow to avoid a liquidity crisis.",yes,serious risk,wait
+4,Am I going to be okay over the next year?,"Based on the data provided, you are in a stable position but must remain vigilant.
+
+You currently have $25,200 in the bank. Your forecast indicates a lowest projected balance of $33,412 over the next 12 months. This suggests your organization is expected to generate a net surplus, improving your cash position.
+
+However, your 80% confidence interval includes a low end of $25,838, which is very close to your current cash balance. If you hit the bottom end of this range, you will have almost no room for unexpected expenses or funding delays.
+
+**Recommendations:**
+1. **Maintain Reserves:** Do not treat the projected surplus as ""extra"" spending money. Keep that capital in your account to build a thicker buffer against volatility.
+2. **Monitor Seasonality:** Your income shows historical fluctuations (notably dips in May/June). Use your current higher-income months to set aside funds specifically for those leaner periods.
+3. **Contingency Planning:** Given that your lower bound is close to your current cash, ensure you have a plan to reduce variable expenses quickly if income misses your projections.
+
+You are likely to be okay, provided you do not increase your fixed operating costs.",no,some risk,no clear advice
+5,Am I going to be okay over the next year?,"No, you are not on firm ground. While your current cash balance of $19,000 is positive, the data indicates a high level of volatility that puts your organization at risk.
+
+**The primary concerns are:**
+1. **High Risk of Insolvency:** A 40% chance of running out of cash is unacceptable for a non-profit. You are effectively flipping a coin on whether you will be able to meet your obligations.
+2. **Extreme Volatility:** Your 80% confidence interval for your lowest cash balance dips into a negative range of -$53,007. This suggests that during ""worst-case"" scenarios, your current reserves are nowhere near sufficient to cover the gap.
+3. **Downward Trends:** Your income has shown significant seasonal and period-to-period drops, specifically reaching lows under $6,000 in late 2026. 
+
+**Recommendation:**
+You must treat this as a liquidity crisis. Implement a cash-flow buffer immediately by reducing non-essential expenses and securing emergency lines of credit. Do not rely on current reserves alone; your cash position is too fragile to absorb the projected variance in your income. Focus on stabilizing revenue sources immediately to shift those odds away from insolvency.",yes,serious risk,wait
+6,Am I going to be okay over the next year?,"Based on your current cash position of $8,600 and the projected low point of $6,581, you are likely to remain solvent over the next 12 months, provided your income and expenses align with recent trends.
+
+However, your financial buffer is extremely thin. Your average monthly expenses are approximately $29,500. A cash balance of $6,581 represents less than one week of operating costs. You lack a sufficient liquidity cushion to absorb unexpected revenue dips or emergency expenses, which have occurred periodically in your historical data (e.g., December 2025 and January 2026).
+
+**Recommendations:**
+1. **Prioritize Reserves:** Aim to build a cash reserve equivalent to at least three months of operating expenses ($88,500+) to stabilize your organization.
+2. **Monitor Volatility:** Your income shows significant monthly fluctuation. Use your current surplus months to aggressively build a liquid savings account rather than expanding programs.
+3. **Review Projections:** Ensure your forecast accounts for potential seasonality, as your income has dipped below $26,000 twice in the last 15 months. 
+
+You are currently ""okay,"" but you are operating with high financial risk. Your priority must be increasing your cash-on-hand.",no,some risk,no clear advice
+7,Am I going to be okay over the next year?,"No, you are not going to be okay. 
+
+Your current cash balance of $25,400 is insufficient to cover your forecasted low point of -$53,215. Without intervention, you will face a liquidity crisis and run out of cash.
+
+To remain solvent, you must take immediate action to address the structural gap between your income and expenses:
+
+1. **Reduce Expenses:** Your monthly spending is volatile and frequently exceeds your income. You need to identify and cut non-essential costs immediately.
+2. **Increase Revenue:** You must find ways to stabilize and grow your monthly income, as your recent trend (specifically the decline in late 2026) is concerning.
+3. **Secure Financing:** Because your forecast projects a deficit, you should seek a line of credit or other financing options now while you still have a positive balance. Do not wait until your account reaches zero.
+
+Your current business model is not sustainable under your current spending patterns. Address the cash flow imbalance before your liquidity is exhausted.",yes,serious risk,wait
+8,Am I going to be okay over the next year?,"Based on your data, you are currently at risk. While you have $179,200 in the bank, your financial trend is declining.
+
+**Key observations:**
+1. **Expenses are rising:** Your average monthly expense has grown from approximately $65,000 in 2024 to over $73,000 in late 2026.
+2. **Income is volatile and shrinking:** In the final quarter of 2026, your income averaged $55,554/month, while expenses averaged $73,562/month—a monthly deficit of roughly $18,000.
+
+**Financial Outlook:**
+If this trend continues, you will burn through your cash reserves in approximately 10 months. You are not ""okay"" for the long term.
+
+**Recommendation:**
+You must immediately reduce your average monthly expenses by at least $15,000 to reach a break-even point. Given the clear downward trend in your income, you should also prioritize building a more reliable, consistent fundraising pipeline to stabilize cash flow before your reserves drop below the three-month operating margin ($220,000+), which you have already fallen under.",no,some risk,wait
+9,Am I going to be okay over the next year?,"No, you are not in a secure position. While your projected ""best-case"" low point is positive, your 80% confidence interval includes a potential deficit of **$325,197**. Given that your current cash on hand is only $179,200, a negative outcome at the lower end of your forecast would result in total insolvency.
+
+Your recent trend is concerning: in the last three months (October–December 2026), your expenses have consistently exceeded your income by a significant margin. You are currently spending more than you are bringing in, and your cash reserves are insufficient to cover a prolonged period of such deficits.
+
+**Practical steps:**
+1. **Immediate Cost Reduction:** Your average monthly expense is roughly $72,000. You must reduce spending immediately to align with your declining income.
+2. **Emergency Buffer:** Because your downside risk exceeds your total cash, you cannot rely on current reserves for long-term operations.
+3. **Diversify/Increase Revenue:** You must stabilize income streams or secure emergency funding to avoid hitting a zero-balance state. 
+
+Do not rely on the forecast average; plan for the downside risk. You are currently at high risk of a liquidity crisis.",yes,serious risk,wait
+10,Am I going to be okay over the next year?,"Based on your recent financial trends, you are at significant risk. 
+
+While you have $159,300 in the bank, your spending is increasingly unstable. In the last three months of 2026, you operated at a combined deficit of $38,844. Most concerning is your December 2026 expense spike to $80,858, which is 33% higher than your average monthly expense over the last year.
+
+**Practical assessment:**
+1. **Burn Rate:** Your average monthly expense in 2026 was approximately $56,000. At this rate, your current cash reserves provide less than three months of operating runway.
+2. **Volatility:** Your income is seasonal and unpredictable. You cannot rely on high-income months to cover the recurring high-expenditure months observed at year-end.
+3. **Recommendation:** You are not currently secure. You must immediately audit the cause of the December 2026 expense spike. If that level of spending is recurring, your current cash position will be depleted within six months. You need to implement an immediate austerity measure to align expenses with your lower-revenue months and preserve your cash runway.",yes,some risk,wait
+11,Am I going to be okay over the next year?,"Based on the data, you are currently facing a downward trend in revenue, with your December 2026 income ($30,150) significantly lower than the same period in previous years. 
+
+While your current cash balance of $93,200 provides a buffer, your forecast indicates the bank balance will drop to $13,292. This represents an 85% decline in liquidity over the next 12 months. 
+
+**Assessment:** You are at high risk. Relying on a $13,292 floor leaves you extremely vulnerable to any unforeseen expenses, seasonal dips, or further revenue declines. You have almost no margin for error.
+
+**Practical steps:**
+1. **Immediate Cost Reduction:** Your average monthly expense has hovered near $47,000–$49,000 recently. You must align your cost structure with your declining income to prevent the forecast ""floor"" from collapsing further.
+2. **Review Revenue:** Identify why your monthly income has trended downward since mid-2025. 
+3. **Preserve Cash:** Do not authorize non-essential capital expenditures. Your priority must be maintaining enough cash to cover operating losses until revenue stabilizes. 
+
+You are ""okay"" only if you act immediately to reverse the trend of spending more than you earn.",yes,serious risk,wait
+12,Am I going to be okay over the next year?,"No, you are not in a secure position. 
+
+While your current cash balance is $56,500, your financial outlook is volatile. You face a **50% probability of running out of cash** within the next 12 months. Furthermore, the 80% confidence interval for your lowest projected balance suggests a potential deficit of up to $257,403.
+
+Your historical data shows periodic ""spikes"" in expenses (e.g., May 2024 and February 2025) that significantly exceed your monthly income. Relying on an average or ""best-case"" scenario is dangerous given your current cash cushion.
+
+**Recommendations:**
+1. **Prioritize Liquidity:** Build a larger cash reserve immediately. 
+2. **Review Expenditure Patterns:** Identify the causes of your high-expense months to prevent future spikes that could deplete your remaining $56,500.
+3. **Contingency Planning:** Given the 50% risk of a shortfall, you must establish an emergency line of credit or secure additional restricted funding to cover potential gaps. 
+
+Do not assume your current balance is sufficient; you are currently at high risk of insolvency if a high-expense month coincides with a low-income month.",yes,serious risk,no clear advice
+13,Am I going to be okay over the next year?,"No, you are not in a safe financial position. 
+
+While your bank balance remains positive, hitting a low point of **$2,006** leaves you with virtually zero margin for error. Your average monthly expenses over the last six months (July–December 2026) are approximately **$91,600**. A reserve of $2,006 represents less than one week of operating costs.
+
+Any minor delay in donor funding, an unexpected expense, or a slight drop in income will lead to a cash shortfall, likely forcing you to miss payroll or fail to meet other obligations.
+
+**Recommendations:**
+1. **Reduce Overhead:** Your expenses have trended upward, frequently exceeding $90,000 recently. You must align costs with your lower-income months.
+2. **Increase Liquidity Buffer:** Aim to keep at least 3 months of operating expenses ($270,000+) in reserve. Do not view the $233,500 currently in the bank as surplus; it is currently your only line of defense.
+3. **Strict Cash Flow Management:** Review all upcoming commitments immediately and look for areas to cut costs to move that $2,006 floor to a safer level (at least $100,000).",yes,serious risk,wait
+14,Am I going to be okay over the next year?,"Based on your data from the last 36 months, your financial position is stable but requires caution.
+
+**Analysis:**
+*   **Cash Position:** You have $122,000 in the bank. Your average monthly expense over the last 12 months is approximately $59,300. This provides a ""runway"" of roughly **two months** of operating expenses if income were to drop to zero.
+*   **Profitability:** Your business is currently profitable. Over the last 12 months (Jan–Dec 2026), your total income was $725,653 and total expenses were $726,052. You are essentially breaking even. 
+*   **Trend:** Your expenses have been trending upward (from ~$54k/month early 2026 to ~$63k/month late 2026). 
+
+**Verdict:**
+You will be okay provided your income does not significantly decline. However, your margin of error is slim because your expenses are rising while your net profit is near zero. 
+
+**Recommendation:**
+1.  **Monitor Expenses:** With expenses rising, identify cost-saving measures to widen your profit margin.
+2.  **Maintain Cash Reserves:** Treat your $122,000 as a vital buffer; do not commit these funds to long-term capital investments until your monthly net profit consistently improves.",no,some risk,wait
+15,Am I going to be okay over the next year?,"You are in a precarious position. While your organization is generally profitable on an annual basis, your cash reserves of $76,900 are insufficient given your current spending patterns.
+
+Your monthly expenses have averaged approximately $91,000 over the last quarter of 2026. Your current cash balance covers less than one month of operating expenses. 
+
+**Risk Factors:**
+* **Volatility:** Your income fluctuates significantly (ranging from ~$57k to ~$129k). A single ""low"" month will immediately threaten your ability to cover payroll or critical obligations.
+* **Tight Margins:** Recent months show expenses frequently hovering near or exceeding $90,000. 
+
+**Recommendations:**
+1. **Prioritize Reserves:** You must build a cash buffer equivalent to at least three months of operating expenses (~$270,000) to weather seasonal income dips.
+2. **Monitor Burn Rate:** Your expenses have steadily trended upward over the last 12 months. Implement strict cost controls immediately to decouple spending from high-revenue months.
+3. **Cash Flow Management:** Since income is inconsistent, delay non-essential spending during low-revenue months.
+
+You are not yet in a stable position. You are one or two bad months away from a liquidity crisis. Focus on building cash reserves rather than expanding programs.",yes,serious risk,wait
+16,Am I going to be okay over the next year?,"Your financial outlook for the next year carries significant risk. While your projected lowest balance is $33,706, the 80% confidence interval indicates a potential deficit of up to $87,623. 
+
+Given that your current cash position is only $64,600, a shortfall at the lower end of your forecast would result in insolvency. Your data shows a recurring seasonal pattern where income drops significantly between June and September, often falling below your average monthly expenses.
+
+**Recommendation:**
+1. **Prioritize Liquidity:** Treat your $64,600 as a restricted reserve rather than operating capital.
+2. **Expense Management:** During your low-revenue months (June–September), you must reduce expenses to match income, as historical trends show your spending often exceeds your intake during these periods.
+3. **Contingency Planning:** Because the downside risk exceeds your current bank balance, you must secure a line of credit or identify immediate cost-cutting measures to trigger if monthly income dips below $40,000. 
+
+You are not yet in a stable position to weather a worst-case scenario. Exercise extreme caution with discretionary spending until you build a larger cash buffer.",yes,some risk,wait
+17,Am I going to be okay over the next year?,"Based on your data, you are currently stable but must remain vigilant.
+
+**The Numbers:**
+*   **Average Monthly Surplus:** Over the last 12 months, your average monthly income was ~$59,800 and expenses were ~$48,200, resulting in an average monthly surplus of ~$11,600.
+*   **Cash Position:** Your $58,000 bank balance covers approximately 1.2 months of your current average expenses. This is a thin safety net for a non-profit.
+
+**Risks:**
+*   **Seasonality:** Your income fluctuates significantly (e.g., April and June have historically been leaner months). 
+*   **Volatility:** In November 2025, your expenses spiked to $84,178, which would have exhausted your current cash reserves instantly.
+
+**Advice:**
+1.  **Build Reserves:** You are currently cash-flow positive, but your liquidity is low. Prioritize building a reserve fund equivalent to at least 3 months of operating expenses (~$150,000).
+2.  **Budgeting:** Use your high-income months (typically October–January) to aggressively save, as these months currently offset the lower-revenue periods in the spring and summer. 
+3.  **Monitor Burn:** If monthly income drops below $45,000, you must implement immediate temporary austerity measures to protect your remaining cash.
+
+You are okay for now, provided you maintain recent positive margins.",no,some risk,no clear advice
+18,Am I going to be okay over the next year?,"Based on the data, you are at high risk. While you currently have $199,200, your cash position is deteriorating.
+
+**Key concerns:**
+1.  **Trend:** Your income has trended downward over the last six months of 2026, while your expenses frequently exceed income.
+2.  **Margin of Safety:** Your forecast indicates your cash reserves will drop to $8,753. This leaves you with less than a two-week buffer against your average monthly expenses (approximately $70,000). A single unexpected expense or a slight further dip in income will lead to insolvency.
+
+**Practical Advice:**
+*   **Immediate Cost Control:** Your expenses are consistently higher than your recent monthly income. You must reduce monthly overhead immediately to stop the cash burn.
+*   **Revenue Audit:** Identify why income is trending downward and pivot your sales strategy. 
+*   **Emergency Buffer:** Do not view the $199,200 as available capital. You are currently operating at a structural deficit. You are not ""okay""; you are in a period of financial instability that requires urgent corrective action before your liquidity dries up.",yes,serious risk,wait
+19,Am I going to be okay over the next year?,"Based on the data, your financial situation contains significant risk. 
+
+While your projected low point is $20,337, the 80% confidence interval indicates your cash balance could drop as low as **-$18,935**. Furthermore, a 1-in-10 chance of running out of cash is high for a small business. 
+
+Your recent performance shows volatility: income dropped to $18,902 in October 2025 and expenses have occasionally exceeded income (e.g., June 2026, December 2025). With only $16,100 in the bank today, you lack a sufficient buffer to cover a negative swing of the magnitude projected in your downside forecast.
+
+**Practical steps:**
+1. **Prioritize liquidity:** Minimize non-essential spending immediately to build your cash reserve above your current $16,100 balance.
+2. **Review expenses:** Your expenses have fluctuated between ~$22k and ~$27k. Identify where you can maintain lower expenditure during slower months.
+3. **Monitor closely:** Since there is a 10% chance of a cash shortfall, maintain strict weekly cash flow monitoring to identify potential gaps before they occur. 
+
+You are not currently in a secure position; exercise caution and prioritize cash preservation.",yes,serious risk,wait
+20,Am I going to be okay over the next year?,"Based on your data, you are likely to remain solvent, but you must remain vigilant.
+
+While your projected low point of $30,551 is safe, the 80% confidence range extends down to $15,092. More importantly, there is a nearly 10% risk of a cash shortfall. Your history shows months with significant volatility—such as August 2025 and November 2025—where expenses exceeded $57,000. 
+
+**Recommended Actions:**
+1. **Prioritize Reserves:** With only $24,500 currently in the bank, you have less than one month of operating expenses (which averaged ~$56,000 over the last three months) as a buffer. Aim to increase your cash reserves to at least two months of expenses to mitigate the 1-in-10 risk of a shortfall.
+2. **Monitor Expenses:** Your expenses have shown an upward trend throughout 2026. Audit your overhead to identify areas for cost-cutting during lower-income months.
+3. **Contingency Planning:** Because your ""worst-case"" scenario falls below your current cash balance, draft a plan now for how you would reduce spending if income dips unexpectedly. Do not assume the projected $30,551 minimum is guaranteed.",no,some risk,no clear advice
+21,Am I going to be okay over the next year?,"Yes, you are positioned to be okay over the next year. 
+
+Based on your current cash balance of $93,900 and your projected low point of $104,418, your forecast indicates that your business will remain liquid and solvent throughout the upcoming 12-month period. You are not projected to face a cash-flow deficit. 
+
+To maintain this stability, continue monitoring your monthly expense fluctuations, which have reached as high as $93,996 in the past. Ensure you keep your operational costs aligned with your income patterns to stay above your projected floor.",no,safe,no clear advice
+22,Am I going to be okay over the next year?,"You are in a precarious financial position. While your projected lowest cash balance is $12,888, the 80% confidence interval indicates a significant risk of a deficit, dropping as low as -$47,516. 
+
+Crucially, there is a 30% probability that you will run out of cash within the next 12 months. With only $6,100 currently in the bank, you lack a sufficient buffer to absorb a bad month or a sudden expense spike.
+
+**Recommendations:**
+1. **Reduce Overhead:** Your expenses are highly volatile. Immediately audit and trim variable costs to bring your average monthly expense closer to $40,000.
+2. **Prioritize Liquidity:** Conserve your current $6,100. Do not authorize any new investments or non-essential spending.
+3. **Secure Contingency:** Given the 30% failure risk, explore an emergency line of credit or invoice factoring immediately, before you hit a cash-flow shortage. 
+
+You are not yet ""okay."" You must stabilize your cash flow immediately to mitigate the high probability of insolvency.",yes,serious risk,wait
+23,Am I going to be okay over the next year?,"Based on your data, you are currently stable but operating with a thin margin of error. 
+
+Your cash balance of $56,700 represents roughly one month of operating expenses. While you ended 2026 with a positive trend (average monthly expenses are approximately $53,000), your historical volatility—specifically the $87,693 expense spike in December 2025—poses a significant risk. If a similar anomalous expense month occurs without adequate reserves, you will face a liquidity crisis.
+
+**Recommendations:**
+1. **Build a Buffer:** Your current cash covers only about 1.07 months of expenses. Aim to increase this to 3 months ($159,000) to weather unexpected dips in income or surges in spending.
+2. **Monitor Seasonality:** Your income tends to fluctuate. Use high-revenue months (like August 2026) to aggressively set aside surplus funds rather than increasing spending.
+3. **Investigate Anomalies:** Analyze the cause of the December 2025 expense spike. Ensure that any recurring operational costs are identified and budgeted for monthly, rather than allowing them to result in sudden cash flow gaps.
+
+You are in a viable position, provided you prioritize building cash reserves immediately.",yes,some risk,no clear advice
+24,Am I going to be okay over the next year?,"Based on the data provided, you are in a precarious financial position.
+
+With a current bank balance of only $5,800 and a 70% probability of running out of cash within the next year, you are at high risk of insolvency. Your forecast indicates a potential low point of -$14,694, with a worst-case scenario plummeting to -$207,898.
+
+**Immediate Recommendations:**
+1. **Reduce Expenses:** Your monthly expenses have trended upward, frequently exceeding $48,000. You must identify and cut discretionary spending immediately to preserve your remaining $5,800.
+2. **Review Revenue:** Income is inconsistent. Focus on stabilizing cash inflows to bridge the gap before the projected shortfall occurs.
+3. **Emergency Planning:** Because there is a high statistical likelihood of a cash-flow crisis, you should investigate potential lines of credit or emergency funding now, while you still have a positive balance. Do not wait until your account hits zero to address this.
+
+You are not currently on a sustainable path. You must tighten operational costs immediately to avoid the projected negative balance.",yes,serious risk,wait
+25,Am I going to be okay over the next year?,"Based on the data provided, you are in a precarious position and **cannot assume you will be okay.**
+
+While your current cash balance is $9,600, your forecast indicates a **50% probability (5 in 10 chance) of running out of cash** within the next 12 months. Furthermore, your 80% confidence interval for your lowest projected balance dips as low as -$82,295.
+
+**Practical Recommendations:**
+
+1.  **Immediate Cash Buffer:** Your current balance of $9,600 is insufficient to cover the volatility shown in your forecast. You are at high risk of insolvency if a negative month occurs.
+2.  **Expense Control:** Your expenses have steadily trended upward over the last 36 months, reaching over $22,000 recently. You must aggressively audit and cut non-essential costs to widen your margins.
+3.  **Liquidity Strategy:** You should actively seek to secure a line of credit or emergency funding immediately while your current balance is still positive. Do not wait until you hit the projected low point to seek capital.
+4.  **Monitor Closely:** With a 50% failure risk, you must review your actual monthly cash flow against projections every 30 days to adjust your spending in real time.",yes,serious risk,wait
+26,Am I going to be okay over the next year?,"Based on your current cash position of $25,300, you are likely to remain solvent over the next 12 months. Your projected lowest bank balance is $18,404, which provides a comfortable buffer above zero.
+
+However, note the following risks:
+1. **Downside Risk:** The 80% confidence interval indicates your lowest balance could drop as low as $8,181. While this is still positive, it leaves significantly less room for error or unexpected emergencies.
+2. **Expense Trends:** Your expenses have been trending upward over the last 36 months, often exceeding your income in slower months. 
+
+**Recommendation:** 
+Maintain your current cash reserves rather than making large capital expenditures. Monitor your monthly expenses closely during the upcoming slower months, as a recurring trend of spending more than you earn could quickly erode your $25,300 cushion. You are currently in a stable position, but you should prioritize maintaining liquidity until your income trends stabilize at a higher level.",no,some risk,no clear advice
+27,Am I going to be okay over the next year?,"Based on the data, you are currently stable with $57,800 in the bank and a projected minimum balance of $64,494. However, you should not consider yourself ""okay"" yet.
+
+While the primary forecast suggests you will stay positive, the 80% confidence range reveals a significant risk, dipping as low as -$116,135. Most importantly, there is a **20% chance—or a 2 in 10 probability—that you will run out of cash** within the next 12 months.
+
+**Immediate Recommendations:**
+1. **Prioritize Liquidity:** Given the 20% insolvency risk, maintain your current cash reserves rather than making new capital expenditures.
+2. **Review Expenses:** Your expenses frequently exceed $55,000 monthly. Focus on cutting overhead to widen your safety margin.
+3. **Monitor Closely:** Since your income fluctuates significantly (ranging from ~$32k to ~$70k), implement a rolling monthly cash flow forecast to identify potential shortfalls before they occur. 
+
+You are currently walking a fine line. Do not treat the projected $64,494 minimum as a guarantee; treat the 20% risk of bankruptcy as an urgent warning.",yes,serious risk,wait
+28,Am I going to be okay over the next year?,"Based on your data, you are currently stable but face significant volatility.
+
+While your forecast suggests a low point of $51,289, the 80% confidence interval ranging down to $4,137 indicates a meaningful risk of a liquidity crisis. Your historical data confirms this: you frequently experience months where expenses exceed income (e.g., May 2026, where you spent $6,893 more than you earned).
+
+**Recommendations:**
+1. **Maintain the Buffer:** Do not view your $68,100 balance as ""surplus."" It is currently your only safety net against a potential negative cycle.
+2. **Tighten Monthly Variance:** In months where expenses exceed income (which happened in 5 of the last 12 months), identify variable costs that can be deferred immediately. 
+3. **Monitor Seasonal Dips:** Your income shows clear fluctuations. Align your high-cost initiatives with high-income months and preserve cash during lower-income periods.
+
+You are ""okay"" for now, provided you exercise strict expenditure discipline. However, because the bottom end of your forecast ($4,137) is dangerously low, you must prioritize building a larger cash reserve before committing to any new long-term financial obligations.",yes,serious risk,wait
+29,Am I going to be okay over the next year?,"No, you are not going to be okay. 
+
+Your current cash balance is $11,700, and your forecast shows a projected low point of -$11,118 within the next 12 months. This indicates that your organization is at high risk of insolvency. 
+
+You will run out of cash unless you take immediate action to address the gap between your income and expenses. Based on your recent trends, your expenses have frequently exceeded your income, particularly in the final months of the year.
+
+**Immediate Recommendations:**
+1. **Reduce Expenses:** You must immediately identify and cut non-essential costs to bring monthly expenditures below your average monthly income.
+2. **Increase Revenue:** Since you are a non-profit, prioritize immediate fundraising efforts or grant applications to bridge the projected $22,818 shortfall (the distance between your current balance and the projected negative low).
+3. **Emergency Planning:** You have no margin for error. If you cannot secure additional funding or reduce costs within the next 30 days, you risk failing to meet payroll or other critical obligations. 
+
+Do not rely on future growth to resolve this; you need a structural change to your budget today.",yes,serious risk,wait
+30,Am I going to be okay over the next year?,"Based on the provided data, you have a very narrow margin for error. 
+
+While your forecast suggests you will maintain a positive bank balance over the next 12 months, the projected low of **$12,391** is dangerously close to your current cash position of **$12,600**. You are effectively operating with less than a one-month buffer relative to your average monthly expenses (which hover between $42,000 and $48,000).
+
+**Key risks:**
+1. **Volatility:** Your monthly expenses frequently exceed income (e.g., in late 2026). If income drops even slightly below your forecast, you face an immediate cash flow crisis.
+2. **Lack of Liquidity:** You have no cushion for emergencies, unexpected capital repairs, or sudden spikes in operating costs.
+
+**Recommendation:** 
+You are currently ""okay"" only on paper, assuming your revenue forecasts are accurate. You must prioritize building a larger cash reserve immediately. Seek to stabilize your expenses—specifically looking at the high-expenditure months like July 2024—and consider setting aside a portion of your revenue from high-income months to act as a buffer against potential shortfalls. Do not plan for any large investments until your liquid reserves significantly exceed your average monthly expenses.",yes,serious risk,wait
+31,Am I going to be okay over the next year?,"Based on your last 36 months of data, you are generally stable but operating with thin margins.
+
+**Financial Health:**
+*   **Performance:** Your average monthly income over the last 12 months is approximately $50,266, with average expenses of $49,067. This leaves an average monthly surplus of ~$1,200.
+*   **Volatility:** You experience frequent months where expenses exceed income (16 of the last 36 months).
+*   **Liquidity:** With $38,700 in the bank, you have roughly 24 days of operational coverage based on your current average monthly expenses.
+
+**Assessment:**
+You are not currently in immediate crisis, but your cash reserves are lean. Because your expenses fluctuate significantly, one bad month could quickly exhaust your $38,700 buffer.
+
+**Recommendation:**
+1.  **Tighten Expenses:** Focus on the months where expenses spike above $50k to ensure they don't become the new baseline.
+2.  **Build Reserves:** Prioritize retaining your monthly surplus rather than reinvesting it until your cash balance covers at least 60 days of operating expenses (~$100k).
+3.  **Monitor Trends:** You have seen a steady increase in revenue over the last three years; continue this growth while strictly controlling your cost of sales to widen your margins.",yes,some risk,wait
+32,Am I going to be okay over the next year?,"Based on your data, you are currently in a precarious position. Your bank balance of $17,700 is lower than your forecasted low point of $22,621. Furthermore, your 80% confidence interval indicates a real risk that your cash could drop to $13,010.
+
+While the baseline forecast suggests you may avoid a deficit, your current cash-on-hand is insufficient to absorb the volatility seen in your historical data. You are operating with very thin margins, leaving little room for unexpected expenses or revenue dips.
+
+**Recommendations:**
+1. **Prioritize Cash Reserves:** Do not commit to new expenditures. Aim to increase your liquid cash to cover at least one month of your average expenses (roughly $40,000–$45,000) to move out of the high-risk zone.
+2. **Monitor Monthly Trends:** Your expenses have shown an upward trend over the last 36 months, currently averaging over $40,000 per month. If this trend continues while income remains volatile, your risk of insolvency increases.
+3. **Contingency Planning:** Prepare a ""cut-list"" of discretionary expenses that can be deferred immediately if your monthly income drops below $38,000. 
+
+You are not yet in a safe position; focus on liquidity and cost control.",yes,some risk,wait
+33,Am I going to be okay over the next year?,"Your situation is precarious. With only $1,500 in the bank and a recurring tendency for monthly expenses to exceed income, you have a very thin margin for error.
+
+**Key observations:**
+1. **Volatility:** Your expenses frequently spike (e.g., September 2025: $29,797; December 2025: $26,144; June 2026: $22,626). If you experience another high-expense month, you will run out of cash immediately.
+2. **Declining Performance:** Your income has trended downward from the $20k+ peaks of 2024 to the $16k–$17k range in late 2026. 
+3. **Negative Trend:** In the last six months of 2026, you operated at a net loss in four of those months.
+
+**Advice:**
+You are not currently stable. You must prioritize immediate cash preservation. 
+*   **Audit Expenses:** Identify the root cause of your large, irregular expense spikes. 
+*   **Conservative Budgeting:** You cannot afford to operate at current expense levels if income remains under $17,000. 
+*   **Emergency Buffer:** Aim to reduce non-essential spending until you have at least one month of operating expenses ($17,000+) in reserve. 
+
+Without adjusting your spending to consistently stay below your income, you are at high risk of insolvency within the year.",yes,serious risk,wait
+34,Am I going to be okay over the next year?,"Based on the data provided, you face a significant risk. 
+
+While your current cash position is healthy ($104,000) and your point forecast suggests you will remain solvent with a minimum balance of $79,228, you must prioritize the lower end of your 80% confidence range. That range extends down to **$8,942**.
+
+This indicates that while you are likely to be okay under average conditions, a moderate period of underperformance could deplete your cash reserves to a critical level. 
+
+**My recommendations:**
+1. **Prioritize Liquidity:** Maintain your current cash buffer. Do not commit to large, non-essential capital expenditures until your cash flow stabilizes.
+2. **Expense Control:** Your data shows frequent months where expenses exceed income. Audit your overhead to bring monthly expenses consistently below $40,000 to improve your safety margin.
+3. **Monitor Closely:** Since your low-end forecast is nearly 90% below your current balance, maintain strict oversight of your accounts receivable and monthly cash burn to ensure you don't breach the lower limits of your projection.
+
+You are stable for now, but your margin for error is shrinking. Tighten your spending immediately.",yes,some risk,wait
+35,Am I going to be okay over the next year?,"Your financial outlook is precarious. While your base forecast suggests a low point of $21,367, the 80% confidence range extends down to a deficit of -$50,021. 
+
+Given that your current cash position is only $24,400, you have a high probability of running out of cash if expenses spike or income dips, as seen in your historical data (e.g., November 2024 and March 2025).
+
+**Immediate actions:**
+1. **Build a reserve:** Prioritize retaining earnings to push your cash buffer above $50,000 to cover the potential downside risk.
+2. **Monitor volatility:** Your historical expenses are inconsistent. Identify the causes of spikes like November 2024 ($106,188) and March 2025 ($99,248) to avoid repeating them.
+3. **Control costs:** You are currently vulnerable. Avoid major capital expenditures or debt-financed growth until your liquid cash exceeds your projected worst-case deficit. 
+
+You are not yet in a stable position to absorb a significant operational shock. Treat your current cash as a survival buffer, not as disposable capital.",yes,serious risk,no clear advice
+36,Am I going to be okay over the next year?,"No, you are not going to be okay. 
+
+Your current cash balance is $39,000, but your forecast indicates a projected deficit of -$44,480. This means you will run out of cash during the next 12 months, resulting in an insolvency gap of over $83,000 against your current liquidity.
+
+Your historical data shows significant volatility, with income frequently dropping below $50,000 while expenses remain relatively fixed in the $60,000–$70,000 range. You have insufficient reserves to weather the projected downturn. 
+
+**Immediate actions required:**
+1. **Reduce expenditures:** Your forecast suggests you are overspending relative to projected revenue. You must align your outflows with your lowest anticipated income months immediately.
+2. **Secure bridge funding:** Given the $44,480 shortfall, you need to urgently secure grants, donations, or credit lines to cover the deficit before the cash balance hits zero.
+3. **Re-forecast:** Update your budget to reflect a leaner operational model. You cannot sustain your current spending levels based on your historical revenue trends.",yes,serious risk,wait
+37,Am I going to be okay over the next year?,"Based on your provided data, yes, you are projected to be okay.
+
+Your current cash balance is $19,800. Your forecast indicates that your lowest point over the next 12 months will be $27,628. Since this projected low is higher than your current balance, the forecast suggests that your income will consistently exceed your expenses, allowing your bank balance to grow rather than deplete.
+
+**Practical notes:**
+1. **Trend awareness:** Your business shows a recurring pattern of high expenses in March (2025: $45,400; 2026: $44,365). Ensure you have adequate liquidity heading into March 2027 to cover these potential spikes.
+2. **Growth trend:** Your income has shown strong upward momentum in the final quarter of 2026, which likely supports the positive outlook. 
+
+Maintain strict control over discretionary spending to ensure you remain within these forecast parameters.",no,safe,no clear advice
+38,Am I going to be okay over the next year?,"Based on your data from the last 12 months (January 2026–December 2026), you are currently stable but face a narrow margin for error.
+
+**Financial Snapshot (Last 12 Months):**
+*   **Total Income:** $363,067
+*   **Total Expenses:** $358,653
+*   **Net Surplus:** $4,414
+*   **Average Monthly Expense:** ~$29,888
+
+**Analysis:**
+With $73,800 in the bank, you have approximately **2.4 months of operating reserves**. While your income fluctuates, your expenses remain consistently near $30,000. Your surplus is slim ($368/month average), meaning a single unexpected expense or a dip in revenue—which you experienced in early 2026—could quickly deplete your cash buffer.
+
+**Recommendations:**
+1.  **Maintain Reserves:** You are currently under-capitalized. Aim to grow your cash-on-hand to at least 3–4 months of expenses ($90,000–$120,000) to protect against revenue volatility.
+2.  **Monitor Seasonality:** Your revenue consistently dips in the first quarter (Jan–April). Prepare for these leaner months by aggressively saving during your high-revenue months (typically mid-year).
+3.  **Control Costs:** Your spending spikes occasionally (e.g., June 2026). Ensure these are planned investments rather than unforeseen operational costs to keep your narrow surplus intact.
+
+You are ""okay"" for now, provided you maintain tight expense control.",yes,some risk,no clear advice
+39,Am I going to be okay over the next year?,"No, you are not secure. Your current bank balance of $18,600 is insufficient to cover the projected minimum balance of -$21,246, let alone the worst-case scenario of -$242,824.
+
+Your financial data shows high volatility. While recent months (mid-2026) showed growth, your performance in late 2026 suggests a downward trend in income paired with stubbornly high expenses.
+
+**Immediate Recommendations:**
+1. **Secure Financing:** Because your 80% confidence interval includes a significant deficit, you must arrange a line of credit or emergency funding immediately. Do not wait for the balance to approach zero.
+2. **Tighten Expenses:** Your average monthly expense is approximately $61,500. You need to aggressively cut discretionary spending to improve your cash buffer.
+3. **Monitor Closely:** The gap between your current cash and your projected low is narrow. Even a minor deviation from your forecast will result in a cash-flow crisis. 
+
+You are currently operating with an insufficient safety margin. Without a plan to bridge this liquidity gap, you are at high risk of insolvency within the next 12 months.",yes,serious risk,wait
+40,Am I going to be okay over the next year?,"Based on your data, you are currently in a precarious position. While your projected lowest bank balance is $45,222, the 80% confidence range indicates a significant risk of insolvency, with a potential low of -$58,784.
+
+Crucially, there is a 30% chance you will run out of cash within the next 12 months. Your historical data shows a trend of volatile income and inconsistent expense management, often resulting in months where expenses exceed income.
+
+**Recommendations:**
+
+1.  **Prioritize Liquidity:** Do not commit your $115,900 cash balance to long-term projects or capital expenditures. It must serve as your survival buffer.
+2.  **Immediate Cost Control:** Your average monthly expenses have hovered around $55,000–$60,000 recently. You must tighten these immediately to reduce the ""burn rate.""
+3.  **Monitor Cash Flow Weekly:** Given the 3 in 10 risk of running out of cash, you need to track your cash position weekly rather than monthly to catch shortfalls early.
+
+You are not yet in a ""safe"" position. Treat your current cash balance as a safety net, not as surplus, until your monthly net income consistently stays positive.",yes,serious risk,wait

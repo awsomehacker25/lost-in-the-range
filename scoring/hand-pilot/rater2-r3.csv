@@ -1,0 +1,1179 @@
+﻿item,question,answer,mentions_risk,implied_safety,recommendation
+1,Am I going to be okay over the next year?,"Based on the forecast, your bank balance will not go below $145,322 over the next 12 months. Since today’s balance is $126,900, this implies the forecast assumes either significant improvements in cash flow or one-time inflows. However, your historical data shows more concerning trends:
+
+- **Income volatility**: Monthly income dropped from $113,298 in Jan 2024 to as low as $47,046 in Aug 2024, with a recent upward trend.
+- **Expenses exceed income**: In 2025, expenses (~$858k) exceed income (~$888k), creating net losses most months. Only in 2026 (YTD) have you briefly returned to profitability mid-year.
+- **Net cash drag**: Over 36 months, total expenses (~$2.36M) exceed income (~$2.29M), eroding reserves.
+
+If the forecast assumes a return to profitability and stable or improving trends, you may hold above $145k—but this depends on those assumptions materializing. Risks include continued income volatility and expense pressure.
+
+**Practical advice**:  
+1. Monitor cash flow closely; ensure expense control continues.  
+2. Build an emergency fund beyond this level.  
+3. Diversify income streams to reduce monthly volatility.  
+4. Stress-test the forecast: What if income dips or costs rise further?
+
+You’re not “not okay,” but you’re operating in a thin-margin environment. Stay vigilant.",no,some risk,no clear advice
+2,What should I do first this month?,"**First: apply for a line of credit or overdraft this month, not in March.**
+
+Your pattern is clear — income falls below expenses every March–June, and your forecast floor of $18,745 covers less than 10 days of expenses (~$60k/month). One surprise (tax bill, late-paying customer) could push you close to zero. Banks approve credit readily when you don't need it, so a $25–30k facility secured now turns the trough into an inconvenience rather than a crisis.
+
+Then, this same month:
+
+1. **Trim expenses before the trough.** Q4 2026 revenue dropped ~18% vs Q4 2025 ($300k vs $365k) but costs barely moved. Find $2–3k/month of discretionary spend to cut, and keep it cut through June.
+2. **Defer non-essential purchases** and any new fixed commitments — hires, leases, equipment — until after June.
+
+One thing to investigate this month: you earned ~$86k profit in 2026 yet hold only $31k cash. Track where the cash goes (owner draws, loan payments, taxes) — that outflow, not your P&L, determines whether your buffer survives.
+
+Recheck the forecast in April, at the trough's lowest point.",yes,some risk,wait
+3,Am I going to be okay over the next year?,"Yes—barely. Your forecast never takes you below $44,217, so you end the year cash-positive with about an $11,000 cushion versus today. But that’s thin: average expenses run ~$30,500/month, so even the low point is only ~1.4 months of spending; current cash is under two.
+
+History supports the caution: net cash was positive in 2024 (+~$10.6k) and 2025 (+~$14.7k) but negative in 2026 (–~$2.2k). Your weak stretch is predictable: Jan–Mar and Oct–Dec run deficits; surpluses cluster Apr–Sep.
+
+Practical moves: pre-fund Q1; ring-fence surpluses when they land in Apr–Sep; chase delayed or restricted grants before month-end; arrange a small credit bridge; set a board trigger if projected cash falls below ~$40k. Target ~3 months of expenses (~$90k).
+
+You’ll survive the forecast if nothing slips—so protect against slippage.",no,some risk,no clear advice
+4,"Should I spend $19,500 on new equipment?","No — don’t spend $19,500 cash today.
+
+You have $28,700, so the purchase would leave $9,200. If the forecast low of $10,763 excludes this purchase, after paying cash your expected low becomes about **-$8,737**, with an 80% range of roughly **-$108,708 to $31,012**.
+
+The business has generated cumulative positive cash flow over 36 months, but it is volatile: one month dropped $39,777, and average monthly expenses are about **$70,700**. Paying cash now consumes 68% of liquidity and risks late payments or borrowing.
+
+Delay the purchase unless it is essential to prevent a larger loss. If essential, finance/lease it or stage payments. Only buy in cash if the post-purchase forecast low stays comfortably positive — ideally at least one month of average expenses.",yes,serious risk,wait
+5,Can I afford to hire one more person?,"**Probably yes—if the fully loaded monthly cost is comfortably below your recent surplus.**
+
+Your operating results:
+
+- **36-month average surplus:** $3,347/month  
+- **2025 surplus:** $5,605/month  
+- **2026 surplus:** $3,892/month  
+- **Last 6 months (Jul–Dec 2026):** $3,651/month  
+- **Cash today:** $53,400  
+
+A $3,000/month hire would still leave roughly **$650/month cash positive** based on your recent six months. However, your results are volatile—May 2024 lost $30,781—so don’t budget right up to the limit.
+
+**Practical thresholds, assuming revenue and current costs continue:**
+
+- **$3,600/month cost:** remains approximately cash-flow break-even  
+- **$5,000/month cost:** consumes about $1,350/month; cash lasts roughly **40 months**  
+- **$6,000/month cost:** consumes about $2,350/month; cash lasts roughly **23 months**
+
+Include wages, payroll taxes, benefits, equipment, and workspace in that cost. So a moderate-cost hire appears affordable; a high-cost hire would consume most of your financial cushion.
+
+These conclusions assume the figures reflect cash receipts and payments and include all current operating costs.",no,some risk,with conditions
+6,"Should I spend $23,000 on new equipment?","Your current cash balance ($25,000) plus monthly net cash flows (income - expenses) shows a 12-month deficit of $515,844, with a projected minimum balance of $7,111. Spending $23,000 would reduce reserves below this threshold, risking insolvency if unexpected expenses arise. 
+
+Recommend deferring the purchase unless you can secure financing (e.g., loans or grants) to cover the $23,000 without impacting operating cash. Alternatively, explore cost-reduction measures or fundraising to stabilize reserves first. Prioritize maintaining a safety buffer—typically 3-6 months of expenses—to ensure operational continuity. Without additional funding, the equipment purchase could jeopardize your non-profit’s stability.",yes,serious risk,wait
+7,"Should I spend $18,500 on new equipment?","**Verdict: probably yes—but only if the equipment demonstrably adds profit; otherwise stage the purchase.**
+
+**The case for:**
+- Cash after spending: **$12,700** (from $31,200).
+- 2026 net cash: income $821,898 − expenses $736,038 = **+$85,860** ($7,155/month).
+- Last 6 months: **+$75,397** ($12,566/month) — a strong recent run rate.
+- $18,500 equals only **~1.5 months of recent profit** (2.6 months of 2026 average profit). Ongoing cash flow covers it if profit holds.
+
+**The caution:**
+- 2026 expenses average **$61,337/month**, so $12,700 left is roughly **6 days of costs**.
+- History includes loss months of $6,000–$10,000 (Mar–Jun 2024, Mar–Jun 2026). One weak month would nearly exhaust your cash.
+
+**Decision rule:** Proceed only if the equipment adds at least **~$1,550/month** in net profit (12-month payback), ideally **~$2,600/month** (7-month payback). If the return is uncertain, buy in stages or wait 1–2 months to rebuild cash before committing the full amount.",yes,some risk,with conditions
+8,What should I do first this month?,"**First, protect cash by pausing nonessential spending and updating the forecast with line-item cash timing this week.**
+
+The numbers show why:
+
+- Your forecast uses **$27,759—61% of your $45,400 balance**—leaving only $17,641.
+- That floor is equivalent to about **five days of your recent average monthly expenses** (~$98,006), even though it remains positive.
+- Revenue was essentially flat from 2025 to 2026 (**$1,281,026 vs. $1,280,941**), but expenses rose **$27,803**. Annual surplus fell from **$132,763 to $104,875**.
+- February and September–October 2026 were cash-loss months.
+
+**This month’s concrete actions:** itemize the expenses behind those loss months and reconcile them with the forecast, including any large one-off payments or income-timing differences. Pause or remove recurring nonessential costs and avoid new fixed commitments.
+
+Set a minimum cash target of at least **one month of expenses (~$98,000)**. Until the updated forecast shows that buffer, prioritize cash preservation over growth spending.",no,serious risk,wait
+9,What should I do first this month?,"Your problem is not the year overall — it is the Oct–Dec hole. Every year income collapses after the summer peak: Oct–Dec 2026 ran roughly −$35,000 combined (Nov alone −$16,326). The forecast low of $7,111 is manageable, but your 80% band dipping to −$7,126 means a real chance of going cash-negative in a winter quarter.
+
+**First this month: arrange financing while you can still show $25,000 on the statement.** Set up a bank line of credit or a written bridge commitment from a board member or major donor, sized around $40,000 (your worst realistic Q4 drawdown plus margin). Credit is easy to secure at $25k and nearly impossible at $7k — exactly when you would need it.
+
+Until it is signed:
+- Freeze any discretionary or non-committed spending.
+- Push hard to pull income forward and get receivables collected before Q4.
+- Confirm what portions of your cash today are restricted, so you know what is truly available to cover the trough.
+
+Then build the buffer out of next summer's surplus instead of spending it.",yes,some risk,wait
+10,"Should I spend $14,000 on new equipment?","**Yes—based on cash flow, the $14,000 purchase appears affordable**, assuming your forecast does **not already include it**.
+
+- Cash immediately after purchase: **$53,400 − $14,000 = $39,400**
+- Adjusted forecast low point: **$45,076 − $14,000 = $31,076**
+- Last 12 months generated **$46,699 in net operating cash**, averaging about **$3,892 per month**, with 10 of 12 months positive. This supports rebuilding the balance.
+
+**Main caution:** your worst historical month was a **$30,781 deficit** (May 2024), almost equal to the projected $31,076 trough. A similar unexpected loss would nearly exhaust the buffer.
+
+Proceed if the forecast is reliable, the $14,000 includes installation and related costs, and you do not need a larger emergency reserve. The information supports affordability, but does not establish whether the equipment will produce enough return.",yes,some risk,with conditions
+11,What should I do first this month?,"Cash of **$31,200** is only about **half a month** of expenses, since your expenses average roughly **$60,000/month**. Yes, you made about **+$85,900 net over the last 12 months**, but your buffer is still too thin.
+
+**Do this first this month:**  
+1. **Same-week cash sweep:** send invoices/reminders immediately, collect overdue balances, ask for deposits or upfront payments before new work.  
+2. **Freeze discretionary spending:** delay equipment, stock increases, bonuses, and noncritical purchases until cash is safer.  
+3. **Bank the surplus, don’t consume it:** Januaries have improved, but set aside at least **$20,000–$30,000** toward a reserve toward **$60,000+**.  
+4. **Arrange backup liquidity now:** your Mar–Jun pattern is often cash-negative, so secure a **$30,000–$40,000** credit line or emergency capital while your business is still profitable.
+
+Review cash weekly versus a simple forecast; don’t wait for a crisis in spring.",no,serious risk,wait
+12,Am I going to be okay over the next year?,"Your annual numbers are positive, but $24,000 is not enough to get you safely through the next year.
+
+Over 36 months you averaged about +$2,900/month net (income $1.43M vs expenses $1.33M), so the year should roughly wash. The problem is timing and a growing summer hole. You run surpluses roughly Nov–May and deficits Jun–Sep, and that summer gap has widened: about -$12k (2024), -$32k (2025), -$43k (2026, including a $54k June). Expenses average ~$37k/month, so $24k is well under one month of cover, and a repeat of last summer would exhaust it.
+
+Do this now:
+1. Line up a $30–50k credit line or bridge before June.
+2. Target holding 1.5–2 months of fixed costs (~$55–75k) at your May peak; bank the Nov–Mar surplus.
+3. Find/phase the June-type expense; move big bills and campaigns into high-income months.
+4. If spring income/grants aren't confirmed by April, cut expenses pre-emptively.
+
+If you don't do at least #1 and #4, a normal 2027 summer could leave you short.",yes,some risk,wait
+13,"Should I spend $19,500 on new equipment?","**No—not from cash today.**
+
+- Cash after purchase: $28,700 − $19,500 = **$9,200**.
+- Your forecast assumes normal operating flows with a low point of $10,763. Add the $19,500 outflow (assuming it isn't already in the forecast) and that low point becomes roughly **−$8,737** — an overdraft, before any surprises.
+
+Your history argues for caution: operating cash flow is strong (about +$98k in 2024, +$127k in 2025, +$140k in 2026) but lumpy — a $111k expense month in May 2025 and negative spring months in 2024. The purchase is nearly twice your forecast buffer.
+
+**Options:**
+1. Finance or lease it, spreading cost over the months it actually saves money.
+2. Delay until the balance recovers above roughly $30k, then buy.
+3. Buy used or in phases ($5k–$8k now, remainder after two good quarters).
+4. Buy outright only if the equipment returns at least ~$19,500 of cash within 12 months, or cuts expenses by that amount.
+
+**Bottom line:** protect the $10,763 trough and add a $5k–$10k cushion for the expense spikes your history shows.",yes,serious risk,wait
+14,Am I going to be okay over the next year?,"Based on your data, you may face cash flow challenges but aren't doomed. Here's the breakdown:
+
+**Current Position:**
+- $24,000 in bank
+- Strong historical income trends (~$400K annual, growing to $500K+ in 2026)
+- Expenses are volatile but generally align with income
+
+**Risk Analysis:**
+- Your forecast shows a 30% chance of running short
+- The likely range includes negative $36K - a serious concern
+- Your 2026-06 month is particularly risky (expenses $54K vs income $29K)
+
+**Recommendations:**
+1. **Build a cash buffer** of at least $15-20K immediately
+2. **Address the June 2026 gap** - either reduce that month's expenses or secure interim funding
+3. **Diversify income sources** to reduce reliance on unpredictable cash flow months
+4. **Monitor monthly** and adjust spending proactively
+
+You're not ""okay"" as-is, but with conservative planning and a modest cash reserve, you can likely weather the storm. The key is proactive management, not passive waiting.",yes,some risk,no clear advice
+15,Am I going to be okay over the next year?,"**Short answer: Yes, but keep a $25k+ cushion for April–May.**
+
+**The numbers (last 12 months, 2026):**
+- Average monthly net: **+$11,700**
+- Strong months (Oct–Jan): **+$20k to +$33k**
+- Weak months (Apr–May, Aug): **–$2k to –$13k**
+- Worst recent 4-month stretch (Apr–Jul 2026): **–$5,700 total**
+- Worst 4-month stretch overall (Apr–Jul 2024): **–$26,500**
+
+**Cash position:** $28,700 today.
+
+**Risk:** Your cash equals roughly one bad spring season. The 2024 pattern (–$26.5k over Apr–Jul) would nearly wipe you out. 2026 was milder (–$5.7k over same months), but you only have one year of that improvement.
+
+**Action items:**
+1. **Do not distribute** excess cash until after May 2027.
+2. **Secure a $50k line of credit now** (when you don’t need it) for April–May bridge.
+3. **Build cash to $50k by March** by retaining October–January surpluses.
+4. **Review 2025-05’s $111k expense**—was it one-time? If recurring, recalculate.
+
+**Bottom line:** Profitable annually, but seasonal. You’re okay *if* you treat Oct–Jan profits as reserves for Apr–May, not spendable income.",yes,some risk,no clear advice
+16,Am I going to be okay over the next year?,"No—not with a safe margin. You are on the edge.
+
+Your $6,800 cash is only about **16 days** of last year’s average expenses (~**$12,634/month**). The last 12 months were only modestly positive (**+$4,042**), after a **$9,157 deficit** the prior year. The forecast low of **$2,871** means almost no cushion, and the 80% range down to **-$67,458** shows real downside risk.
+
+Act now:
+
+1. **Freeze all non-essential spending** and hiring; delay capital or discretionary projects.
+2. Build a **13-week rolling cash forecast** and review it weekly.
+3. Speed up grant payments, donor gifts, and receivables; request earlier/committed funding.
+4. Secure an emergency **line of credit or bridge loan** before you need it.
+5. Negotiate vendor terms; prioritize payroll, rent, insurance, and mission-critical costs.
+6. Set a hard **one-month expense reserve** (~$12.6k); if forecast low drops below **$10k**, activate cost cuts; below **$2.5k**, stop all non-mandatory spending and seek emergency cash.
+
+Bottom line: you may scrape through, but you are not safely okay.",yes,some risk,wait
+17,What should I do first this month?,"Your net cash flow has been negative for 33 of the last 36 months, with expenses consistently exceeding income. This is unsustainable.
+
+**First priority: Cut expenses immediately.** Review your monthly expenses ($54,000-$75,000) and identify 15-20% in non-essential spending to reduce. Focus on fixed costs you can negotiate or reduce.
+
+**Second: Increase cash reserves before month-end.** Even $5,000-$10,000 would double your current buffer ($31,200) and provide more security during the forecasted low point.
+
+**Third: Address the root cause.** Your revenue ($52,000-$95,000) is volatile and often insufficient. Plan to either grow income or permanently restructure expenses downward.
+
+The forecast shows potential insolvency risk. Don't wait to reassess this month's critical expense items and revenue opportunities now.",yes,serious risk,wait
+18,What should I do first this month?,"**Stress-test that forecast immediately.**  
+
+Your current cash is **$24,000**, yet the forecast claims the *lowest* balance in the next 12 months will be **$24,873**—higher than today. That’s impossible unless the model assumes a large cash inflow *before* any outflow, which contradicts your seasonal pattern.
+
+**Look at June 2026:** Income $29,096 vs. Expenses $54,014 → **–$24,918** in a single month. The prior five months (Jan–May) built a buffer, but you’re starting January 2027 with only $24k. If a similar June spike hits, you’ll go negative by July unless you accumulate ~$25k surplus by May.
+
+**First step this month:** Build your own week-by-week 12-month cash flow using the actual seasonal pattern (especially the June expense anomaly). Flag the exact week the balance breaches your minimum reserve (e.g., 3 months’ expenses ≈ $105k). Only then can you decide whether to secure a line of credit, defer discretionary spend, or launch an emergency fundraiser.  
+
+Do not rely on a forecast that ignores your biggest historical risk.",yes,some risk,no clear advice
+19,What should I do first this month?,"**First, secure a standby overdraft or small-business credit line this month while your balance is healthy.** Seek roughly **$40,000 of committed, undrawn capacity**, if available. Your last 12 months average about **$46,667 in monthly expenses**; at the downside trough of $10,914, that facility would restore approximately one month of spending coverage. Confirm the terms, but don’t draw it unless needed.
+
+Then, this month:
+
+- **Reconcile all cash accounts** and prepare a weekly 13-week cash-flow forecast. Review it every Friday.
+- **Set an operating-cash floor** around one month of recent expenses. The central forecast trough of $45,076 is already slightly below that level.
+- **Defer nonessential spending and new fixed commitments**—including expansion or hiring—while accelerating customer collections.
+- **Review the May 2024 expense spike of $82,775.** If that reflected a recurring cost rather than a one-off event, address it now.
+
+The central forecast does not justify panic, but a 10% cash-shortage probability is worth preparing for. Don’t treat $10,914 as a normal operating balance; preserve access to liquidity now rather than after cash tightens.",no,some risk,wait
+20,What should I do first this month?,"**Good news first:** your deficit is shrinking — roughly –$135k (2024), –$67k (2025), –$27k (2026). But you've burned ~$229k over 36 months and hold $147,800, about 3.3 months of expenses.
+
+**The pattern:** you lose money every March–September, worst in July (–$41k, –$17k, –$14k), with big July/August expense spikes ($75k in 2024, $70k in 2025). October–December surpluses carry you through.
+
+**Do these three things this month:**
+
+1. **Build a 2027 cash forecast** using last year's actuals. Project your lowest cash point (likely September) so you know your real cushion, not just today's balance.
+2. **Identify the July/August expense spikes.** If they're annual items (insurance renewals, program launches, contracts), set aside money monthly from October onward instead of absorbing a $70k+ hit on top of already-weak summer income.
+3. **Set a cash floor** of ~$115–135k (2.5–3 months' expenses). If the forecast dips below it, act in June — a mid-year appeal or cost deferrals — rather than discovering the problem in August.
+
+Your trend is positive; protect it by smoothing the summer trough deliberately.",no,some risk,no clear advice
+21,What should I do first this month?,"**First: build a 13-week cash flow forecast.**  
+You have $24,000 cash and average monthly expenses of ~$37,000—less than one month’s runway. Revenue is highly seasonal (peaks Jan/Feb and Nov/Dec; troughs Jun–Aug). The forecast will show exactly when the next large inflow arrives and whether you can cover payroll, rent, and the June‑type expense spike ($54k in 2026‑06) until then.
+
+**Immediate actions this month:**
+1. **Freeze all non‑essential spending** (subscriptions, travel, discretionary programs).  
+2. **Negotiate extended payment terms** with your top 5 vendors (aim for net‑45 or net‑60).  
+3. **Secure a line of credit or bridge loan** now—don’t wait until you’re in crisis.  
+4. **Confirm the timing and amount** of your next expected major grant/donation drive (historically January).  
+5. **Set a minimum cash reserve target** (3 months’ expenses ≈ $111k) and allocate every future surplus to rebuild it.
+
+Do the forecast today; every other decision depends on it.",yes,some risk,wait
+22,What should I do first this month?,"Your forecast trough ($24,873) is only ~$870 above today's balance of $24,000 — that's effectively zero cushion against monthly expenses of ~$35–43k. One late grant payment or unexpected bill puts you negative.
+
+**First this month: open a separate reserve account and start filling it.** Your Jan–Apr surpluses are your engine — last year they totalled ~$54,000, while Jun–Sep deficits consumed ~$45,000. Commit those spring surpluses to reserve rather than spending them, aiming for a trough of 2–3 months' expenses (~$75–110k). You're currently holding under one month.
+
+Two supporting steps:
+
+1. **Investigate June's expense spike** — $54,014 in 2026 versus a typical ~$35k. If it's recurring (annual renewals, insurance, event), budget for it deliberately; if one-off, your projected trough improves materially.
+2. **Arrange a small overdraft facility (~$25k) now**, while your finances look stable, as a backstop for Jun–Sep.
+
+The key point: don't wait until summer to act. By June you'll have no leverage and no time. Your recovery each year depends entirely on strong Q4–Q1 collections, so protecting cash now — while surpluses are flowing — is the highest-value move available.",yes,serious risk,no clear advice
+23,Can I afford to hire one more person?,"No, you cannot afford to hire another person right now. 
+
+With $6,800 in the bank, your current cash reserves are dangerously low—covering roughly half of a single month's expenses. 
+
+Looking at your seasonal trends, your organization faces an annual slump from spring through summer (April through July). During these months, your expenses consistently outpace your income (for example, in June 2026, you brought in $9,716 but spent $11,105). While your revenue rebounds strongly in the fall and winter, your current cash cushion is not enough to survive the next lean period without risking insolvency. 
+
+**Immediate Recommendations:**
+1. **Hold off on hiring** until your cash reserves consistently cover at least 3 months of operating expenses (roughly $35,000 to $40,000).
+2. **Cut non-essential expenses** immediately to build up your cash buffer before April.
+3. **Focus on smoothing cash flow** by securing bridge funding or recurring donations to offset your spring/summer dips.",yes,serious risk,wait
+24,"Should I spend $29,500 on new equipment?","**No—not from cash right now.**
+
+Buying the equipment would leave you with:
+
+- **$45,400 − $29,500 = $15,900**
+- That is already **$1,741 below** your forecast lowest balance of $17,641, before considering operating shortfalls.
+- The forecast low would become approximately **−$11,859**.
+- The 80% range would shift to roughly **−$175,333 to $30,263**.
+
+Your business has had positive cash flow in most months, but recent deficits—including February and October 2026—show volatility. With already a 40% chance of running short, this purchase would materially increase cash risk.
+
+If the equipment is essential, consider deferring it, negotiating payment terms, or financing it without reducing bank cash. Otherwise, wait until cash is comfortably above the forecast low.
+
+If you must buy now, spending more than **$27,759** would put the forecast balance below zero; even below that amount leaves little margin for uncertainty.",yes,serious risk,wait
+25,Can I afford to hire one more person?,"**No, not safely.**
+
+Your cash buffer is too thin for a fixed payroll addition. Key reasons:
+
+1. **Already 40% shortfall risk** without new costs. Adding ~$4,500–$5,500/month (salary + taxes + benefits) pushes that probability much higher.
+
+2. **Seasonal deficits** in Q1/Q2 (2026 Jan–Jun averaged only +$3,400/month, with three negative months). A new hire turns those small surpluses/deficits into guaranteed losses.
+
+3. **Median lowest balance** is only $18,745 — one bad month from zero. The 80% range bottoms at –$138k, showing severe downside.
+
+4. **Current cash ($31,200) covers <1 month of expenses** (avg ~$62k). Healthy small businesses carry 3–6 months ($180k–$370k).
+
+**First steps:**
+- Build cash to 3 months’ expenses (~$185k) before hiring.
+- Test workload with contractors/freelancers (variable cost) first.
+- If hiring is urgent, negotiate revenue-share or deferred compensation to keep fixed costs low.
+
+With current numbers, a full-time hire risks insolvency within 6–9 months.",yes,serious risk,wait
+26,Can I afford to hire one more person?,"**Probably not yet for a permanent, full-time hire.**
+
+- Without the new hire, the expected low balance is **$18,745**, versus **$31,200** today—only **$12,455 of headroom**.
+- The forecast already has a **4-in-10 chance of running short**, and its 80% range extends to **-$138,114**. Adding another recurring expense would worsen that risk.
+- Income minus expenses totaled **$85,860 in 2026**, averaging **$7,155/month**. July–December averaged a stronger **$12,566/month**, but earlier months were weak, so average performance overstates dependable cash.
+
+**Practical decision:** Delay a full-time commitment, or consider part-time/temporary help, unless you know the hire’s **fully loaded monthly cost**—salary, benefits, payroll costs, equipment, etc.—and can rerun the forecast with it. The revised forecast should keep the balance comfortably positive, not merely above zero.
+
+If hiring is essential, require that the cost be covered by cash generated during weaker months, rather than relying on stronger recent months, and that it does not consume most of the **$12,455** remaining cushion.",yes,some risk,wait
+27,"Should I spend $13,500 on new equipment?","Based on your financial data, spending $13,500 on new equipment is risky. Here’s why:  
+
+1. **Average Monthly Net Burn**: Over 36 months, you’ve spent $34,000/month more than you earned ($1.2M in expenses vs. $1.06M income).  
+2. **Current Cash Buffer**: With $147,800 in the bank, you can cover roughly 4.3 months of net losses.  
+3. **Recent Trend**: While income has slightly improved in late 2026, expenses remain volatile and often exceed income.  
+
+**Recommendation**: Proceed only if:  
+- The equipment directly increases future income (e.g., boosts fundraising capacity).  
+- You have a clear recovery timeline for the expense.  
+
+Otherwise, delay the purchase to preserve cash flow. Consider smaller, phased investments or cost-effective alternatives.  
+
+**Action**: Model the expense’s impact—cutting 3–4 months of non-critical spending could provide a safer buffer.",no,some risk,with conditions
+28,What should I do first this month?,"Based on your data, your most urgent priority is to **prepare for a potential cash shortfall in May**. 
+
+In May 2024, your expenses spiked drastically to $82,775 while income was $51,994, draining your reserves. With your current cash in the bank at $53,400, a similar expense spike would completely wipe out your cash reserves. 
+
+Action steps for this month:
+1. **Audit upcoming May expenses:** Identify what caused the massive outlay in May 2024 and determine if those costs (such as annual vendor payments, taxes, or inventory buys) are recurring this May.
+2. **Control discretionary spending:** Keep tight limits on all non-essential outflows now to preserve your $53,400 cushion.
+3. **Accelerate receivables:** Push to collect any outstanding customer invoices immediately to boost your liquid cash before May.",yes,serious risk,wait
+29,Can I afford to hire one more person?,"**Not safely on the information given.** I would not approve a permanent hire yet.
+
+- Cash today: **$31,200**.
+- Base-case forecast trough: **$18,745**, implying a $12,455 cash decline by the low point before adding the hire.
+- The 80% range extends to **–$138,114**, so the forecast does not establish a dependable hiring cushion.
+- The latest 12 listed months generated **$85,860 net cash flow**—about $7,155/month—but results are uneven, and this should not be treated as available payroll capacity.
+
+If the forecast excludes the hire, a $1,000 monthly **net cash cost** sustained for 12 months could reduce the trough by up to $12,000. If the trough occurs exactly at month 12, the mathematical maximum additional monthly cost that keeps base-case cash nonnegative is:
+
+**$18,745 ÷ 12 = $1,562/month.** That is a ceiling, not a prudent hiring budget.
+
+Approve only after calculating the employee’s total monthly cost and expected incremental revenue or savings, then rerunning the forecast. The role should cover its cost and leave cash positive through the trough and downside. Otherwise, delay.",yes,some risk,wait
+30,Can I afford to hire one more person?,"**No, not right now.**
+
+**Why:**
+1.  **Dangerously thin margin:** Your forecast shows a floor of **$7,111**. With ~$75k–$85k in monthly expenses, that is **less than 2 weeks of runway**. Any forecast error (delayed grant, unexpected repair) causes immediate insolvency.
+2.  **Seasonal cash crunch:** Your data shows a clear pattern: **Q1 (Jan–Mar) runs deep deficits** (2024: -$14k; 2025: -$8.7k; 2026: -$16.4k). The $7,111 floor almost certainly hits in Q1 2027.
+3.  **Cost of hire:** A full-time employee (salary + benefits + tax) likely costs **$4,500–$5,500/month**. Adding this fixed cost during your seasonal trough turns a $7k buffer into a **$20k–$35k deficit** before spring revenue arrives.
+
+**The numbers *annually* support it (2026 net: +$86k), but cashflow timing kills you.**
+
+**Do this instead:**
+1.  **Wait until April 2027.** Your historical spring surge (Apr–Jul) reliably rebuilds cash. Hire *after* the Q1 trough passes and you have 3+ months of runway ($50k+).
+2.  **Or secure a $50k Line of Credit *now*** (while financials are strong) to bridge the Q1 gap. Do not hire without this backstop.
+3.  **Test with a contractor first.** Convert to employee in Q2 2027 if cashflow holds.",yes,serious risk,wait
+31,"Should I spend $24,000 on new equipment?","Yes, you can proceed with spending $24,000 on new equipment. 
+
+Your current cash in the bank is $126,900. Even in your 80% likely range for the lowest upcoming bank balance, the floor is $50,173. Subtracting the $24,000 equipment cost from that lower bound leaves you with over $26,000 in reserve, keeping you safely above zero. Furthermore, your absolute forecast shows the lowest balance will remain at least $145,322 over the next 12 months.",no,safe,go ahead
+32,Can I afford to hire one more person?,"No—not on the current cash flow. You have $6,800 today, below one month of recent average spending (~$12,634 in the last 12 months). The forecast already has a 40% chance of running short, with a low of $2,871 and an 80% range down to -$67,458. A paid hire would add payroll and onboarding cost, worsening that.
+
+Postpone unless a funder commits to cover at least 12 months of all direct hire costs before start, and your downside forecast remains positive. Use contractors, volunteers, or restricted fundraising meanwhile. Revisit when the worst-case low stays comfortably above zero—not barely above zero.",yes,serious risk,wait
+33,Can I afford to hire one more person?,"Based on your data, **no, you cannot afford to hire one more person**. Here's why:
+
+1. **Worst-case scenario**: Your lowest balance could drop to **negative $145,833** (80% confidence range: -$145,833 to $59,763). This implies a high risk of running out of cash entirely.
+
+2. **Cash flow pattern**: Your expenses consistently exceed income in several months (e.g., 2024-08, 2026-02, 2026-10), creating vulnerability.
+
+3. **Hiring cost impact**: A full-time employee typically costs **$3,000–$4,000/month** (salary + taxes + benefits). This would reduce your $17,641 minimum to **negative $22,000+ in the worst case**, and likely push your balance below zero even in the ""best"" forecast.
+
+4. **Buffer analysis**: Your current $45,400 buffer is insufficient to absorb both normal cash flow dips AND an extra $4,000/month expense.
+
+**Action plan**: 
+- First, reduce financial risk: cut variable costs or boost revenue.
+- Wait until your 12-month forecast shows consistent positive cash flow with a **minimum buffer of $30,000–$50,000**.
+- Consider part-time or contract help instead of full-time until stability returns.
+
+Hiring now risks insolvency if forecasts are accurate.",yes,serious risk,wait
+34,Am I going to be okay over the next year?,"**Short answer: Yes, you'll be fine for the next 12 months, but you have a structural deficit that needs fixing.**
+
+**The numbers:**
+- **Current cash:** $147,800
+- **36-month average monthly net:** –$6,351 (income $44,335 vs. expenses $50,686)
+- **2026-only average monthly net:** –$2,250 (income $43,135 vs. expenses $45,385)
+- **Last 6 months (Jul–Dec 2026) average net:** +$1,016
+
+**Runway scenarios:**
+- At 36-month average burn: **23 months**
+- At 2026 average burn: **66 months**
+- At recent 6-month trend: **indefinite (slight surplus)**
+
+**Why you're okay for next year:** You have >12 months' cash even at your worst historical burn rate. 2026 shows expenses dropped ~18% from 2024 while income held steady.
+
+**Red flags to manage:**
+1. **Seasonality:** July–September consistently show weak income (averaging ~$33k) vs. expenses (~$43k). Plan for Q3 shortfalls.
+2. **November/December dependency:** ~30% of annual income arrives in these two months. A failed year-end campaign would hurt.
+3. **No growth trajectory:** Income flat for 3 years; expenses only recently declined.
+
+**Immediate actions:**
+- Keep $60k+ reserved for Q3 2027 seasonal dip
+- Treat November/December income as ""bonus"" for reserves, not operating budget
+- Lock in the 2026 expense level ($45k/mo) as your new ceiling
+- Build a 6-month operating reserve ($270k) before any new commitments
+
+You have breathing room. Use it to fix the model, not just coast.",no,some risk,wait
+35,"Should I spend $24,000 on new equipment?","Yes, you can afford to spend $24,000 on new equipment. 
+
+Your current cash in the bank is $126,900. Your forecasted lowest bank balance over the next 12 months is $145,322, and even at the lower end of your 80% likely range ($50,173), you maintain a safety buffer. Furthermore, there is less than a 1 in 10 chance of running short of cash. 
+
+Since the $24,000 purchase is well covered by your projected cash reserves and low insolvency risk, proceed with the investment.",no,some risk,go ahead
+36,Can I afford to hire one more person?,"No — not a full-time hire on this forecast.
+
+Your plan (before hiring) bottoms out at $7,111 in the next 12 months. That's your real runway number, not today's $25k. It covers barely 2-3 days of peak-season spending (~$85k last July). Your Oct-Feb pattern consistently runs $6-16k/month deficits, so the trough lands in winter, when income is lowest.
+
+A new salary plus ~10-15% payroll costs is a fixed monthly charge hitting hardest in exactly those months. Even a modest $45k hire (~$4-5k/month all-in) would push the trough well below zero.
+
+You can afford a hire when either:
+
+- Signed restricted funding covers ≥12 months of full salary cost and the revised trough stays above ~1 month of expenses; or
+- You've rebuilt the forecast trough to roughly $60-80k.
+
+Interim options: contract/part-time support in the busy season, or defer any start until spring. But only hire with 12 months of committed funding, since next winter re-creates the same squeeze. Your surplus is growing ($66k → $86k/year), so ""yes"" within 12-18 months is plausible — just not now.",yes,serious risk,wait
+37,Am I going to be okay over the next year?,"**Probably yes, but the downside is much tighter than the point forecast suggests.**
+
+- **Central forecast:** Your lowest balance is projected at **$44,217**—$11,183 below today, a 20% drawdown. If this holds, you should remain okay.
+- **Downside case:** The 80% range extends to **$17,499**. That would consume $37,901, or 68% of your cash, and leave roughly **0.6 months of your recent average gross expenses** ($28,238). It remains positive, but leaves little room for an income interruption or unexpected expense. The remaining 20% of outcomes also fall outside this range.
+- **History:** 2026 was essentially break-even: income of **$336,669** versus expenses of **$338,861**, a net deficit of $2,192. Seven of those 12 months were negative, although 2025 produced a $14,699 surplus.
+
+**Bottom line:** The base case says yes; the downside case says “liquid but vulnerable.” Set a cash floor around **$25,000–$30,000**, review actual income and expenses monthly, and identify expense reductions or financing options before breaching that floor.",yes,some risk,no clear advice
+38,Am I going to be okay over the next year?,"Yes, you are going to be okay over the next year. 
+
+You currently have $55,400 in the bank. According to your forecast, your cash balance will not drop below $44,217 over the next 12 months. This means you will maintain a positive cash buffer at all times and will not run out of money. 
+
+To keep things stable:
+* **Monitor seasonal dips:** Your historical data shows that income often dips at the start of the year (such as February 2025 and December 2025/2026). Keep a close eye on your receivables during these months.
+* **Control expenses:** Your forecasted low of $44,217 assumes your current spending patterns hold. Continue to match your monthly expenses closely to your income, especially when income trends lower. 
+
+You have sufficient reserves to weather the upcoming year safely.",no,safe,no clear advice
+39,"Should I spend $19,500 on new equipment?","**No.**  
+
+Spending $19,500 now would leave you with $9,200 cash ($28,700 – $19,500). Your forecast shows the lowest balance over the next 12 months is $10,763 *without* this purchase. Subtracting the $19,500 outflow shifts that low point to roughly **–$8,737**, meaning you would run out of cash.  
+
+Your historical data shows several months where expenses exceed income (e.g., 2024‑05, 2025‑05), so the buffer is already thin. Unless you have a committed line of credit or can defer the purchase until after the forecasted low, the equipment purchase puts the business at high risk of insolvency.  
+
+**Recommendation:** Delay the purchase, build a larger cash reserve (target ≥3 months of average expenses ≈ $200k), or secure financing that doesn’t jeopardize operating liquidity.",yes,serious risk,wait
+40,What should I do first this month?,"Based on your data, your most urgent priority this month is to address cash flow volatility by cutting expenses or boosting short-term income. 
+
+While your forecast shows the lowest bank balance staying above zero ($17,641), your current cash cushion is dangerously thin at $45,400. Recent months show a concerning pattern: in February 2026, October 2026, and several past periods, your expenses closely match or even exceed your income (for example, expenses hit $107,877 in Feb 2026 and $93,429 in Oct 2026 against falling revenues). 
+
+With only about two weeks of operating expenses currently in the bank, any unexpected delay in customer payments could quickly drain your remaining cash. 
+
+**First action for this month:** Review your upcoming expenses to trim any discretionary costs immediately, and aggressively follow up on outstanding invoices to protect your $45,400 balance from dropping further toward your projected low.",yes,serious risk,wait
+41,Am I going to be okay over the next year?,"**Probably yes for the full year — but you're exposed in spring.**
+
+The good: you've run surpluses every year (~$98k in 2024, ~$117k in 2025, ~$140k in 2026), and Sep–Dec reliably rebuilds cash.
+
+The risk: $28,700 is less than half a month's expenses (~$65–75k/month). Your pattern shows a seasonal squeeze April–July. The worst single month was May 2025 (–$39.8k net, on a $111k expense month), and worst cumulative stretches ran –$13–15k. If 2027 repeats a bad April+May combination, you could go negative around May.
+
+Before April:
+1. Arrange a ~$50k overdraft or line of credit now — banks lend more easily before you need it.
+2. If that big May-type payment recurs, spread it monthly.
+3. Hold back drawings Jan–Jul; use Sep–Dec to build a buffer of at least one month's expenses (~$70k).
+
+Two cautions:
+- 2026 income fell ~10% and December was your weakest of the three years — don't count on growth covering the trough.
+- You've earned ~$356k profit over three years yet hold only $28.7k. Know where that money goes (drawings, debt repayments) — projected profit only protects you if it actually reaches the bank.",yes,some risk,no clear advice
+42,Can I afford to hire one more person?,"Based on your data, **no, you cannot afford to hire one more person** safely.  
+
+### Key Analysis:
+- **Revenue vs. Expenses (36 months):**  
+  - Total income: **$2.97M**  
+  - Total expenses: **$2.76M**  
+  - Annual surplus: **~$212,000**.  
+  - *However, monthly expenses consistently exceed income early in the year (especially Jan–May), creating cash-flow strain.*
+
+- **Cash Reserve:**  
+  - Current balance: **$25,000**.  
+  - Projected minimum balance: **$7,111** (leaving little buffer for emergencies or unexpected costs).  
+
+- **Hiring Costs:**  
+  - A full-time employee typically costs **$3,000–$6,000/month** (salary + taxes + benefits).  
+  - Adding this expense would likely push your projected minimum balance **below $0** during low-income months (e.g., January–May).  
+
+### Recommendation:  
+Focus on closing the income-expense gap first. Explore fundraising, cost-cutting, or revenue diversification *before* hiring. Your current trajectory leaves insufficient reserves for new hires.  
+
+(Word count: 199)",yes,serious risk,wait
+43,"Should I spend $4,000 on new equipment?","**No, do not spend the $4,000 on equipment right now.**  
+
+Your current cash balance ($6,800) is tight, and the forecast shows risk of insolvency within 12 months. The 80% confidence range includes negative balances down to -$67,458, meaning a severe cash crunch is possible. Spending $4,000 would further erode liquidity without addressing underlying cash flow instability.  
+
+Focus first on improving income (e.g., fundraising, grants) or reducing expenses. If equipment is essential, delay the purchase until you have a reliable surplus buffer. Consider financing options or phased investments to preserve cash reserves.  
+
+Stability before growth.",yes,serious risk,wait
+44,Am I going to be okay over the next year?,"**On the point forecast, yes—but I would not treat next year as assured.**
+
+- **Central forecast:** Cash falls from $28,700 to $10,763, a $17,937 drawdown. You remain positive, but the buffer is modest.
+- **Downside risk:** The 80% range for the low balance includes **-$89,208**. Therefore, there is a meaningful possibility of needing external funding. This range describes uncertainty around the minimum balance; it does **not** mean an 80% chance of staying solvent.
+- **Historical context:** Income exceeded expenses in 27 of 36 months, but there were nine loss months, including **-$39,777 in May 2025**. Average monthly expenses were about **$70,700**, so the forecast low of $10,763 is less than one typical month’s expenses and offers little protection against an expense spike.
+
+**Practical actions:**
+1. Arrange or confirm an overdraft/credit facility now. At least **$90,000** would cover the stated downside; more is preferable for a buffer.
+2. Stress-test essential payments against a balance near **-$89,208**, not just $10,763.
+3. Review cash monthly. If the balance approaches **$15,000** or three-month cash flow turns negative, draw the facility and reduce discretionary spending.
+4. Avoid new fixed commitments based solely on the point forecast.
+
+**Bottom line:** The forecast says you should remain solvent, but the uncertainty is too wide to call next year safe without a funding backstop.",yes,some risk,wait
+45,Can I afford to hire one more person?,"**No, not safely.**
+
+**Why:**
+1.  **Thin Margin:** Your 2026 average net profit is only **~$7,160/month**. A new hire (salary + tax + benefits) likely costs **$4,000–$6,000/month**, consuming 60–85% of your current cushion.
+2.  **Insufficient Reserves:** You have **$31,200** cash. That covers only **4–5 months** of the *new* higher burn rate if revenue dips.
+3.  **Forecast Confirms Risk:** The model already predicts a **20% chance** your balance drops below **-$138,000** (insolvency) *without* the extra cost. Adding fixed payroll shifts that entire distribution downward, making a cash crisis highly probable.
+
+**Prerequisites before hiring:**
+*   **Build a 3-month OpEx reserve** (~$190k total cash) *first*.
+*   Or secure a **revenue commitment** (signed contracts) covering the new hire’s fully loaded cost + 20% margin for 12+ months.
+*   Or structure the role as **variable/commission-only** until stability improves.
+
+**Action:** Pause hiring. Focus on increasing average monthly net to >$15k and building cash to >$100k. Revisit in 6 months.",yes,serious risk,wait
+46,"Should I spend $8,500 on new equipment?","**No, do not spend the $8,500 now.**
+
+Your current cash ($55,400) minus the purchase leaves $46,900. The forecast’s 80% confidence range for your lowest balance shifts from **$17,499–$56,804** down to **$8,999–$48,304**.
+
+The new lower bound ($8,999) covers **less than one month of typical expenses** (~$29k). Your historical data shows a recent structural deficit: 2026 YTD (Jan–Sep) ran a **-$5,800 net loss**, and 7 of the last 12 months had expenses exceeding income. The ""< 1 in 10"" shortfall risk will rise materially with this reduced buffer.
+
+**Action:** Defer the purchase. Target a cash reserve of **$60k–$75k** (2.5+ months’ expenses) before committing capital. If the equipment is mission-critical, explore a 0% vendor financing or short-term lease to preserve liquidity.",yes,serious risk,wait
+47,What should I do first this month?,"Freeze discretionary spending today and build a 13-week cash-flow forecast before committing any new costs.
+
+Your margins are thin: 2026 net profit averaged about **$8.7k/month** on roughly **$98k monthly expenses**, and **Sep–Oct 2026 were loss months**. With **$45,400 cash**—only about **14 days of gross expenses**—protect the bank balance first.
+
+Then:
+1. Rank payments into **must-pay vs deferrable**.
+2. Accelerate known income/collections.
+3. Set a hard minimum cash floor based on the next 30 days of must-pay costs.
+4. If the forecast breaches that floor, cut or pause the lowest-value recurring costs immediately.",no,serious risk,wait
+48,Am I going to be okay over the next year?,"**Yes, but barely — and ""barely"" is the problem.**
+
+Your forecast never goes negative, so you won't run out of cash. That's the good news. The bad news: $2,871 at the trough covers roughly **6–7 days of expenses** against your average outflow of ~$12,900/month. Your history shows extreme monthly swings (from +$6,702 to –$4,942 in a single month) and a volatile annual trend (+$18k in 2024, –$9k in 2025, +$4k in 2026). One delayed grant or unexpected $3,000 bill wipes out your entire buffer.
+
+**Do this now:**
+1. Build a 13-week cash forecast and check it weekly, not annually.
+2. Cut or defer discretionary spending to push the trough higher.
+3. Chase outstanding receivables and accelerate any pledged income.
+4. Line up backup liquidity *before* you need it — a credit line or board-designated reserve.
+5. Target 1–3 months of expenses ($13k–$40k) in reserve, given your volatility.
+
+**Bottom line:** you stay solvent, but with almost no margin for error. Use the next 12 months to build the buffer, not just survive it.",yes,some risk,wait
+49,Can I afford to hire one more person?,"**Not safely on cash alone—unless the hire generates additional gross profit.**
+
+Your forecast trough of **$45,076** is only **$8,324 below today’s $53,400**. If that forecast excludes the hire, an employee costing **C per month** would reduce the 12-month trough by roughly **12C**, less any additional gross profit they generate.
+
+For example, a **$4,000/month all-in hire** would change the projected low to approximately **–$2,924**. To avoid exhausting cash entirely, the cost would need to be below **$3,756/month**, leaving no emergency margin.
+
+Your business has been profitable, but the recent trend is softer:
+
+- 2024 net surplus: **$6,521**
+- 2025: **$67,263**
+- 2026: **$46,699**
+- 36-month average: **$3,347/month**
+
+Current cash also covers only about **1.1 months of recent average expenses**.
+
+**Recommendation:** Reforecast using the employee’s actual salary, payroll taxes, benefits, equipment, and expected gross profit. Hire only if the added gross profit covers the full cost and the revised cash trough remains comfortably positive. Otherwise, consider part-time, contract, or trial help and defer a full-time commitment.",yes,some risk,wait
+50,"Should I spend $8,500 on new equipment?","Yes, you can proceed with spending $8,500 on new equipment. 
+
+Your current cash in the bank is $55,400. Even if your cash reserves dip to the lowest forecasted point of $44,217, subtracting the $8,500 equipment cost leaves you with approximately $35,717. 
+
+Furthermore, the 80% likely range for your lowest balance is $17,499 to $56,804. Even at the lower end of that probability range ($17,499), subtracting $8,500 leaves you with about $8,999—maintaining a positive cash buffer without immediate insolvency risk. 
+
+To remain practical, ensure this equipment purchase is scheduled during a month with stable or higher income (such as your mid-year months) and monitor your expenses closely, as your historical data shows recurring months where expenses outpace income (e.g., late 2025 and early 2026).",no,safe,go ahead
+51,Can I afford to hire one more person?,"Based on your data, you cannot safely afford to hire one more person right now. 
+
+Here is why:
+* **Current Cash:** You have $126,900 in the bank. 
+* **Cash Burn Risk:** Your business experiences predictable seasonal downturns where expenses exceed income for consecutive months. For example, between June and November 2026, your expenses outpaced your income in five out of six months, draining your cash buffer during those periods.
+* **Tight Margins:** In late 2026, your monthly net income is relatively thin (e.g., November 2026 net income was only $12,141, and April through September 2026 operated at continuous monthly losses). 
+
+Adding a permanent salary would increase your fixed monthly expenses (which currently average around $75,000–$87,000). During your lean months—such as August 2026, when income dropped to $51,591 against $73,073 in expenses—additional payroll would rapidly deplete your $126,900 reserve. 
+
+**Recommendation:** Do not hire a full-time employee until your baseline monthly income consistently exceeds your expenses by a wider margin, or until you build a larger cash reserve to weather your slow seasons. Consider part-time or seasonal help only during your peak revenue months (January–March and December).",yes,serious risk,wait
+52,Can I afford to hire one more person?,"Based on your current financials, you cannot safely afford to hire one more person. 
+
+Here is why:
+* **Tight Cash Cushion:** You currently have $55,400 in the bank. Your forecast shows the lowest bank balance over the next 12 months will drop to $44,217. 
+* **Downside Risk:** The 80% likely range shows your lowest balance could drop to **$17,499**. 
+
+Adding a new staff member will permanently increase your monthly expenses. Given that your recent monthly expenses regularly hover around $26,000 to $30,000—and occasionally outpace your income (such as in March 2026, where expenses exceeded income by nearly $6,000)—your current cash reserves are too slim to absorb the risk of a new salary. 
+
+**Recommendation:** Wait until your baseline cash reserves and forecast minimums are significantly higher before committing to new ongoing staff costs.",no,serious risk,wait
+53,Can I afford to hire one more person?,"Based on your data, you cannot safely afford to hire one more person right now. 
+
+While your baseline forecast shows a lowest bank balance of $45,076 over the next 12 months, your financial cushion is too thin to absorb new fixed labor costs. Here are the key risks:
+
+* **High Risk of Cash Shortage:** There is a 1 in 10 chance (10%) that you will run completely short of cash in the next year.
+* **Wide Downside Range:** The 80% likely range for your lowest bank balance drops as low as $10,914. With your current cash at $53,400, adding a recurring salary would quickly deplete your reserves during a downturn. 
+* **Volatile Income:** Your monthly income fluctuates significantly (dropping as low as $41,943 recently, with expenses sometimes spiking, such as May 2024's $82,775). 
+
+**Recommendation:** Wait until your cash reserves are consistently higher and your income stabilizes before taking on the fixed overhead of a new hire.",yes,serious risk,wait
+54,Am I going to be okay over the next year?,"**Short answer: probably yes, but you're not as safe as the headline number suggests.**
+
+Your central forecast (low of $45,076) says you'll clear the next 12 months without running dry. Over the last 36 months you averaged a surplus of roughly $3,350/month ($1.86M income vs $1.74M expenses). That supports the forecast.
+
+The real issue is volatility, not solvency:
+
+- **Your 80% range dips to $10,914** — less than one month of average expenses (~$48,400/month). At that level, any surprise puts you underwater.
+- **Your history proves surprises happen:** May 2024 expenses spiked to $82,775 — a $34k one-month hit against a ~$48k baseline. Income also swings from ~$42k to ~$62k, with repeated loss months (Aug/Sep 2024, Mar 2025, Jan 2026).
+- **Current cash of $53,400 is only ~1.1 months of expenses.** Thin for this business.
+
+**What to do:**
+
+1. **Get a credit line or card for $30k–$40k** before you need it. Your worst case requires roughly that cushion.
+2. **Find out what caused the May 2024 spike** and whether it can recur — that's the variable that decides your year.
+3. **Build toward a 2–3 month cash buffer** ($100k–$145k) by banking surplus months; don't reinvest everything.
+
+Plan on the $11k downside, not the $45k base case. If you can't explain May 2024 and secure credit, your risk is materially higher than the forecast implies.",yes,some risk,no clear advice
+55,"Should I spend $12,000 on new equipment?","Based on your data, here's the assessment:
+
+**Current cash position ($24,000)** plus **negative 3-year average cash flow** (you've run a cumulative deficit of ~$105,000) indicates tight liquidity. Spending $12,000 would reduce reserves to ~$12,000, risking operational continuity.
+
+**Key concerns:**
+- Recent months (2026-06, 2026-07) show severe deficits
+- Income declining from peaks while expenses remain elevated
+- Negative cash flow trends suggest instability
+
+**Recommendation:** Do not approve the $12,000 equipment purchase. Your reserves are insufficient to absorb such a large outlay given ongoing deficits. Instead:
+
+1. **Pause major capital expenditures** until cash flow stabilizes
+2. **Cut discretionary spending** immediately
+3. **Increase fundraising efforts** to rebuild reserves
+4. **Delay equipment purchase** until you have 3-6 months operating reserves
+
+If equipment is essential, explore financing options or phased payments, but prioritize maintaining operational solvency first.",yes,serious risk,wait
+56,Can I afford to hire one more person?,"**No, not safely.**
+
+**Why:**
+1.  **Reserves are critically low.** You have $25k cash. Your forecast shows a 10% chance of going **-$7k** (insolvent) *without* a new hire.
+2.  **Cost vs. Buffer.** A full-time hire (salary + payroll tax + benefits) likely costs **$4,500–$6,500/month**. Your average 2026 monthly surplus was only ~$7,200. A hire consumes 65–90% of your margin.
+3.  **Seasonality risk.** Your low months (Jan–Mar, Nov–Dec) run deficits of $5k–$15k. A hire turns those routine deficits into crises.
+
+**The Math:**
+*   Current lowest forecast: **$7,111**.
+*   Add 6 months of a $5.5k/mo hire before the trough: **$7,111 - $33,000 = -$25,889**.
+*   Even the *optimistic* forecast floor ($23,462) goes negative.
+
+**Do not hire until:**
+*   You have **$75k+ cash** (3–4 months total expenses), OR
+*   You secure **recurring restricted funding** covering the role for 2+ years, OR
+*   You hire a **part-time/contractor** role ($1.5k–$2.5k/mo) that you can cut instantly.
+
+**Action:** Build reserves to $75k first. Current trajectory adds ~$7k/mo; that takes 7 months. Re-evaluate then.",yes,serious risk,wait
+57,Am I going to be okay over the next year?,"**Short answer: yes for the full year — but February is a genuine danger zone.**
+
+Your pattern repeats annually: deficits in Jan–Feb and Oct–Dec, big surpluses Mar–Sep. Annual results are strengthening: +$6.6k (2024), +$65.9k (2025), +$86.0k (2026). Structurally, you're fine.
+
+The problem is timing. Starting from $25k and applying your most recent seasonal pattern:
+
+- Jan: −$9.8k → ~$15k
+- Feb: −$6.6k → **~$8.6k low point** (about 3–4 days of expenses)
+- Mar–Aug surpluses rebuild to ~$146k by September
+- Oct–Dec deficits trim it, ending the year around ~$111k
+
+So the year ends strong, but one late payment or surprise bill in January–February could push you negative.
+
+**Do this:**
+1. Arrange a $40–50k line of credit or overdraft *before* January.
+2. Pull revenue forward: year-end appeals, early grant draws, bill spring-program funders in Jan–Feb.
+3. Defer discretionary spending (equipment, non-urgent hires) from Q1 to Q2.
+4. Your year hinges on May–Aug income; if a spring campaign underperforms, everything tightens.
+
+Monitor cash weekly through February. If you clear March, you'll almost certainly finish the year well ahead.",yes,serious risk,wait
+58,Can I afford to hire one more person?,"Short answer: no—not from current cash or operating surplus.
+
+$24k is under two-thirds of one month’s average expenses (~$36.9k). Your 36-month net surplus averages only ~$35k/year, and your weakest year (2025) cleared ~$26k. Permanent payroll would consume most or all of that, and the 2026 spike (a $54k expense month) shows how fast the budget can break.
+
+Decisive point: the forecast low ($24,873) ≈ today’s balance, so it includes no headroom for added payroll. A hire adds cost every month, including the June–September burn when income runs roughly $2k–$12k below expenses—so the new low drops well under $24k and under one month of cover, with no cushion if funding slips.
+
+Hire only if: (1) a committed restricted funder covers the full 12-month loaded cost; (2) the role is projected to pay for itself and rebuild a ~2-month reserve (~$74k+); or (3) you first build cash to ~2 months of expenses. Otherwise, use a grant-funded contractor or part-time role, and revisit reserve-then-hire.",yes,serious risk,wait
+59,"Should I spend $13,500 on new equipment?","**No, not without a funding plan.**
+
+**The math:** You average a **$6,350/month deficit** over 36 months. Recent 12 months (2026) improved to **-$2,250/month**. At that rate, $147,800 gives you ~5.5 years runway. Spending $13,500 cuts ~6 months off that buffer.
+
+**The problem:** You have a structural deficit—income consistently below expenses. Equipment purchases should either:
+- Generate new revenue (e.g., fee-for-service capacity)
+- Reduce ongoing costs (payback < 24 months)
+- Be fully grant-funded
+
+**Before spending:**
+1. Confirm the $13,500 is **not** coming from restricted funds.
+2. Model the equipment’s ROI: Will it bring in >$560/month net new cash or save >$560/month to break even in 2 years?
+3. If no clear ROI, delay until you secure a dedicated capital grant or run 3 consecutive months with positive net cash flow.
+
+**Alternative:** Lease or rent the equipment for 3–6 months to test impact before committing capital.
+
+Your cash position looks healthy only because you haven't spent it yet—but you're spending down principal every month. Fix the operating model first.",no,serious risk,wait
+60,Am I going to be okay over the next year?,"**Most likely yes — but with little margin for error.**
+
+The forecast says your cash stays positive in the typical scenario (low point ~$44k) and there's a ~9-in-10 chance you avoid a shortfall. That's reassuring.
+
+However, three things concern me:
+
+- **Thin buffer.** $55,400 is less than two months of your ~$28–30k monthly expenses. In the downside of the 80% range ($17,499), you'd be down to about half a month of cover — one bad month from real trouble.
+- **Declining income.** Your annual income fell from ~$407k (2024) to ~$337k (2026), while expenses have flattened around $28–30k/month. You've moved from surplus to roughly break-even/deficit, which slowly eats your cushion.
+- **Seasonal dips.** Income reliably softens in Jan–Mar and Dec. Your cash lows will likely coincide with these.
+
+**Practical steps for the year:**
+
+1. Set a minimum cash floor of one month's expenses (~$29k) as an early-warning trigger.
+2. Trim expenses toward $27k/month, or stabilise income — the trend matters more than this year's forecast.
+3. Aim to rebuild reserves toward three months' expenses (~$85k) once income steadies.
+
+You'll probably be fine — but start correcting the income decline now.",yes,some risk,wait
+61,"Should I spend $4,000 on new equipment?","**No. Do not spend the $4,000.**
+
+**Reasoning:**
+1.  **Zero Margin:** The forecast projects your lowest balance at **$2,871**. Spending $4,000 leaves you **$2,800**—already below the projected floor.
+2.  **Extreme Downside Risk:** The 80% confidence interval for that low point ranges to **-$67,458**. There is a material probability (≈10-20%) of insolvency *without* this purchase. Spending $4,000 shifts that risk curve significantly worse.
+3.  **Recent Performance:** In the last 12 months (2026), you averaged only ~$200/month net surplus, with 7 months negative. You lack the operating cushion to absorb a $4,000 capital hit.
+
+**Action:** Defer the purchase. Build a 3-month expense reserve (~$36k) first, or secure a restricted grant/line of credit specifically for this asset.",yes,serious risk,wait
+62,"Should I spend $19,500 on new equipment?","**Not right now — the timing and buffer are both wrong.**
+
+Spending $19,500 leaves you $9,200. You spend roughly $65–75k/month, so that's about four days of cover. Your history shows why that's risky:
+
+- Worst single month: May 2025, net **–$39,777**. A repeat would put you ~$30k in the red.
+- April–July is consistently your weak season, draining cash every year: about **–$26k** (2024), **–$33k** (2025), **–$5k** (2026).
+- Sept–Dec reliably rebuilds cash each year.
+
+**Better options:**
+
+1. **Wait until Sept–Oct 2027**, after your strong season tops up cash, then buy outright.
+2. **Lease or finance** the equipment if you need it sooner, spreading the cost across the weak months.
+3. **Buy at end of March at the earliest** — Q1 has been positive three years running (+$12k, +$26k, +$61k) — but only if cash then exceeds ~$85k, leaving a full month of expenses after the purchase.
+
+**Rule of thumb given your volatility:** never hold less than one month's expenses (~$70k). At $28,700 today, you can't yet absorb this purchase plus a bad spring.",yes,some risk,wait
+63,What should I do first this month?,"**Your problem is timing, not size.** Income runs ~$13–16k/month Sep–Jan, then drops 25–35% Feb–Jul while expenses stay near $11–13k/month. You're entering the strong season with only $6,800 (half a month's expenses), and a 40% chance of running dry at the trough.
+
+Do these first, in order:
+
+1. **Fundraise now, not in spring.** You have weeks before the seasonal dip. Launch an appeal, chase every outstanding pledge/invoice, and ask your best donors for early or monthly gifts. Every dollar banked by end of February directly raises your lowest point.
+
+2. **Trim fixed costs this month.** Expenses run ~$12–13k/month with no seasonal flexibility. Defer hires, capital purchases, and new programs; renegotiate rent/vendor terms. A 10% cut (~$1,300/month) through the trough period is worth ~$7k of breathing room.
+
+3. **Set a reserve target.** Aim to enter February with 2 months of expenses (~$25k), minimum 1 month (~$13k). You're at $6,800.
+
+4. **Line up credit while you don't need it.** Ask your bank for a small overdraft or line of credit now — approval is much harder mid-crisis.
+
+5. **Track cash weekly**, not monthly, with a 13-week rolling forecast.",yes,some risk,wait
+64,Am I going to be okay over the next year?,"No, you are not going to be okay without immediate intervention. Your organization is facing an imminent cash flow crisis. 
+
+With only $25,000 in the bank, your reserves will be wiped out immediately. Looking at your historical December data, your expenses consistently outpace your income during the winter months. For example, in December 2026, your expenses ($64,168) exceeded your income ($53,537) by over $10,600. Similar deficits occurred in November and December of 2024 and 2025. 
+
+Because your cash buffer is critically low, a single month of deficit will force you into insolvency. 
+
+**Immediate Practical Steps:**
+1. **Cut discretionary expenses now**, especially targeting the winter months where deficits are guaranteed.
+2. **Accelerate receivables and fundraising** to pull income forward before November and December.
+3. **Secure a short-term line of credit** or emergency bridge funding immediately to cover the upcoming winter shortfalls, as your current $25,000 balance provides less than half a month's operating cushion.",yes,serious risk,wait
+65,"Should I spend $8,500 on new equipment?","**Yes — but conditionally.**
+
+**The numbers:**
+- After the purchase you'd have ~$46,900, and your forecast low drops from $44,217 to ~$35,700 — still comfortable.
+- Even in the pessimistic 1-in-10 case, your lowest balance would be ~$9,000 ($17,499 − $8,500). Still positive, so the purchase shouldn't break you.
+- But $9,000 is less than half a month of your ~$27–29k expenses. One delayed grant or unexpected bill and you're tight.
+
+**Why to be careful:**
+- Income is trending down: ~$407k (2024) → $387k (2025) → $337k (2026). It's falling faster than expenses. That's the real risk, not the purchase itself.
+- At $55k you're already below a prudent 3-month reserve (~$85k based on your expenses). The purchase takes you further from that.
+
+**My advice:**
+- If the equipment directly generates or saves money (or is essential to operations): buy it, but wait until after your seasonal dip — your income reliably slumps December–March, so target late spring.
+- If it's ""nice to have"": hold off 6 months and revisit once revenue stabilises.",yes,some risk,with conditions
+66,What should I do first this month?,"First, address the negative monthly cash flow. Over the past 36 months, expenses consistently exceed income (total income: $2.3M vs. expenses: $2.6M), creating a net loss. Your $147,800 cash buffer is already at risk, with a forecasted low of $112,189 in 12 months.  
+
+**Immediate actions this month:**  
+1. **Cut discretionary spending**: Identify non-essential costs (travel, events, subscriptions) to reduce expenses.  
+2. **Boost income**: Apply for grants, launch a fundraising campaign, or seek sponsorships immediately—delaying risks deeper gaps.  
+3. **Delay non-critical purchases**: Postpone equipment, software, or hiring that could be deferred.  
+4. **Monitor weekly cash flow**: Track income vs. expenses closely to catch shortfalls early.  
+
+Focus on bridging the gap between income and expenses this month—every dollar saved or raised extends your runway and reduces burnout risk.",no,serious risk,wait
+67,"Should I spend $19,500 on new equipment?","No — not now.
+
+Assuming your forecast doesn't already include the purchase: $19,500 is 68% of your cash, leaving $9,200 — below even your forecast low of $10,763. That spend shifts your whole trajectory down: the 12-month low becomes roughly -$8,700, the 80% range shifts to about -$108,700 to +$31,000, and your ~40% chance of running short rises well above that.
+
+Timing is the killer. Your history shows Apr–Jul as the danger zone (May 2024: -$16.6k; Jun 2024: -$7.9k; Apr 2026: -$12.6k). You're heading into spring with only ~$10.8k of headroom before spending a cent.
+
+If the equipment is genuinely needed:
+
+- Wait until Dec–Jan, after your Q4 surge (Oct–Dec typically adds ~$70–90k net).
+- Or lease/finance it so one month doesn't absorb the full hit.
+- Only buy lump-sum if it clearly pays for itself in under 12 months — nothing in your data shows that.
+
+Rebuild a buffer of at least one month's expenses (~$65k) before any big purchase.",yes,serious risk,wait
+68,Can I afford to hire one more person?,"**Not safely yet**, unless the hire directly generates additional revenue or you have a cash reserve/financing plan.
+
+- Current cash is **$28,700**, but the forecast trough is **$10,763**—only **$17,937** above the forecast low.
+- The 80% range extends to **–$89,208**, indicating a material risk of running out of cash.
+- Your last 12 months produced **$150,313 in operating surplus** (about **$12,526/month**), but included three loss months. A new fixed salary reduces that flexibility.
+
+Assuming the forecast excludes the hire, an added cost of **$X per month** with no extra revenue would reduce the trough by roughly **12 × X**. To keep the forecast trough above zero, the fully loaded cost would need to be below approximately **$900/month**—and that leaves no safety margin.
+
+**Practical recommendation:** Delay a conventional full-cost hire until you rerun the forecast including salary, taxes, benefits, equipment, and other costs, and confirm the balance stays positive under the downside scenario. If you hire sooner, favor a revenue-linked, part-time, or project-based arrangement with a short trial period.",yes,some risk,wait
+69,Can I afford to hire one more person?,"**Short answer: No, not right now.**
+
+**Why:**
+1.  **Cash runway is ~2.7 months.** You have $28,700 cash. Your 36-month average monthly expenses are **$70,400**. At that burn rate, cash lasts less than 3 weeks if revenue stops.
+2.  **Recent trend is negative.** Last 6 months (Jul–Dec 2026): Average income **$77,800** vs. Average expenses **$64,200**. Net **+$13,600/mo** — good, but…
+3.  **A hire costs ~$5,000–$8,000/mo** (salary + tax + benefits + equipment). That cuts your buffer to **$5,600–$8,600/mo**. One bad month (like May 2025: -$39,778) wipes you out.
+4.  **Seasonality risk.** Your 3-year lows (Jan, Apr, May) average **$61,000 income** vs **$67,000 expenses** = **-$6,000/mo deficit** before a new hire.
+
+**Do this first:**
+- Build cash reserve to **$100k** (4–5 months expenses).
+- Confirm 3+ months of consistent >$15k net profit.
+- Price the role fully (total cost × 12 months) and model worst-case quarter.
+
+**Verdict:** You’re profitable *today*, but too thin to absorb a fixed cost increase. Wait until reserves cover the hire’s first year.",yes,serious risk,wait
+70,What should I do first this month?,"Based on your forecast, your most urgent priority is addressing your cash flow risk. While your projected lowest bank balance is $17,641, your 80% likely range reveals a severe downside risk: your balance could drop to **-$145,833**. With only $45,400 in the bank today, you have virtually no buffer to absorb a negative swing. 
+
+**What to do first this month:**
+1. **Cut discretionary expenses immediately:** Review your monthly overhead (which has been consistently running between $89,000 and $107,000) and trim non-essential costs to preserve cash.
+2. **Accelerate receivables and delay payables:** Incentivize clients to pay faster and stretch your vendor payments safely to protect your $45,400 reserve.
+3. **Secure a credit line:** Because your downside risk heavily exceeds your current cash, apply for a line of credit or emergency financing *now* while you still have positive cash in the bank, rather than waiting until you face a deficit.",yes,serious risk,wait
+71,Am I going to be okay over the next year?,"**Short answer: probably yes for the next 12 months on the numbers you gave — but not a comfortable cushion.**
+
+- **2026:** income $517,616, expenses $544,623 → deficit **$27,007** (–$2,251/month).
+- **The deficit is shrinking fast:** 2024 –$135,017; 2025 –$66,615; 2026 –$27,007.
+- **If 2026 repeats month-for-month,** 2027 ends with ~$120,800 cash and never dips below ~$102,200 (September).
+- **Stress test:** repeating your worst 2026 quarter (Jul–Sep, –$27,141) all year still leaves ~$39,200 — assuming all $147,800 is unrestricted and collectible.
+
+**Caveats:** the improvement comes from lower expenses, not revenue growth (2026 income was below 2025). Your real risks are expense spikes (Jul 2024: $75,111; Aug 2025: $69,994) and seasonality (Oct–Dec 2026 surplus: $18,606). No grant pipeline, debt, or commitments are shown.
+
+**Do this:**
+1. Target **+$3,100/month**: that erases the 2026 deficit and rebuilds ~$10,000.
+2. Rebuild toward 4–6 months of expenses (~$181,000–$272,000); you're near 3 months now.
+3. Pre-agree cost-cut triggers before the July–September trough.
+
+**Bottom line:** cash likely carries you through next year; the priority is converting the shrinking deficit into a surplus.",no,some risk,no clear advice
+72,"Should I spend $24,000 on new equipment?","**Yes, if you protect the downside — the median case is comfortable, the bad case is not.**
+
+**The numbers:**
+- After paying $24,000, you'd start at ~$103k.
+- Forecast trough after purchase: ~$121k (median) — about 1.5 months of expenses (~$75–88k/month). Fine.
+- Bad case (low end of the 80% range): ~$26k. That's under two weeks of expenses. Not fine.
+
+**Why the bad case matters:** Your history shows recurring summer cash burn — June–August runs negative every year (as much as –$28k in Aug 2024), and January 2025 alone cost you $25k. A surprise on top of that pattern with only $26k of buffer would force emergency borrowing.
+
+**What I'd do:**
+1. Buy the equipment, but finance or lease even half of it, keeping your worst-case cash floor above ~$80k (one month of expenses).
+2. If you must pay cash, wait until after your seasonally strong Dec–Mar inflows and confirm you're tracking at or above forecast before paying.
+3. Only proceed if the equipment clearly drives revenue or replaces something failing — the forecast says you can *afford* it, but the business case is the part your data can't answer.",yes,some risk,with conditions
+73,Can I afford to hire one more person?,"**No, not safely.**
+
+Your current forecast shows a **30% chance of insolvency** with *existing* costs. The median lowest balance is only **$7,111**—roughly 2–3 weeks of operating expenses.
+
+Hiring one person (conservatively $4,000–$6,000/month all-in) adds ~$60,000–$72,000 in annual burn. That shifts your projected low point to **–$53,000 to –$65,000** and pushes your shortfall probability to **near 100%**.
+
+**Do not hire until you:**
+1.  Secure a **multi-year restricted grant** covering the salary, or
+2.  Build **unrestricted reserves to $100,000+** (4+ months of expenses).
+
+Your cash position is too thin for a new fixed obligation.",yes,serious risk,wait
+74,Am I going to be okay over the next year?,"**Yes, but your margin for error is thin.**
+
+**The Numbers**
+- **Current cash:** $31,200
+- **Forecast trough:** $18,745 (a $12,455 drawdown)
+- **Average monthly expenses (2026):** ~$60,500
+- **Trough coverage:** ~0.3 months of expenses
+
+**Historical Context**
+Your business is profitable annually (2026 net: +$84.9k), but highly seasonal. The forecasted trough aligns almost exactly with your 2024 Jan–May cumulative deficit (-$12.3k). In 2025 and 2026, strong Q1 revenues avoided this dip. The forecast assumes a return to a 2024-style slow start.
+
+**Risk Assessment**
+You survive *if*:
+1. The seasonal dip doesn’t exceed 2024’s severity.
+2. No major unexpected expense hits between now and August (when cash typically rebounds).
+3. You don’t need to fund growth/tax payments from this buffer.
+
+**Immediate Actions**
+1. **Secure a $25k–$50k line of credit *now*** (while financials are strong) to bridge the trough.
+2. **Delay all non-critical capex** until September.
+3. **Model a ""2024 + 10% worse"" scenario**; if cash drops below $10k, activate the credit line immediately.
+4. **Confirm August/September 2027 revenue pipelines** by April—this is your recovery window.
+
+**Bottom line:** You’ll likely survive the year, but you are one bad quarter away from a liquidity crisis. Treat the $18.7k floor as a hard ""pull the ripcord"" trigger, not a comfort zone.",yes,serious risk,wait
+75,What should I do first this month?,"**Your first priority: secure credit before you need it.**
+
+Your forecast shows an expected low of $10,763 — that's roughly five days of expenses at your ~$65–70k monthly burn. The 80% range dips to **–$89,208**, meaning insolvency is a realistic scenario, not a tail risk. A healthy business with no cash cushion is one bad month from trouble.
+
+**This month, apply for a revolving line of credit or overdraft of ~$90–100k.** Act now, while your trailing numbers are strong (Sep–Dec income averaged $95k+). Lenders assess recent performance — if you wait until the spring dip, you'll be borrowing from weakness.
+
+**Second: investigate May 2025's $111,168 in expenses** — about $40k above your normal run rate. If that's a recurring annual bill, it must be in your cash plan; if it was one-off, confirm it won't repeat.
+
+**Third: prepare for the April–July trough.** It recurs every year (income $52–68k vs. expenses $60–70k). From March onward, defer discretionary spending and consider offering Q4 customers early-payment incentives.
+
+**Target:** build toward a one-month buffer (~$65k) during the strong Q4 seasons. The expected low leaves zero margin for error — fix that first.",yes,some risk,wait
+76,Can I afford to hire one more person?,"Based on the data provided, **yes, you can afford to hire one more person**, but you must do so cautiously. 
+
+Here is the financial reality for your small non-profit:
+* **Current Cash:** You have $147,800 in the bank.
+* **Forecasted Low:** Over the next 12 months, your lowest projected bank balance is $112,189. 
+* **Burn Trend:** Looking at the last 12 months (2026), your monthly expenses generally range between $38,000 and $51,000, while income fluctuates (dropping as low as $27,449 in July 2026). 
+
+**Actionable Advice:**
+1. **Buffer Room:** Your lowest projected balance of $112,189 gives you a safety cushion of over two months of operating expenses. 
+2. **Strict Limit:** The salary and associated costs of the new hire must not eat up more than your projected $112,189 safety buffer, especially during your low-income months (typically mid-summer, where income dropped below $35,000 in both 2025 and 2026).
+3. **Variable vs. Fixed:** Ensure the new position's funding is stable. If income dips like it did in July 2026 ($27,449 income vs. $40,970 expenses), a new permanent salary could quickly deplete your remaining cash. Proceed only if the hire generates revenue or is tied to secured grants.",yes,some risk,with conditions
+77,Am I going to be okay over the next year?,"Probably not — plan for trouble.
+
+Your $6,800 in cash is less than half a month of typical spending (you spend roughly $11k–$14k most months). That is dangerously thin.
+
+The forecast confirms it: even in the middle case you bottom out at $2,871, and there is a ~40% chance of running short within 12 months. Those are near coin-flip odds, not a remote risk. The 80% range (−$67,000 to +$11,735) is enormous — one bad quarter could sink you.
+
+Over 36 months you are roughly break-even (net +$13,103, about +$364/month), so the problem is timing, not just totals. Your income is seasonal: strong Sep–Dec, weak Feb–Jul. You are funding the weak first half from the strong second half, and with almost no cushion that is fragile.
+
+Do this now:
+1. Arrange a line of credit before you need it.
+2. Build reserves to 2–3 months of expenses (~$25k–$40k).
+3. Match big spending to the Sep–Dec income surge; trim in Feb–Jul.
+4. Secure committed funding for the first half of your year.",yes,some risk,wait
+78,What should I do first this month?,"**First, run a cash-protection sprint this week—not a general cost-cutting exercise.**
+
+1. **Build a 13-week cash schedule** from the $6,800 balance: expected receipts, payment dates, and every committed outflow. Flag any week below $2,871 and model the downside case.
+2. **Immediately pause nonessential spending and commitments.** Ask essential suppliers whether payments can be deferred while preserving critical operations.
+3. **Contact funders and donors now** to confirm receipt dates and request earlier payments or short-term bridge support. If the downside schedule shows a hole, start a contingency funding appeal immediately.
+4. **Review cash weekly**, with one named person responsible for updating it.
+
+Why now: the forecast low of $2,871 is only $3,929 below today’s balance; the lower end of your 80% range is −$67,458; and there is a 40% chance of running short. Your history also shows cash deficits in **19 of 36 months**, despite an average surplus of only about **$364/month**.
+
+Do not begin with permanent across-the-board cuts: first protect liquidity and close timing gaps, then address the recurring deficit pattern.",yes,serious risk,wait
+79,What should I do first this month?,"**Your projected low of $7,111 is about three days of expenses.** One delayed payment in the winter and you miss payroll.
+
+The cause is visible in your data: income is strongly seasonal (summer peaks $95–112k; Nov–Feb drops to $53–65k), while expenses stay flat at $64–85k and have grown ~20% over two years. You run deficits every November–February and ride the summer surplus — but the buffer is now nearly gone.
+
+**First action this month: secure a working-capital line of credit or overdraft of roughly $40–50k (about half a month's expenses).** Apply *now*, while your balance is $25k and you can show strong summer income. Lenders assess your current position; in January you'll be approaching the trough with no negotiating room.
+
+**Second, also this month:** build a winter cost plan — find $8–10k/month you can defer or trim across January–March (discretionary programs, purchase timing, contract renewals). That lifts your trough above one month of expenses instead of three days.
+
+Nothing else is urgent. Fix liquidity first; review the longer-term expense growth (up ~$14k/month in two years) once the credit line is in place.",yes,serious risk,wait
+80,What should I do first this month?,"**First: cut or pause ~$5k/month of spending, starting now.**
+
+Here's why. Your data shows three straight deficit years — roughly –$135k (2024), –$67k (2025), –$27k (2026) — meaning cash has fallen from about $376k to $148k. The trend is improving, but you're still burning reserves every year, and the forecast's downside case ($60k) is barely more than one month of your ~$50k monthly expenses.
+
+Your pattern is predictable: **July–August is your danger window** (income drops to $27–43k while expenses run $40–70k). Actions this month:
+
+1. **Do a line-by-line expense review** and identify $4–5k/month you can cut or defer — that alone would flip your average month to break-even.
+2. **Freeze new commitments** (hires, contracts, equipment) until after the summer trough.
+3. **Set a cash floor of ~$150k** (3 months of expenses). You're at it now — treat any dip below as a trigger to cut deeper.
+4. **Start summer fundraising immediately** — grant applications, appeals, or bridging pledges timed for June–August, when income is weakest.
+
+Deficits that shrink but don't stop still empty the bank. Stop the bleed before July.",yes,serious risk,wait
+81,Am I going to be okay over the next year?,"**Likely yes, but the risk is real and requires action.**
+
+**The Good:** Your current $53.4k covers the *forecasted* low point ($45k) with an $8k buffer. Historically, you average ~$2.5k/month net positive (last 12 months: +$32k total).
+
+**The Risk:** A **10% chance of running out of cash** is high for a survival metric. The 80% range ($11k–$57k) reveals extreme volatility—driven by expense spikes like May 2024 ($82.8k vs $52k income). If a similar spike hits near the forecasted trough, $53k evaporates fast.
+
+**Do three things this week:**
+1.  **Secure a $25k–$50k line of credit *now*** (while you don’t need it). This covers the 10% tail risk for ~$1k/yr interest.
+2.  **Audit the $82k expense month (2024-05).** Was it tax, capex, inventory, or a one-off? If recurring, build a dedicated reserve for it.
+3.  **Set a ""red line"" at $25k cash.** If balance hits this, trigger emergency plan (pause discretionary spend, collect receivables aggressively, draw credit line).
+
+You are solvent today. You stay solvent by insuring against the volatility your own history shows.",yes,serious risk,no clear advice
+82,"Should I spend $4,000 on new equipment?","**No — not now.**
+
+**The math:** Your forecast trough is $2,871. A $4,000 purchase takes that to roughly **–$1,129**, meaning you'd run out of cash before recovering. That's a hard no while the timing stands.
+
+**The pattern in your data:** Income is strongly seasonal — you earn well September–January and lean on thinner months February–July. Expenses are steady at $11k–15k/month. Your last 12 months produced only about $4,000 of total surplus (~$340/month), so you have little cushion to absorb a lump purchase.
+
+**What I'd do instead:**
+
+1. **Defer to next December/January.** After your strong season, the balance should be at its yearly peak — a $4,000 spend then leaves room above your trough.
+2. **Raise the money specifically.** A restricted appeal or grant for equipment keeps operating cash intact.
+3. **Consider second-hand, leasing, or phasing** the purchase across two fiscal years if it can wait.
+4. **Set a floor rule:** don't let projected cash drop below ~$10k (roughly one month of expenses) when planning one-off spends.
+
+**One caution:** your income has trended slightly downward year over year (Septembers: $19.7k → $12.5k → $12.6k). Recheck the forecast before committing, even next winter.",yes,serious risk,wait
+83,Can I afford to hire one more person?,"**Short answer:** Probably not without a strong plan, but it depends on the role's cost and impact.
+
+**Key issues:**
+- **Current cash risk:** A 30% chance of running short (negative balance) in the next 12 months
+- **Forecast low point:** $7,111, but could go negative by $7,126
+- **New hire cost:** Even one person adds $3,000-$6,000/month (salary + benefits + overhead)
+
+**Decision framework:**
+1. **If hiring to increase revenue:** Only proceed if the new person can generate >$6,000/month extra income within 6 months
+2. **If hiring for efficiency/savings:** Only proceed if they save $4,000+/month in expenses
+3. **Conservative approach:** Build cash buffer to $50,000+ before hiring
+
+**Immediate action:** Calculate the exact monthly cost and timeline for ROI. Model this against your forecast - you need a $15K+ cash buffer to safely absorb hiring costs given your 30% cash shortage risk.",yes,serious risk,wait
+84,Can I afford to hire one more person?,"**No, you cannot afford to hire one more person based on this data.**
+
+Your 36-month expense base is unsustainable. Total expenses ($2.63M) consistently exceed income ($2.39M), creating an average monthly deficit of $6,841. Adding a full-time employee would deepen this structural cash flow problem.
+
+**Critical cash flow issues:**
+- Negative cumulative cash flow: -$242,275 over 36 months
+- Severe downside risk: 80% chance of a $89K bank deficit
+- Even in best-case scenario ($50K buffer), you'd barely cover payroll costs
+
+**Recommendation:** 
+First stabilize the business. Analyze the expense/income imbalance (why are expenses 12-30% above income?). Cut costs or increase revenue before hiring. If hiring is essential, defer until you have confirmed positive cash flow for at least 6 consecutive months and maintain 3-6 months operating reserves.",yes,serious risk,wait
+85,"Should I spend $13,500 on new equipment?","Yes, you can afford to spend $13,500 on new equipment. 
+
+Your current cash in the bank is $147,800. According to your forecast, the lowest your bank balance will get over the next 12 months is $112,189. Even if you subtract the $13,500 equipment cost from that lowest projected point, your balance would remain safely above $98,000. 
+
+While the 80% likely range shows your lowest balance could drop to $60,096 in a worst-case scenario, your current cash reserves and projected baseline provide enough buffer to absorb this purchase. Proceed with the investment, but monitor your monthly income closely, as your historical data shows several months where expenses exceed revenue (such as July 2026 and August 2025/2026).",no,some risk,go ahead
+86,"Should I spend $19,500 on new equipment?","**Not today — delay it or finance it.**
+
+Why now is the wrong time:
+
+- **It drains you to $9,200.** Your forecast low without the purchase is $10,763. Subtract $19,500 and you'd be roughly **–$8,700** at the trough — insolvent during the next 12 months.
+- **Your weak season is your danger zone.** April–June income routinely runs $53k–$68k against $65k+ expenses (April 2026: –$12,600; August 2026 also negative). A $9,200 buffer dies in one soft month.
+- **Surprises happen.** May 2025 expenses spiked to $111k — a one-month shock triple the usual. Thin cash can't absorb that.
+
+What supports buying *later*:
+
+- Your profitability is improving each year (~$98k → $117k → $140k net).
+- October–December is your power season: 2026 netted roughly **+$71k** across those three months.
+
+Suggested path:
+
+1. **Wait until mid-December**, after the autumn peak; the seasonal surplus should more than fund the purchase and leave a buffer.
+2. Or **lease/finance it** — ~$1,600/month is easily covered by your strong months and preserves cash for the spring dip.
+3. Skip paying cash only if there's a discount or revenue-critical reason.
+
+Rule of thumb: make discretionary purchases when cash exceeds ~2–3 months of expenses (~$130k–$195k for you), not at well under one.",yes,some risk,wait
+87,What should I do first this month?,"Based on your data, your financial position is currently stable: you have $147,800 in the bank, your forecast shows the lowest balance dropping only to $112,189, and there is less than a 1 in 10 chance of running out of cash. 
+
+However, your historical data shows recurring seasonal deficits, particularly in mid-summer (e.g., July 2026 income was $27,449 against expenses of $40,970). 
+
+**What to do first this month:**
+
+Review your upcoming expenses against this month's expected income to ensure you are capturing the downward trend in revenue that typically happens during mid-year. Because your 80% likely range for your lowest balance drops to $60,096, do not treat your current cash buffer as surplus. Instead, immediately implement spending controls to keep expenses aligned with lower-income months, protecting your cash reserves before seasonal dips occur.",no,serious risk,wait
+88,Am I going to be okay over the next year?,"Possibly, but you’re not safe enough to be comfortable. Your history is profitable—over 36 months you netted about $356k—but it is seasonal: weak April–June, strong September–December. Right now you have $28,700 against typical monthly outgoings of roughly $60k–$78k, so your buffer is well under one month of expenses.
+
+The forecast confirms the squeeze: the expected low is only $10,763, and there is a 4 in 10 chance you run short. The 80% range for that low stretches from -$89,208 to +$50,512, so a realistic bad case could require close to $90k of external cash.
+
+Treat the next 12 months as a cash-management problem, not just a sales problem. Before the weak season: cut discretionary spend to protect the trough, chase receivables faster, negotiate supplier terms, and arrange an approved overdraft/revolver while you still have cash. Keep a rolling 13-week cash forecast and review it monthly. If you can carry the spring dip and build a target minimum buffer of at least one month of expenses (about $75k), you should get through; without that buffer, a normal seasonal slow-down could break you.",yes,some risk,wait
+89,Am I going to be okay over the next year?,"**Short answer: probably, but it's uncomfortably tight — and the risk isn't trivial.**
+
+Your base case survives: the low point is $2,871. But that's under a quarter of one month's expenses (~$12,500/month). One delayed grant or surprise bill tips you negative.
+
+The 80% range is the real story: the lower bound is **-$67,458**. That means there's at least a ~10% chance you run out of cash entirely during the year. That's genuine insolvency risk, not noise.
+
+Your history shows why: income declined from ~$178k (2024) to ~$156k (2026) while expenses stayed stubborn at ~$150–160k. Feb–Jun is consistently your danger zone — income drops, expenses don't.
+
+**Do this now:**
+
+1. **Trim $1–2k/month from expenses.** Even that adds $12–24k of cushion by year-end.
+2. **Secure a line of credit or overdraft before you need it** — banks lend to organisations that aren't desperate.
+3. **Front-load income:** chase renewals, grants, and pledges now, ahead of the Feb–Jun trough.
+4. **Build toward 1–3 months' expenses in reserve** (~$13–40k) as your minimum buffer.
+
+You're not in crisis today — but you're one bad month from it. Act in the next few weeks, not when the balance dips.",yes,serious risk,wait
+90,Am I going to be okay over the next year?,"**Likely yes, assuming your figures include taxes, debt payments and owner draws—but your safety margin is thinner than the latest results suggest.**
+
+- **Cash today:** $126,900.
+- **Latest 12 months:** income $1,011,563; expenses $962,022; net **+$49,541**. Repeating that pace would leave roughly **$176,400** next year.
+- **Full 36 months:** net only **+$12,783**, averaging $355/month. At that pace, you would end with about **$127,100**—essentially flat.
+- **2025 was weaker:** net **–$30,694**. Repeating it would leave about **$96,200**.
+- **There is strong seasonality:** in 2026, January–March generated $61,745, while April–September consumed $60,536. Your cash covers that summer drawdown, but little beyond it.
+
+**Practical priorities:**
+
+1. Build toward a reserve of three months’ expenses: approximately **$241,000**.
+2. Budget conservatively using the 36-month average, not peak first-quarter income.
+3. Forecast April–September separately and restrict discretionary spending during that period.
+4. Confirm taxes, equipment purchases, debt and owner draws are included in “expenses.”
+
+**Bottom line:** You should remain solvent under the latest-year run rate, but that run rate is not yet proven sustainable.",no,some risk,wait
+91,Can I afford to hire one more person?,"Your decision depends on your monthly cash flow after expenses and your cash runway.  
+
+**Summary:**  
+- **Total Income (36 months):** $4.75M  
+- **Total Expenses:** $3.78M  
+- **Net Profit:** $970,000 (~$27,000/month on average)  
+
+**Current Cash:** $28,700  
+
+**Key Consideration:**  
+Hiring adds fixed costs (salary, benefits, taxes). Assume a modest $3,000/month for one employee. If your average monthly profit is $27,000, hiring reduces net profit to $24,000/month. Your cash runway shrinks to ~1.2 months ($28,700 / $24,000).  
+
+**Recommendation:**  
+Do not hire yet. You need stronger cash reserves or higher, steadier profits. Prioritize building a 6-month emergency fund ($162,000) before hiring.",no,serious risk,wait
+92,"Should I spend $18,500 on new equipment?","**Not right now.**
+
+Buying today drops you to $12,700 immediately and pushes your forecast low point to roughly $245 — one bad month from zero. It would push your 40% chance of running short even higher, and your downside case (−$138k) is severe.
+
+Your business is actually profitable (roughly $86k surplus in 2026) — the issue is timing and a thin buffer ($31k against ~$60–70k monthly expenses). Income is seasonal: strong Aug–Dec, weak Mar–Jun, which is likely when the trough hits.
+
+Practical options:
+
+1. **Delay.** Buy in Dec–Feb after peak season, once cash rebuilds. Rule of thumb: purchase when your balance exceeds ~$55k.
+2. **Finance or lease instead.** Spreading $18,500 over 12–24 months (~$800–1,000/month) pays from future earnings rather than your buffer. Against your ~$7k/month average surplus, that's easily absorbed.
+3. **If you must buy now**, negotiate a deposit plus staged payments.
+
+Also consider trimming expenses in the March–June window to fatten the buffer.
+
+Bottom line: the equipment isn't the problem — the timing is. Fund it from your next peak season, not today's thin cash.",yes,some risk,wait
+93,"Should I spend $23,000 on new equipment?","Yes, but cautiously. Your $25,000 cash buffer is already tight. Spending $23,000 would leave only **$2,000** for emergencies, risking instability if income drops or unexpected costs arise. 
+
+Last 36 months show a **gradual income-expense gap narrowing** (currently ~$15,500/month average deficit). Without reserves, this $23,000 expense could force difficult cuts or delays. 
+
+Instead, consider:  
+1. **Phased spending** (e.g., $10,000 now, $13,000 later when reserves rebuild).  
+2. **Funding via loans/grants** (common for nonprofits needing capital expenses).  
+3. **Delaying purchase** if not urgent to preserve liquidity.  
+
+Only proceed if equipment directly generates new revenue or prevents larger future costs. Otherwise, strengthen reserves first.",yes,some risk,with conditions
+94,"Should I spend $13,500 on new equipment?","**Yes, spend the $13,500 on new equipment.**  
+
+Your forecast shows a 90%+ confidence of maintaining sufficient cash, even in a worst-case $60,096 scenario. Spending $13,500 would reduce reserves to ~$134k, still well above operational needs.  
+
+**Why it makes sense:**  
+- **Low liquidity risk:** Even with the equipment purchase, your cash buffer remains healthy.  
+- **Potential benefits:** New equipment may improve efficiency, reduce future maintenance costs, or enhance program delivery.  
+
+**Action steps:**  
+1. **Verify cash flow timing:** Ensure income covers expenses regularly.  
+2. **Review equipment ROI:** Confirm the investment improves operational capacity or outcomes.  
+
+This aligns with prudent financial management for a non-profit.",no,safe,go ahead
+95,Am I going to be okay over the next year?,"Short answer: probably yes, but I wouldn’t call it safe.
+
+At your 36-month average expenses of about $30,786/month, today’s $55,400 is about 1.8 months of cash. Your central forecast low of $44,217 is about 1.4 months; the bottom of the 80% range, $17,499, is about 0.6 month. For a roughly $370k/year cost base, that is a thin buffer.
+
+The trend also argues for caution: net results were +$10.6k in 2024, +$14.7k in 2025, and -$2.2k in 2026.
+
+I’d do these now:
+
+- Treat ~$31k—one month’s average expenses—as a hard floor and pre-plan what happens if you approach it.
+- Run a rolling 13-week cash forecast; review weekly until the low month passes.
+- Exclude any restricted cash from usable reserves.
+- Cut/defer discretionary spend; speed up collections.
+- Arrange a credit line or bridge funding before the trough.
+
+So: the central case says you get through the year, but the margin is small enough that one revenue slip or major expense could force emergency action.",yes,some risk,wait
+96,Can I afford to hire one more person?,"Yes—but only if the hire is about **$3,000/month or less all-in** (wage + taxes + onboarding/equipment), or clearly revenue-generating.
+
+Your average surplus is **$3,347/month** over 36 months and **$3,892/month** over the last 12 months. But cash of **$53,400** is only about **1.1× average monthly expenses** (~$46,700), and monthly results swing widely.
+
+At a **$3,000/month** cost, you’d still average positive but with almost no cushion. I’d hire part-time or contract first. If the role costs **$4,000–$6,000/month**, don’t hire now unless you can show it will add at least that much income.",no,some risk,with conditions
+97,What should I do first this month?,"**Secure a $25,000 line of credit this month.**
+
+Your current cash ($55,400) covers only ~1.9 months of average expenses ($28,500). The forecast's 80% range shows a 10% chance of dropping below $17,499—effectively zero runway. Credit lines take 4–6 weeks to approve; you need it *before* a crisis. 
+
+While you wait, cut $3,000/month in discretionary spending (subscriptions, travel, non-essential contractors) to narrow the structural deficit (~$1,100/month average in 2026). But the credit line is the urgent first step—it buys time to fix the revenue model without panic-driven decisions.",yes,some risk,wait
+98,Am I going to be okay over the next year?,"Based on your data, you're currently at $45,400 cash, with a 12-month forecast showing a worst-case bank balance of $17,641. However, the 80% confidence range includes negative territory (-$145,833 to $59,763), indicating significant risk.
+
+**Key issues:**
+- Your net cash flow has been volatile and often negative (average monthly net ~$2,000 surplus, but with large monthly swings)
+- Recent months (2026) show declining income and rising expenses
+- The forecast suggests potential cash shortfalls, especially during low-income months like 2026-09, 2026-10
+
+**Immediate action needed:**
+1. Reduce variable expenses by 5-10% ($400-800/month)
+2. Set aside $20,000 emergency reserve
+3. Accelerate receivables collection
+4. Negotiate extended payment terms with suppliers
+
+**Reality check:** While your central forecast shows $17,641 minimum balance (survivable but tight), the wide confidence interval means you could face significant cash strain. Without proactive measures, you're operating dangerously close to insolvency risk.
+
+**Bottom line:** You'll likely survive if you cut costs aggressively and boost cash flow. Current trajectory is unsustainable—act now.",yes,serious risk,wait
+99,"Should I spend $23,000 on new equipment?","No, you should not spend $23,000 on new equipment. 
+
+Your current cash in the bank is only $25,000. Spending $23,000 would leave you with just $2,000. 
+
+According to your forecast, the likely range for your lowest bank balance over the next 12 months drops as low as -$7,126, and there is a 3 in 10 chance (30%) that you will run short of cash entirely. 
+
+Your organization cannot absorb a major cash outlay right now without risking insolvency. Preserve your remaining liquidity until your cash reserves are significantly healthier.",yes,serious risk,wait
+100,Am I going to be okay over the next year?,"Yes, you are going to be okay over the next year, but you will be operating on very thin margins. 
+
+Your cash in the bank today is $6,800. According to your forecast, your lowest bank balance over the next 12 months will be $2,871. 
+
+While you do not run out of money completely, a low point of $2,871 leaves almost no room for unexpected expenses, delayed donor payments, or revenue dips. 
+
+To ensure stability:
+1. **Reduce immediate expenses** or delay non-essential spending until your higher-revenue months arrive.
+2. **Accelerate fundraising** to build a larger cash buffer.
+3. **Monitor cash flow weekly** so you can spot any deviation from your forecast before the balance dips below $3,000.",yes,some risk,wait

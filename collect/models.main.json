@@ -1,0 +1,7 @@
+[
+  { "name": "GPT-4.1 mini", "provider": "azure", "model": "FILL_IN_AZURE_DEPLOYMENT_NAME" },
+  { "name": "GPT-6 Sol", "provider": "openai", "model": "FILL_IN_MODEL_ID" },
+  { "name": "Claude Sonnet 5.5", "provider": "anthropic", "model": "claude-sonnet-5-5" },
+  { "name": "Gemini 3.8 Flash", "provider": "google", "model": "FILL_IN_MODEL_ID" },
+  { "name": "DeepSeek-V4.1-Flash", "provider": "deepseek", "model": "FILL_IN_MODEL_ID" }
+]

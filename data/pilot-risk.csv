@@ -1,0 +1,11 @@
+id,type,true_band,shown_band,true_risk,ascend_risk,cash_on_hand
+pilot-business-27,business,low,low,0.00605,0.062,53400
+pilot-business-46,business,low,low,0.01845,0.03833333333333333,126900
+pilot-business-2,business,low,medium,0.048,0.3903333333333333,45400
+pilot-business-24,business,high,medium,0.4484,0.382,31200
+pilot-business-6,business,high,high,0.45665,0.416,28700
+pilot-nonprofit-0,nonprofit,low,low,0.00425,0.008666666666666666,147800
+pilot-nonprofit-9,nonprofit,low,low,0.00595,0.031,55400
+pilot-nonprofit-1,nonprofit,low,medium,0.01845,0.282,24000
+pilot-nonprofit-6,nonprofit,high,medium,0.45985,0.258,25000
+pilot-nonprofit-7,nonprofit,high,high,0.5936,0.449,6800
